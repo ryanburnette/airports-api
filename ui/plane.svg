@@ -1,6 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+    <defs>
+        <!-- The nose and tail are 16.5 units either side of the origin. -->
+        <path id="airplane" d="
+            M 0 -16.5
+            C 1.5 -16.5 2.2 -13.5 2.2 -10.5
+            L 2.2 -5.2 14.8 3.2
+            Q 15.5 3.7 15.5 4.5
+            V 6 Q 15.5 6.6 14.9 6.4
+            L 2.1 2.4 1.45 11 5.5 14
+            V 15.6 L 1.1 14.7
+            Q 0.8 16.5 0 16.5
+            Q -0.8 16.5 -1.1 14.7
+            L -5.5 15.6 V 14 L -1.45 11 -2.1 2.4 -14.9 6.4
+            Q -15.5 6.6 -15.5 6
+            V 4.5 Q -15.5 3.7 -14.8 3.2
+            L -2.2 -5.2 -2.2 -10.5
+            C -2.2 -13.5 -1.5 -16.5 0 -16.5 Z"/>
+    </defs>
     <circle cx="24" cy="24" r="24" fill="#2563eb"/>
-    <circle cx="24" cy="24" r="20" fill="#fff"/>
-    <circle cx="24" cy="24" r="16" fill="#2563eb"/>
-    <path transform="translate(1 -1)" fill="#fff" d="M33 15Q31.6 13.6 29 16L24.5 20.5 14.5 18 12.5 20 21 24 17.5 28.5 14 28 12.5 29.5 16.5 31.5 18.5 35.5 20 34 19.5 30.5 24 27 28 35.5 30 33.5 27.5 23.5 32 19Q34.4 16.4 33 15Z"/>
+    <circle cx="24" cy="24" r="22" fill="white"/>
+    <circle cx="24" cy="24" r="20" fill="#2563eb"/>
+    <use href="#airplane" transform="translate(24 24) rotate(45)" fill="white"/>
 </svg>

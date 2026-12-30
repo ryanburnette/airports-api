@@ -48,9 +48,9 @@ a {
 a:hover {
     text-decoration: underline;
 }
-.brand span {
-    /* Optical correction for the descender in Airports. */
-    transform: translateY(-1px);
+.github svg {
+    /* Balance the open bottom of the GitHub mark. */
+    transform: translateY(0.5px);
 }
 .brand {
     font-weight: 700;
