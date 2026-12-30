@@ -10,5 +10,77 @@
     "elevation": 2704,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 13643,
+            "width_ft": 200,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS Z OR LOC Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429HIZLZ13.PDF"
+            },
+            {
+                "name": "HI-ILS Z OR LOC Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429HIZLZ31.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429IYLY13.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429IYLY31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429R31.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429HTZ13.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429HTZ31.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429TY13.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429TY31.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BBALL TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429BBALL.PDF"
+            },
+            {
+                "name": "MESCA TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429MESCA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00429AD.PDF"
+            }
+        ]
+    }
 }

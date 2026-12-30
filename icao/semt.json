@@ -10,5 +10,14 @@
     "elevation": 48,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Guayaquil"
+    "timezone": "America/Guayaquil",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 9383,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

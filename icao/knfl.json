@@ -10,5 +10,83 @@
     "elevation": 3934,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 7003,
+            "width_ft": 152,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 11076,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 14001,
+            "width_ft": 201,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143R13R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143R25.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143R31L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143HTZ13R.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 31L/R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143HTZ31LR.PDF"
+            },
+            {
+                "name": "TACAN RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143T25.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143TY13R.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 31L/R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143TY31LR.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "FALLON ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143FALLON.PDF"
+            },
+            {
+                "name": "YERIN EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143YERIN.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00143AD.PDF"
+            }
+        ]
+    }
 }

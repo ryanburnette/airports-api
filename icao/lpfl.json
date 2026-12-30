@@ -10,5 +10,14 @@
     "elevation": 112,
     "utc_offset": -1,
     "_class": "E",
-    "timezone": "Atlantic/Azores"
+    "timezone": "Atlantic/Azores",
+    "runways": [
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 4593,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

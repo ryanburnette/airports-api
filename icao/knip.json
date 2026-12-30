@@ -10,5 +10,88 @@
     "elevation": 21,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 9003,
+            "width_ft": 200,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5978,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209IL10.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209RRY10.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209RRY28.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209RZ10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209RZ28.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209HTZ10.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209HTZ28.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209TY10.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209TY28.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ALCRN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570ALCRN.PDF"
+            },
+            {
+                "name": "HOTAR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570HOTAR.PDF"
+            },
+            {
+                "name": "POGIE TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570POGIE.PDF"
+            },
+            {
+                "name": "QUBEN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570QUBEN.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00209AD.PDF"
+            }
+        ]
+    }
 }

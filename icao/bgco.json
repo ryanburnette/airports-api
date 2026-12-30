@@ -10,5 +10,14 @@
     "elevation": 45,
     "utc_offset": -1,
     "_class": "E",
-    "timezone": "America/Scoresbysund"
+    "timezone": "America/Scoresbysund",
+    "runways": [
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 3281,
+            "width_ft": 98,
+            "surface": "GVL"
+        }
+    ]
 }

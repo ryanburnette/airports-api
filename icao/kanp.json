@@ -10,5 +10,25 @@
     "elevation": 34,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 2505,
+            "width_ft": 48,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09806RA.PDF"
+            }
+        ]
+    }
 }

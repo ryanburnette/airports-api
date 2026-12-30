@@ -10,5 +10,14 @@
     "elevation": 27,
     "utc_offset": -3,
     "_class": "U",
-    "timezone": "America/Miquelon"
+    "timezone": "America/Miquelon",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5906,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

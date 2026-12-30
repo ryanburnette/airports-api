@@ -10,5 +10,70 @@
     "elevation": 236,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8001,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 8601,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089IL11.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089IL29.PDF"
+            },
+            {
+                "name": "ILS RWY 11 (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089I11C2_3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089R23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089R29.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089VA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00089AD.PDF"
+            }
+        ]
+    }
 }

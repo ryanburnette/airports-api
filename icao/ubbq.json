@@ -10,5 +10,14 @@
     "elevation": 935,
     "utc_offset": 4,
     "_class": "E",
-    "timezone": "Asia/Baku"
+    "timezone": "Asia/Baku",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 11417,
+            "width_ft": 148,
+            "surface": "ASPH"
+        }
+    ]
 }

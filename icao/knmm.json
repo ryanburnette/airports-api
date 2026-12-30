@@ -10,5 +10,85 @@
     "elevation": 317,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "01L",
+            "he_ident": "19R",
+            "length_ft": 8003,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "01R",
+            "he_ident": "19L",
+            "length_ft": 8000,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 6402,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS X OR LOC/DME X RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079HIXLDX19L.PDF"
+            },
+            {
+                "name": "HI-ILS Z OR LOC/DME Z RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079HIZLDZ19L.PDF"
+            },
+            {
+                "name": "ILS W OR LOC/DME W RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079IWLDW19L.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC/DME Y RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079IYLDY19L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079R1L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079R19L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 01L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079HTZ1L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079HTZ19L.PDF"
+            },
+            {
+                "name": "TACAN X RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079TX19L.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 01L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079TY1L.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 19L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079TY19L.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05079AD.PDF"
+            }
+        ]
+    }
 }

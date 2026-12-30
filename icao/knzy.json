@@ -10,5 +10,98 @@
     "elevation": 26,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 7501,
+            "width_ft": 200,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 8001,
+            "width_ft": 200,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374RR29.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374RRZ36.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374RY36.PDF"
+            },
+            {
+                "name": "LOC/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374LDA.PDF"
+            },
+            {
+                "name": "LOC/DME-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374LDB.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374VD29.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374HTZ29.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374HTZ36.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374TY29.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374TY36.PDF"
+            },
+            {
+                "name": "HOTEL VISUAL RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374HOTEL_VIS29.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "NASNI ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374NASNI.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BARET FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373BARET.PDF"
+            },
+            {
+                "name": "BARET FIVE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373BARET_C.PDF"
+            },
+            {
+                "name": "CHASR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814CHASR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00374AD.PDF"
+            }
+        ]
+    }
 }

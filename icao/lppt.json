@@ -10,5 +10,14 @@
     "elevation": 374,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/Lisbon"
+    "timezone": "Europe/Lisbon",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 12500,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

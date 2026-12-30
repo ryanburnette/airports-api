@@ -10,5 +10,14 @@
     "elevation": 1893,
     "utc_offset": -7,
     "_class": "N",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 6849,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

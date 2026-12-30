@@ -10,5 +10,62 @@
     "elevation": 192,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5086,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 4800,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "E",
+            "he_ident": "W",
+            "length_ft": 2998,
+            "width_ft": 400,
+            "surface": "WATER"
+        },
+        {
+            "le_ident": "N",
+            "he_ident": "S",
+            "length_ft": 2892,
+            "width_ft": 400,
+            "surface": "WATER"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01251R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 18",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01251R18.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01251R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01251R36.PDF"
+            },
+            {
+                "name": "NDB RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01251N36.PDF"
+            }
+        ]
+    }
 }

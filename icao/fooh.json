@@ -10,5 +10,14 @@
     "elevation": 33,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Libreville"
+    "timezone": "Africa/Libreville",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5285,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

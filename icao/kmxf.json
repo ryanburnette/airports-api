@@ -10,5 +10,50 @@
     "elevation": 171,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "009",
+            "he_ident": "189",
+            "length_ft": 3015,
+            "width_ft": 60,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 8008,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC/DME RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00274ILD15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00274R15.PDF"
+            },
+            {
+                "name": "TACAN RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00274T15.PDF"
+            },
+            {
+                "name": "TACAN RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00274T33.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00274AD.PDF"
+            }
+        ]
+    }
 }

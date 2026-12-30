@@ -10,5 +10,74 @@
     "elevation": 819,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5401,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 2850,
+            "width_ft": 50,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769IL9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769R27.PDF"
+            },
+            {
+                "name": "VOR RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769V9.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "RIVERSIDE TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769RIVERSIDE.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "SETER FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00965SETER.PDF"
+            },
+            {
+                "name": "ZIGGY EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00965ZIGGY.PDF"
+            },
+            {
+                "name": "ZIGGY EIGHT, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00965ZIGGY_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00769AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 1529,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Juba"
+    "timezone": "Africa/Juba",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,21 @@
     "elevation": 3133,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9002,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5476,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,21 @@
     "elevation": 2540,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Algiers"
+    "timezone": "Africa/Algiers",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9835,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4695,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

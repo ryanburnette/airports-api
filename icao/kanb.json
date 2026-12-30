@@ -10,5 +10,37 @@
     "elevation": 612,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 7002,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05014IYLY5.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05014IZLZ5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05014R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05014R23.PDF"
+            }
+        ]
+    }
 }

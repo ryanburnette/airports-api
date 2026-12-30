@@ -10,5 +10,14 @@
     "elevation": 49,
     "utc_offset": -6,
     "_class": "U",
-    "timezone": "America/Tegucigalpa"
+    "timezone": "America/Tegucigalpa",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 3990,
+            "width_ft": 66,
+            "surface": "ASP"
+        }
+    ]
 }

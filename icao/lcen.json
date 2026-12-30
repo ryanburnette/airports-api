@@ -10,5 +10,21 @@
     "elevation": 404,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Nicosia"
+    "timezone": "Asia/Nicosia",
+    "runways": [
+        {
+            "le_ident": "11L",
+            "he_ident": "29R",
+            "length_ft": 9039,
+            "width_ft": 148,
+            "surface": "concrete"
+        },
+        {
+            "le_ident": "11R",
+            "he_ident": "29L",
+            "length_ft": 10498,
+            "width_ft": 148,
+            "surface": ""
+        }
+    ]
 }

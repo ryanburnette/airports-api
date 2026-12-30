@@ -10,5 +10,14 @@
     "elevation": 29,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Indian/Antananarivo"
+    "timezone": "Indian/Antananarivo",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5280,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

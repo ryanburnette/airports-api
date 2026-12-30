@@ -10,5 +10,14 @@
     "elevation": 1708,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Sarajevo"
+    "timezone": "Europe/Sarajevo",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 8666,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

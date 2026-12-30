@@ -10,5 +10,33 @@
     "elevation": 271,
     "utc_offset": 10,
     "_class": "U",
-    "timezone": "Pacific/Saipan"
+    "timezone": "Pacific/Saipan",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 8600,
+            "width_ft": 150,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06848R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06848R26.PDF"
+            },
+            {
+                "name": "NDB-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06848NA.PDF"
+            }
+        ]
+    }
 }

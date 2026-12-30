@@ -10,5 +10,21 @@
     "elevation": 2968,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Edmonton"
+    "timezone": "America/Edmonton",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 3449,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 7500,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

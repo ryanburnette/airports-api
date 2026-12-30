@@ -10,5 +10,14 @@
     "elevation": 74,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Amsterdam"
+    "timezone": "Europe/Amsterdam",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

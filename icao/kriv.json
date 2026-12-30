@@ -10,5 +10,83 @@
     "elevation": 1536,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 13302,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348HILZ32.PDF"
+            },
+            {
+                "name": "ILS OR LOC X RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348ILX32.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348ILY32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348R32.PDF"
+            },
+            {
+                "name": "HI-VOR Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348HVZ32.PDF"
+            },
+            {
+                "name": "VOR Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348VY32.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348HTZ32.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348TY14.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348TY32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SKYES FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348SKYES.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ARKOE ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348ARKOE.PDF"
+            },
+            {
+                "name": "MARCH FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348MARCH.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00348AD.PDF"
+            }
+        ]
+    }
 }

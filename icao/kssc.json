@@ -10,5 +10,76 @@
     "elevation": 241,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04L",
+            "he_ident": "22R",
+            "length_ft": 10014,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "04R",
+            "he_ident": "22L",
+            "length_ft": 8014,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409HILZ4L.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409HILZ22R.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409ILY4L.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409ILY22R.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409HTZ4L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409HTZ22R.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409TY4L.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409TY22R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "GABLE FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409GABLE.PDF"
+            },
+            {
+                "name": "PINIE FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409PINIE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00409AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,74 @@
     "elevation": 469,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 5002,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9318,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS Y OR LOC Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631HIYLY26.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631IL8.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631IZLZ26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631R26.PDF"
+            },
+            {
+                "name": "HI-VOR Y OR TACAN Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631HVYTY8.PDF"
+            },
+            {
+                "name": "HI-VOR Y OR TACAN Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631HVYTY26.PDF"
+            },
+            {
+                "name": "VOR Z OR TACAN Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631VZTZ8.PDF"
+            },
+            {
+                "name": "VOR Z OR TACAN Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631VZTZ26.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00631AD.PDF"
+            }
+        ]
+    }
 }

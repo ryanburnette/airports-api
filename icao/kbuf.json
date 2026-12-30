@@ -10,5 +10,80 @@
     "elevation": 728,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8829,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 7161,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065IL23.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065IL32.PDF"
+            },
+            {
+                "name": "ILS RWY 23 (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065I23SAC1.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065RRZ5.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065RRZ23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065R32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065RY5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065RY23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BUFFALO EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065BUFFALO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00065AD.PDF"
+            }
+        ]
+    }
 }

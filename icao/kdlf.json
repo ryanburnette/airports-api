@@ -10,5 +10,93 @@
     "elevation": 1082,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "13C",
+            "he_ident": "31C",
+            "length_ft": 8852,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 8316,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 6571,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC/DME Z RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111HILDZ13C.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC/DME Z RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111HILDZ31C.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME Y RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111ILDY13C.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME Y RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111ILDY31C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111R13C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111R31C.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111RB.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111VD13C.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111VD31C.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HINKO ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111HINKO.PDF"
+            },
+            {
+                "name": "LAUGHLIN ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111LAUGHLIN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "WEBOX FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111WEBOX.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00111AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 13,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Majuro"
+    "timezone": "Pacific/Majuro",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 7700,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

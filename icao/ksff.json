@@ -10,5 +10,85 @@
     "elevation": 1953,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "3W",
+            "he_ident": "21W",
+            "length_ft": 6000,
+            "width_ft": 100,
+            "surface": "WATER"
+        },
+        {
+            "le_ident": "4L",
+            "he_ident": "22R",
+            "length_ft": 4500,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "4R",
+            "he_ident": "22L",
+            "length_ft": 2650,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402IL22R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402R4L.PDF"
+            },
+            {
+                "name": "VOR RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402V4L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MANITO ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402MANITO.PDF"
+            },
+            {
+                "name": "MANITO ONE (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402MANITO_C.PDF"
+            },
+            {
+                "name": "MANITO ONE (OBSTACLE), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402MANITO_C2.PDF"
+            },
+            {
+                "name": "FELTS FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402FELTS.PDF"
+            },
+            {
+                "name": "HAYDEN FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402HAYDEN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "HILIE THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00403HILIE.PDF"
+            },
+            {
+                "name": "ZOOMR TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00403ZOOMR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00402AD.PDF"
+            }
+        ]
+    }
 }

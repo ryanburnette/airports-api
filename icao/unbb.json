@@ -10,5 +10,14 @@
     "elevation": 837,
     "utc_offset": 7,
     "_class": "N",
-    "timezone": "Asia/Omsk"
+    "timezone": "Asia/Omsk",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 9350,
+            "width_ft": 164,
+            "surface": "CON"
+        }
+    ]
 }

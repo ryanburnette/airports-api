@@ -10,5 +10,14 @@
     "elevation": 100,
     "utc_offset": 4,
     "_class": "U",
-    "timezone": "Asia/Muscat"
+    "timezone": "Asia/Muscat",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 8202,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 24,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Nouakchott"
+    "timezone": "Africa/Nouakchott",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 7961,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

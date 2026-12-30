@@ -10,5 +10,14 @@
     "elevation": 9,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Tarawa"
+    "timezone": "Pacific/Tarawa",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 6598,
+            "width_ft": 135,
+            "surface": "BIT"
+        }
+    ]
 }

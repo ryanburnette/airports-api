@@ -10,5 +10,72 @@
     "elevation": 620,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3395,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 4002,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05826R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05826R27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05826R36.PDF"
+            },
+            {
+                "name": "LOC RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05826L36.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05826VA.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "LUCIT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748LUCIT.PDF"
+            },
+            {
+                "name": "LUCIT THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748LUCIT_C.PDF"
+            },
+            {
+                "name": "PANGG SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00081PANGG.PDF"
+            },
+            {
+                "name": "PANGG SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00081PANGG_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05826AD.PDF"
+            }
+        ]
+    }
 }

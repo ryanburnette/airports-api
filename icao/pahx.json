@@ -10,5 +10,36 @@
     "elevation": 79,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 3400,
+            "width_ft": 75,
+            "surface": "GRVL-F"
+        },
+        {
+            "le_ident": "18W",
+            "he_ident": "36W",
+            "length_ft": 5000,
+            "width_ft": 1000,
+            "surface": "WATER"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10253R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10253R34.PDF"
+            }
+        ]
+    }
 }

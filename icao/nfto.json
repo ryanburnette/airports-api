@@ -10,5 +10,14 @@
     "elevation": 160,
     "utc_offset": 13,
     "_class": "U",
-    "timezone": "Pacific/Tongatapu"
+    "timezone": "Pacific/Tongatapu",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 3937,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

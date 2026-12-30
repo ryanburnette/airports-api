@@ -10,5 +10,14 @@
     "elevation": 2044,
     "utc_offset": 8,
     "_class": "N",
-    "timezone": "Asia/Krasnoyarsk"
+    "timezone": "Asia/Krasnoyarsk",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4593,
+            "width_ft": 92,
+            "surface": "CON"
+        }
+    ]
 }

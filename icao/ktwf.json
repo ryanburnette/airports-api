@@ -10,5 +10,60 @@
     "elevation": 4154,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 8704,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 3224,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885IL26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885R26.PDF"
+            },
+            {
+                "name": "VOR RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885V8.PDF"
+            },
+            {
+                "name": "VOR RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885V26.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SNAKO THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885SNAKO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00885AD.PDF"
+            }
+        ]
+    }
 }

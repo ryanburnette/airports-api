@@ -10,5 +10,14 @@
     "elevation": 5313,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Johannesburg"
+    "timezone": "Africa/Johannesburg",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 4921,
+            "width_ft": 62,
+            "surface": "ASP"
+        }
+    ]
 }

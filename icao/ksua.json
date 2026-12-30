@@ -10,5 +10,77 @@
     "elevation": 16,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 4653,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 5828,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 5000,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09217R12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09217R30.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SNDLR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09217SNDLR.PDF"
+            },
+            {
+                "name": "SNDLR FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09217SNDLR_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "TTYLR FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TTYLR.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU_C.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU_C2.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09217AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,95 @@
     "elevation": 1071,
     "utc_offset": -7,
     "_class": "N",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 7150,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915R19.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DRAKE TWO (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915DRAKE.PDF"
+            },
+            {
+                "name": "BNYRD SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915BNYRD.PDF"
+            },
+            {
+                "name": "FTHLS SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915FTHLS.PDF"
+            },
+            {
+                "name": "GLENDALE ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915GLENDALE.PDF"
+            },
+            {
+                "name": "IZZZO EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915IZZZO.PDF"
+            },
+            {
+                "name": "JUDTH SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915JUDTH.PDF"
+            },
+            {
+                "name": "KATMN SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915KATMN.PDF"
+            },
+            {
+                "name": "LALUZ SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915LALUZ.PDF"
+            },
+            {
+                "name": "MAYSA SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915MAYSA.PDF"
+            },
+            {
+                "name": "SNOBL SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915SNOBL.PDF"
+            },
+            {
+                "name": "YOTES SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915YOTES.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DSERT TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322DSERT.PDF"
+            },
+            {
+                "name": "DSERT TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322DSERT_C.PDF"
+            },
+            {
+                "name": "SUNSS EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322SUNSS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06915AD.PDF"
+            }
+        ]
+    }
 }

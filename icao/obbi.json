@@ -10,5 +10,21 @@
     "elevation": 6,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Asia/Bahrain"
+    "timezone": "Asia/Bahrain",
+    "runways": [
+        {
+            "le_ident": "12L",
+            "he_ident": "30R",
+            "length_ft": 12979,
+            "width_ft": 197,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12R",
+            "he_ident": "30L",
+            "length_ft": 8302,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

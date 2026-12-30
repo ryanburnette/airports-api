@@ -10,5 +10,14 @@
     "elevation": 466,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Lagos"
+    "timezone": "Africa/Lagos",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 7879,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

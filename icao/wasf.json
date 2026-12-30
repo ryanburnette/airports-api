@@ -10,5 +10,14 @@
     "elevation": 462,
     "utc_offset": 9,
     "_class": "N",
-    "timezone": "Asia/Jayapura"
+    "timezone": "Asia/Jayapura",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3415,
+            "width_ft": 65,
+            "surface": "ASP"
+        }
+    ]
 }

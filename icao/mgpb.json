@@ -10,5 +10,14 @@
     "elevation": 33,
     "utc_offset": -6,
     "_class": "U",
-    "timezone": "America/Guatemala"
+    "timezone": "America/Guatemala",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 8880,
+            "width_ft": 110,
+            "surface": "CON"
+        }
+    ]
 }

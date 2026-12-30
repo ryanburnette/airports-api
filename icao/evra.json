@@ -10,5 +10,14 @@
     "elevation": 36,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Riga"
+    "timezone": "Europe/Riga",
+    "runways": [
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 10499,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

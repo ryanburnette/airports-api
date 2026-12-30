@@ -10,5 +10,14 @@
     "elevation": 2365,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Kampala"
+    "timezone": "Africa/Kampala",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 5774,
+            "width_ft": 98,
+            "surface": "Murram"
+        }
+    ]
 }

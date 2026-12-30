@@ -10,5 +10,21 @@
     "elevation": 187,
     "utc_offset": -3,
     "_class": "S",
-    "timezone": "America/Montevideo"
+    "timezone": "America/Montevideo",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 5210,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 2461,
+            "width_ft": 164,
+            "surface": "GRS"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 1044,
     "utc_offset": -6,
     "_class": "N",
-    "timezone": "America/Regina"
+    "timezone": "America/Regina",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 3935,
+            "width_ft": 100,
+            "surface": "Asphalt/concrete"
+        }
+    ]
 }

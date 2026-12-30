@@ -10,5 +10,14 @@
     "elevation": 5755,
     "utc_offset": 3.5,
     "_class": "E",
-    "timezone": "Asia/Tehran"
+    "timezone": "Asia/Tehran",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 10611,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

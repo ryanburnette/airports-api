@@ -10,5 +10,65 @@
     "elevation": 1291,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 9000,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 4057,
+            "width_ft": 88,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 6115,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC/DME RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218ILD10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218R19.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218VDT19.PDF"
+            },
+            {
+                "name": "VOR RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218V19.PDF"
+            },
+            {
+                "name": "NDB-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218NA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01218AD.PDF"
+            }
+        ]
+    }
 }

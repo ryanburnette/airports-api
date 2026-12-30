@@ -10,5 +10,71 @@
     "elevation": 6548,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 9000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) X RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403RRX25.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403RRZ25.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403RY25.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-D",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403RD.PDF"
+            },
+            {
+                "name": "LDA RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403LDA25.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BEVVR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403BEVVR.PDF"
+            },
+            {
+                "name": "GYPSUM SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403GYPSUM.PDF"
+            },
+            {
+                "name": "MEEKER FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403MEEKER.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AAVON ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403AAVON.PDF"
+            },
+            {
+                "name": "VAAIL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403VAAIL.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06403AD.PDF"
+            }
+        ]
+    }
 }

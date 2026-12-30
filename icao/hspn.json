@@ -10,5 +10,14 @@
     "elevation": 135,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Khartoum"
+    "timezone": "Africa/Khartoum",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

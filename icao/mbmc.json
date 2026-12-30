@@ -10,5 +10,14 @@
     "elevation": 9,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Grand_Turk"
+    "timezone": "America/Grand_Turk",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 2894,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

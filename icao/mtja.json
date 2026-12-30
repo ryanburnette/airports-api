@@ -10,5 +10,14 @@
     "elevation": 167,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Port-au-Prince"
+    "timezone": "America/Port-au-Prince",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 3300,
+            "width_ft": 95,
+            "surface": "ASP"
+        }
+    ]
 }

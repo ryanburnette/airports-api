@@ -10,5 +10,14 @@
     "elevation": 41,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Grenada"
+    "timezone": "America/Grenada",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 9003,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

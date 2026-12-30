@@ -10,5 +10,90 @@
     "elevation": 32,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "14L",
+            "he_ident": "32R",
+            "length_ft": 9197,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "14R",
+            "he_ident": "32L",
+            "length_ft": 8121,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410IL32R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410R14L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410R14R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410R32L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410R32R.PDF"
+            },
+            {
+                "name": "LOC RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410L14L.PDF"
+            },
+            {
+                "name": "TACAN RWY 32L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410T32L.PDF"
+            },
+            {
+                "name": "TACAN RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410T32R.PDF"
+            },
+            {
+                "name": "DUMBARTON VISUAL RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410DUMBARTON_VIS14L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HOOKS TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410HOOKS.PDF"
+            },
+            {
+                "name": "WOODSIDE TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410WOODSIDE.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BRIXX FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00693BRIXX.PDF"
+            },
+            {
+                "name": "POINT REYES THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00375POINTREYES.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00410AD.PDF"
+            }
+        ]
+    }
 }

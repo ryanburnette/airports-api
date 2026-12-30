@@ -10,5 +10,14 @@
     "elevation": 2148,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Dawson_Creek"
+    "timezone": "America/Dawson_Creek",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 5001,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

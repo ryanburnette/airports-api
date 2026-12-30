@@ -10,5 +10,21 @@
     "elevation": 1635,
     "utc_offset": -6,
     "_class": "N",
-    "timezone": "America/Regina"
+    "timezone": "America/Regina",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 4800,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 3000,
+            "width_ft": 100,
+            "surface": "COM"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 96,
     "utc_offset": 9,
     "_class": "U",
-    "timezone": "Asia/Dili"
+    "timezone": "Asia/Dili",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4921,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,84 @@
     "elevation": 1068,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 10002,
+            "width_ft": 300,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "110",
+            "he_ident": "290",
+            "length_ft": 3495,
+            "width_ft": 60,
+            "surface": "ASPH"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959IL11.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959IL29.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959R29.PDF"
+            },
+            {
+                "name": "TACAN RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959T11.PDF"
+            },
+            {
+                "name": "TACAN RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959T29.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BOKRT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469BOKRT.PDF"
+            },
+            {
+                "name": "BUKHD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469BUKHD.PDF"
+            },
+            {
+                "name": "DEHAN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469DEHAN.PDF"
+            },
+            {
+                "name": "DEHAN THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469DEHAN_C.PDF"
+            },
+            {
+                "name": "SWTEE TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469SWTEE.PDF"
+            },
+            {
+                "name": "WRGNZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469WRGNZ.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00959AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,56 @@
     "elevation": 962,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 7502,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 4300,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00661IL4.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00661IL22.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00661R4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00661R22.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SCRANTON EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00661SCRANTON.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00661AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,76 @@
     "elevation": 96,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 4900,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 10179,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241HIL15.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241IL15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241R33.PDF"
+            },
+            {
+                "name": "LOC BC RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241LBC33.PDF"
+            },
+            {
+                "name": "VOR RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241V15.PDF"
+            },
+            {
+                "name": "HI-VOR OR TACAN RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241HVT15.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CHUNA TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241CHUNA.PDF"
+            },
+            {
+                "name": "WETSI TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241WETSI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01241AD.PDF"
+            }
+        ]
+    }
 }

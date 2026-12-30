@@ -10,5 +10,100 @@
     "elevation": 1099,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 3835,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 7604,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465IL27.PDF"
+            },
+            {
+                "name": "RNAV (RNP) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465RR9.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465RRY27.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465RRZ27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465RX27.PDF"
+            },
+            {
+                "name": "LOC/DME BC-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465LDBCB.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465VDT27.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ZILLA THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465ZILLA.PDF"
+            },
+            {
+                "name": "GROMO FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465GROMO.PDF"
+            },
+            {
+                "name": "GROMO FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465GROMO_C.PDF"
+            },
+            {
+                "name": "NACHES FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465NACHES.PDF"
+            },
+            {
+                "name": "NACHES FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465NACHES_C.PDF"
+            },
+            {
+                "name": "WENAS SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465WENAS.PDF"
+            },
+            {
+                "name": "WENAS SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465WENAS_C.PDF"
+            },
+            {
+                "name": "YAKIMA SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465YAKIMA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00465AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 617,
     "utc_offset": -1,
     "_class": "U",
-    "timezone": "Atlantic/Cape_Verde"
+    "timezone": "Atlantic/Cape_Verde",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 3937,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

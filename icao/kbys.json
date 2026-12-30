@@ -10,5 +10,21 @@
     "elevation": 2350,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 9631,
+            "width_ft": 175,
+            "surface": "GRE"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 6124,
+            "width_ft": 175,
+            "surface": "GRE"
+        }
+    ]
 }

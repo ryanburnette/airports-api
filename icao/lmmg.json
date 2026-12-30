@@ -10,5 +10,14 @@
     "elevation": 322,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Malta"
+    "timezone": "Europe/Malta",
+    "runways": [
+        {
+            "le_ident": "10H",
+            "he_ident": "28H",
+            "length_ft": 571,
+            "width_ft": null,
+            "surface": "CON"
+        }
+    ]
 }

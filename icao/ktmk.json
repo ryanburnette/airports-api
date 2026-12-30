@@ -10,5 +10,38 @@
     "elevation": 36,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 2920,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5001,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00475R13.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "FETUJ THREE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00475FETUJ.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,81 @@
     "elevation": 6451,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 6300,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504IYLY19.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504IZLZ19.PDF"
+            },
+            {
+                "name": "RNAV (RNP) X RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504RRX19.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504RRY1.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504RRY19.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504RRZ1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504RX1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504RZ19.PDF"
+            },
+            {
+                "name": "VOR RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504V1.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "GEYSER SIX (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504GEYSER.PDF"
+            },
+            {
+                "name": "TETON THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504TETON.PDF"
+            },
+            {
+                "name": "ALPIN FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504ALPIN.PDF"
+            },
+            {
+                "name": "DIVYD TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504DIVYD.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00504AD.PDF"
+            }
+        ]
+    }
 }

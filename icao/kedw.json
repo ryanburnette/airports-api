@@ -10,5 +10,81 @@
     "elevation": 2312,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "05L",
+            "he_ident": "23R",
+            "length_ft": 12000,
+            "width_ft": 200,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "05R",
+            "he_ident": "23L",
+            "length_ft": 15024,
+            "width_ft": 300,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 8000,
+            "width_ft": 50,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC/DME Z RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500HILDZ23L.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME Y RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500ILDY23L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500R5R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500R23L.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN Y RWY 05R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500VDTY5R.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN Y RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500VDTY23L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 05R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500HTZ5R.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500HTZ23L.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500AD.PDF"
+            },
+            {
+                "name": "AIRPORT DIAGRAM (ROGERS LAKEBED)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500ADROGERSLAKEBED.PDF"
+            },
+            {
+                "name": "AIRPORT DIAGRAM (ROSAMOND LAKEBED)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00500ADROSAMONDLAKEBED.PDF"
+            }
+        ]
+    }
 }

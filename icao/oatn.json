@@ -10,5 +10,14 @@
     "elevation": 4429,
     "utc_offset": 4.5,
     "_class": "U",
-    "timezone": "Asia/Kabul"
+    "timezone": "Asia/Kabul",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 7300,
+            "width_ft": 90,
+            "surface": "Concrete"
+        }
+    ]
 }

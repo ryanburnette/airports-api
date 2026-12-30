@@ -10,5 +10,54 @@
     "elevation": 85,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 6003,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5058,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00891IL10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00891R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00891R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00891R28.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00891R32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "LEEAH SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00891LEEAH.PDF"
+            }
+        ]
+    }
 }

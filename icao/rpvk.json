@@ -10,5 +10,14 @@
     "elevation": 14,
     "utc_offset": 8,
     "_class": "N",
-    "timezone": "Asia/Manila"
+    "timezone": "Asia/Manila",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 7175,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

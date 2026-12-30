@@ -10,5 +10,62 @@
     "elevation": 15,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5794,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 4467,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024I26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024R26.PDF"
+            },
+            {
+                "name": "VOR RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024V8.PDF"
+            },
+            {
+                "name": "COPTER LOC RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024COPTERL26.PDF"
+            },
+            {
+                "name": "COPTER VOR RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024COPTERV8.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ASTORIA THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024ASTORIA.PDF"
+            },
+            {
+                "name": "ASTORIA THREE (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00024ASTORIA_C.PDF"
+            }
+        ]
+    }
 }

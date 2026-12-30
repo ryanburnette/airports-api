@@ -10,5 +10,77 @@
     "elevation": 109,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 11760,
+            "width_ft": 300,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169HILZ8.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169HILZ26.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169ILY8.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169ILY26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169R26.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169HTZ8.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169HTZ26.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169TY8.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169TY26.PDF"
+            },
+            {
+                "name": "TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169TA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SEYMOUR FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169SEYMOUR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00169AD.PDF"
+            }
+        ]
+    }
 }

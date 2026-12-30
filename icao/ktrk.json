@@ -10,5 +10,60 @@
     "elevation": 5900,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 4650,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 7001,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021R20.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021RA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "TRUCK FIVE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021TRUCK.PDF"
+            },
+            {
+                "name": "TRUCK FIVE (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021TRUCK_C.PDF"
+            },
+            {
+                "name": "MOWGL TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021MOWGL.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06021AD.PDF"
+            }
+        ]
+    }
 }

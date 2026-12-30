@@ -10,5 +10,52 @@
     "elevation": 0,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212RA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CONLE FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212CONLE.PDF"
+            },
+            {
+                "name": "FOXHL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212FOXHL.PDF"
+            },
+            {
+                "name": "LINSE TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212LINSE.PDF"
+            },
+            {
+                "name": "TERPZ EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212TERPZ.PDF"
+            },
+            {
+                "name": "TERPZ EIGHT (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05212TERPZ_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "TRSTN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05326TRSTN.PDF"
+            },
+            {
+                "name": "TRSTN FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05326TRSTN_C.PDF"
+            }
+        ]
+    }
 }

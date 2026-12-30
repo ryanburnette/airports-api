@@ -10,5 +10,82 @@
     "elevation": 32,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 8016,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 7754,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IYL6.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IYL24.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IYL35.PDF"
+            },
+            {
+                "name": "ILS Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IZ6.PDF"
+            },
+            {
+                "name": "ILS Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IZ24.PDF"
+            },
+            {
+                "name": "ILS Z RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IZ35.PDF"
+            },
+            {
+                "name": "ILS Y RWY 24 (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459IY24SAC1_2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459R24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459R35.PDF"
+            },
+            {
+                "name": "TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459TA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00459AD.PDF"
+            }
+        ]
+    }
 }

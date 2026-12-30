@@ -10,5 +10,47 @@
     "elevation": 4170,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 5600,
+            "width_ft": 101,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6100,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 4102,
+            "width_ft": 62,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00231R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00231R26.PDF"
+            },
+            {
+                "name": "VOR RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00231V8.PDF"
+            }
+        ]
+    }
 }

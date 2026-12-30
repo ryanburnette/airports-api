@@ -10,5 +10,14 @@
     "elevation": 1460,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Zurich"
+    "timezone": "Europe/Zurich",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 4914,
+            "width_ft": 131,
+            "surface": "ASP"
+        }
+    ]
 }

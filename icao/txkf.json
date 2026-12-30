@@ -10,5 +10,14 @@
     "elevation": 12,
     "utc_offset": -4,
     "_class": "A",
-    "timezone": "Atlantic/Bermuda"
+    "timezone": "Atlantic/Bermuda",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 9705,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 1493,
     "utc_offset": -3,
     "_class": "N",
-    "timezone": "America/Cordoba"
+    "timezone": "America/Cordoba",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 11483,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

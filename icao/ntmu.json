@@ -10,5 +10,14 @@
     "elevation": 160,
     "utc_offset": -9.5,
     "_class": "U",
-    "timezone": "Pacific/Marquesas"
+    "timezone": "Pacific/Marquesas",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 2477,
+            "width_ft": 66,
+            "surface": "Asphalt"
+        }
+    ]
 }

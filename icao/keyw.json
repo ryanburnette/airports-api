@@ -10,5 +10,59 @@
     "elevation": 3,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5076,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606R27.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BUFTT ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606BUFTT.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "FNTSY ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606FNTSY.PDF"
+            },
+            {
+                "name": "FNTSY ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606FNTSY_C.PDF"
+            },
+            {
+                "name": "KRAKN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606KRAKN.PDF"
+            },
+            {
+                "name": "KRAKN ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606KRAKN_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00606AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 3020,
     "utc_offset": -7,
     "_class": "S",
-    "timezone": "America/Mazatlan"
+    "timezone": "America/Mazatlan",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 10171,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

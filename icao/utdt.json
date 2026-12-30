@@ -10,5 +10,14 @@
     "elevation": 1473,
     "utc_offset": 5,
     "_class": "U",
-    "timezone": "Asia/Dushanbe"
+    "timezone": "Asia/Dushanbe",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 7497,
+            "width_ft": 132,
+            "surface": "ASP"
+        }
+    ]
 }

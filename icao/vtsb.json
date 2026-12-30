@@ -10,5 +10,14 @@
     "elevation": 20,
     "utc_offset": 7,
     "_class": "U",
-    "timezone": "Asia/Bangkok"
+    "timezone": "Asia/Bangkok",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 1624,
     "utc_offset": 4,
     "_class": "N",
-    "timezone": "Asia/Tbilisi"
+    "timezone": "Asia/Tbilisi",
+    "runways": [
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 9843,
+            "width_ft": 147,
+            "surface": "CON"
+        }
+    ]
 }

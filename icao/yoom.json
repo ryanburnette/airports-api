@@ -10,5 +10,14 @@
     "elevation": 143,
     "utc_offset": 9.5,
     "_class": "O",
-    "timezone": "Australia/Adelaide"
+    "timezone": "Australia/Adelaide",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 5636,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

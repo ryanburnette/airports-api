@@ -10,5 +10,14 @@
     "elevation": 127,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Anguilla"
+    "timezone": "America/Anguilla",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 5462,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

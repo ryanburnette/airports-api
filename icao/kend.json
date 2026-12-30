@@ -10,5 +10,119 @@
     "elevation": 1307,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "17C",
+            "he_ident": "35C",
+            "length_ft": 9217,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 5024,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 9217,
+            "width_ft": 150,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 17C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135IL17C.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 35C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135IL35C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135R17C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135R17L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135R35C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135R35R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135RY17R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135RY35L.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VD17L.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VD35R.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 17C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VDT17C.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VDT17R.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 35C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VDT35C.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VDT35L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "APNEA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135APNEA.PDF"
+            },
+            {
+                "name": "BOZCO ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135BOZCO.PDF"
+            },
+            {
+                "name": "JACOX ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135JACOX.PDF"
+            },
+            {
+                "name": "SAPEE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135SAPEE.PDF"
+            },
+            {
+                "name": "VANCE ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135VANCE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00135AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 600,
     "utc_offset": 6.5,
     "_class": "U",
-    "timezone": "Asia/Rangoon"
+    "timezone": "Asia/Rangoon",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 4498,
+            "width_ft": 102,
+            "surface": "BIT"
+        }
+    ]
 }

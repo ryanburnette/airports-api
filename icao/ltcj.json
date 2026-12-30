@@ -10,5 +10,14 @@
     "elevation": 1822,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Istanbul"
+    "timezone": "Europe/Istanbul",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 10000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,102 @@
     "elevation": 173,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 9510,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 6847,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460IL6.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460IL24.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460IL33.PDF"
+            },
+            {
+                "name": "ILS RWY 06 (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460I6SAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 24 (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460I24SAC1_2.PDF"
+            },
+            {
+                "name": "ILS RWY 06 (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460I6C2_3.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460RRZ6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460RRZ24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460R33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460RY6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460RY24.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BRADLEY SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460BRADLEY.PDF"
+            },
+            {
+                "name": "THUMB ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460THUMB.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DEER PARK THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460DEERPARK.PDF"
+            },
+            {
+                "name": "STELA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460STELA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460AD.PDF"
+            }
+        ]
+    }
 }

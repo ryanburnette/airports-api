@@ -10,5 +10,21 @@
     "elevation": 29,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Oslo"
+    "timezone": "Europe/Oslo",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 8035,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 9369,
+            "width_ft": 197,
+            "surface": "ASP"
+        }
+    ]
 }

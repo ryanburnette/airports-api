@@ -10,5 +10,106 @@
     "elevation": 3877,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 4644,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 9000,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 1584,
+            "width_ft": 75,
+            "surface": "TURF"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 2989,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192IYLY27.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192IZLZ27.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192RRY27.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192RRZ9.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192RRZ27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192RX27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192RY9.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192VA.PDF"
+            },
+            {
+                "name": "VOR-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192VB.PDF"
+            },
+            {
+                "name": "COPTER VOR 258",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192COPTERV258.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DIVIDE TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192DIVIDE.PDF"
+            },
+            {
+                "name": "HELENA FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192HELENA.PDF"
+            },
+            {
+                "name": "SIEBE FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192SIEBE.PDF"
+            },
+            {
+                "name": "STAKK FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192STAKK.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00192AD.PDF"
+            }
+        ]
+    }
 }

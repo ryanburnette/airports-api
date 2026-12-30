@@ -10,5 +10,28 @@
     "elevation": 152,
     "utc_offset": 9,
     "_class": "U",
-    "timezone": "Asia/Tokyo"
+    "timezone": "Asia/Tokyo",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 2548,
+            "width_ft": 45,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 7380,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 1180,
+            "width_ft": 50,
+            "surface": "ASP"
+        }
+    ]
 }

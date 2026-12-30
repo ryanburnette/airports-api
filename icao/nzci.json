@@ -10,5 +10,14 @@
     "elevation": 43,
     "utc_offset": 12.75,
     "_class": "Z",
-    "timezone": "Pacific/Chatham"
+    "timezone": "Pacific/Chatham",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 4462,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

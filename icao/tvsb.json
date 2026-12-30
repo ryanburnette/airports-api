@@ -10,5 +10,14 @@
     "elevation": 15,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/St_Vincent"
+    "timezone": "America/St_Vincent",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 3609,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

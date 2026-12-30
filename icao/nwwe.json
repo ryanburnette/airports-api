@@ -10,5 +10,14 @@
     "elevation": 315,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Noumea"
+    "timezone": "Pacific/Noumea",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3608,
+            "width_ft": 76,
+            "surface": "ASP"
+        }
+    ]
 }

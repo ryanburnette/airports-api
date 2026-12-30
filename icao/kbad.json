@@ -10,5 +10,75 @@
     "elevation": 166,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 11758,
+            "width_ft": 299,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC W RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391HILW15.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391HILY33.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391HILZ33.PDF"
+            },
+            {
+                "name": "ILS OR LOC W RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391ILW33.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391ILY15.PDF"
+            },
+            {
+                "name": "ILS OR LOC Z RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391ILZ15.PDF"
+            },
+            {
+                "name": "HI-VOR/DME Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391HVDZ33.PDF"
+            },
+            {
+                "name": "VOR/DME Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391VDY33.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391HTZ15.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391HTZ33.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391TY15.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391TY33.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00391AD.PDF"
+            }
+        ]
+    }
 }

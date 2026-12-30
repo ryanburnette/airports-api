@@ -10,5 +10,42 @@
     "elevation": 392,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Paris"
+    "timezone": "Europe/Paris",
+    "runways": [
+        {
+            "le_ident": "08H",
+            "he_ident": "26H",
+            "length_ft": 1444,
+            "width_ft": 99,
+            "surface": "GRASS"
+        },
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 13829,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 8858,
+            "width_ft": 197,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 8858,
+            "width_ft": 197,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 13780,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

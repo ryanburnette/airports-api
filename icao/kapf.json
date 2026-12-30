@@ -10,5 +10,93 @@
     "elevation": 8,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 6600,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5001,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "NE",
+            "he_ident": "SW",
+            "length_ft": 1850,
+            "width_ft": 100,
+            "surface": "TURF"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) Z RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020RRZ5.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020RRZ23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020R32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020RY5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020RY23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CSHEL EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020CSHEL.PDF"
+            },
+            {
+                "name": "NAPLES SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020NAPLES.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "PIKKR SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020PIKKR.PDF"
+            },
+            {
+                "name": "SHFTY SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00154SHFTY.PDF"
+            },
+            {
+                "name": "SHFTY SIX (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00154SHFTY_C.PDF"
+            },
+            {
+                "name": "ZEILR SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020ZEILR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020AD.PDF"
+            }
+        ]
+    }
 }

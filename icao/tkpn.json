@@ -10,5 +10,14 @@
     "elevation": 14,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/St_Kitts"
+    "timezone": "America/St_Kitts",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3996,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 11,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Asia/Baghdad"
+    "timezone": "Asia/Baghdad",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 13124,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

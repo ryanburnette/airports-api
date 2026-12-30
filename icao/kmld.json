@@ -10,5 +10,21 @@
     "elevation": 4503,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 3918,
+            "width_ft": 75,
+            "surface": "TURF"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4946,
+            "width_ft": 60,
+            "surface": "ASP"
+        }
+    ]
 }

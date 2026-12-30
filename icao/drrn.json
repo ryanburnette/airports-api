@@ -10,5 +10,21 @@
     "elevation": 732,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Niamey"
+    "timezone": "Africa/Niamey",
+    "runways": [
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 10499,
+            "width_ft": 98,
+            "surface": "LAT"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "BITUM"
+        }
+    ]
 }

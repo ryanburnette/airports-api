@@ -10,5 +10,14 @@
     "elevation": 538,
     "utc_offset": 8,
     "_class": "N",
-    "timezone": "Asia/Makassar"
+    "timezone": "Asia/Makassar",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6890,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

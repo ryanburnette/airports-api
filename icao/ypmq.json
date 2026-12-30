@@ -10,5 +10,14 @@
     "elevation": 12,
     "utc_offset": 10,
     "_class": "O",
-    "timezone": "Australia/Sydney"
+    "timezone": "Australia/Sydney",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 5911,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

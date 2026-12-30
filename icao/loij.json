@@ -10,5 +10,21 @@
     "elevation": 2198,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Vienna"
+    "timezone": "Europe/Vienna",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 2461,
+            "width_ft": 59,
+            "surface": "ASPHALT"
+        },
+        {
+            "le_ident": "13G",
+            "he_ident": "31G",
+            "length_ft": 656,
+            "width_ft": 98,
+            "surface": "grass"
+        }
+    ]
 }

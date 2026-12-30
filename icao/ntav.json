@@ -10,5 +10,14 @@
     "elevation": 7,
     "utc_offset": -10,
     "_class": "N",
-    "timezone": "Pacific/Tahiti"
+    "timezone": "Pacific/Tahiti",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 4592,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

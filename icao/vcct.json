@@ -10,5 +10,14 @@
     "elevation": 6,
     "utc_offset": 5.5,
     "_class": "U",
-    "timezone": "Asia/Colombo"
+    "timezone": "Asia/Colombo",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 7850,
+            "width_ft": 85,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 95,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Berlin"
+    "timezone": "Europe/Berlin",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 2001,
+            "width_ft": 82,
+            "surface": ""
+        }
+    ]
 }

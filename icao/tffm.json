@@ -10,5 +10,14 @@
     "elevation": 16,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Guadeloupe"
+    "timezone": "America/Guadeloupe",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4068,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

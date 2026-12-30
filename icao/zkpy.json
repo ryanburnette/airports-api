@@ -10,5 +10,14 @@
     "elevation": 117,
     "utc_offset": 9,
     "_class": "U",
-    "timezone": "Asia/Pyongyang"
+    "timezone": "Asia/Pyongyang",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 11490,
+            "width_ft": 230,
+            "surface": "CON"
+        }
+    ]
 }

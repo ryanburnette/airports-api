@@ -10,5 +10,80 @@
     "elevation": 285,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 8500,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 7200,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010IL1.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010IL19.PDF"
+            },
+            {
+                "name": "ILS RWY 01 (SA CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010I1SAC2.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010RRZ1.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010RRZ19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010R28.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010RY1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010RY19.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ALBANY SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010ALBANY.PDF"
+            },
+            {
+                "name": "ALBANY SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010ALBANY_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00010AD.PDF"
+            }
+        ]
+    }
 }

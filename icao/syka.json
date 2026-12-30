@@ -10,5 +10,14 @@
     "elevation": 1520,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Guyana"
+    "timezone": "America/Guyana",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 2018,
+            "width_ft": 98,
+            "surface": "asp"
+        }
+    ]
 }

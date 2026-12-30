@@ -10,5 +10,40 @@
     "elevation": 400,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06075I25R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06075R25R.PDF"
+            },
+            {
+                "name": "LOC RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06075L25R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "LIVERMORE THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06075LIVERMORE.PDF"
+            },
+            {
+                "name": "LIVERMORE THREE (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06075LIVERMORE_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06075AD.PDF"
+            }
+        ]
+    }
 }

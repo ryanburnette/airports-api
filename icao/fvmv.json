@@ -10,5 +10,21 @@
     "elevation": 3595,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Harare"
+    "timezone": "Africa/Harare",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3937,
+            "width_ft": 59,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5663,
+            "width_ft": 59,
+            "surface": "BIT"
+        }
+    ]
 }

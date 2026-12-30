@@ -10,5 +10,14 @@
     "elevation": 20,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Wallis"
+    "timezone": "Pacific/Wallis",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 3609,
+            "width_ft": 98,
+            "surface": "UNK"
+        }
+    ]
 }

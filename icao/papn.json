@@ -10,5 +10,35 @@
     "elevation": 57,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 3280,
+            "width_ft": 75,
+            "surface": "GRVL-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10169R7.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10169R25.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ZILKO ONE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10169ZILKO.PDF"
+            }
+        ]
+    }
 }

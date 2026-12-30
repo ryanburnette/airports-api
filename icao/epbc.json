@@ -10,5 +10,21 @@
     "elevation": 352,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Warsaw"
+    "timezone": "Europe/Warsaw",
+    "runways": [
+        {
+            "le_ident": "10L",
+            "he_ident": "28R",
+            "length_ft": 3280,
+            "width_ft": 492,
+            "surface": "Grass"
+        },
+        {
+            "le_ident": "10R",
+            "he_ident": "28L",
+            "length_ft": 4265,
+            "width_ft": 295,
+            "surface": "CON"
+        }
+    ]
 }

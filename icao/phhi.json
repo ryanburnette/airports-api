@@ -10,5 +10,39 @@
     "elevation": 837,
     "utc_offset": -10,
     "_class": "A",
-    "timezone": "Pacific/Honolulu"
+    "timezone": "Pacific/Honolulu",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5608,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS)-C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00755RC.PDF"
+            },
+            {
+                "name": "VOR OR TACAN-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00755VTB.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "GECKO TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00755GECKO.PDF"
+            },
+            {
+                "name": "KOKO HEAD TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00755KOKOHEAD.PDF"
+            }
+        ]
+    }
 }

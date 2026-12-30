@@ -10,5 +10,21 @@
     "elevation": 778,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Prague"
+    "timezone": "Europe/Prague",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 2624,
+            "width_ft": 98,
+            "surface": "GRASS"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 8694,
+            "width_ft": 197,
+            "surface": "CON"
+        }
+    ]
 }

@@ -10,5 +10,90 @@
     "elevation": 187,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 5998,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 3997,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931IYLY23.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931IZLZ23.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931RRY23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931RX23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931RZ23.PDF"
+            },
+            {
+                "name": "ROUTE 80 VISUAL RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931ROUTE80_VIS23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MORRISTOWN SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931MORRISTOWN.PDF"
+            },
+            {
+                "name": "MORRISTOWN SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931MORRISTOWN_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JAIKE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890JAIKE.PDF"
+            },
+            {
+                "name": "JAIKE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890JAIKE_C.PDF"
+            },
+            {
+                "name": "MAZIE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890MAZIE.PDF"
+            },
+            {
+                "name": "WILKES-BARRE FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890WILKES-BARRE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00931AD.PDF"
+            }
+        ]
+    }
 }

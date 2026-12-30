@@ -10,5 +10,14 @@
     "elevation": 2838,
     "utc_offset": 4,
     "_class": "E",
-    "timezone": "Asia/Yerevan"
+    "timezone": "Asia/Yerevan",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 12631,
+            "width_ft": 184,
+            "surface": "ASP"
+        }
+    ]
 }

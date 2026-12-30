@@ -10,5 +10,14 @@
     "elevation": 40,
     "utc_offset": 7,
     "_class": "U",
-    "timezone": "Asia/Phnom_Penh"
+    "timezone": "Asia/Phnom_Penh",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 9843,
+            "width_ft": 144,
+            "surface": "ASP"
+        }
+    ]
 }

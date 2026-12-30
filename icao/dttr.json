@@ -10,5 +10,14 @@
     "elevation": 827,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Africa/Tunis"
+    "timezone": "Africa/Tunis",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 8858,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

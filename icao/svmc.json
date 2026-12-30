@@ -10,5 +10,21 @@
     "elevation": 239,
     "utc_offset": -4.5,
     "_class": "U",
-    "timezone": "America/Caracas"
+    "timezone": "America/Caracas",
+    "runways": [
+        {
+            "le_ident": "03L",
+            "he_ident": "21R",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "03R",
+            "he_ident": "21L",
+            "length_ft": 8202,
+            "width_ft": 98,
+            "surface": "PEM"
+        }
+    ]
 }

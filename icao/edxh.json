@@ -10,5 +10,28 @@
     "elevation": 8,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": ""
+    "timezone": "",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 1217,
+            "width_ft": 66,
+            "surface": "concrete"
+        },
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 846,
+            "width_ft": 39,
+            "surface": "concrete"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 1574,
+            "width_ft": 98,
+            "surface": "concrete"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 22,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Nauru"
+    "timezone": "Pacific/Nauru",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 7054,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

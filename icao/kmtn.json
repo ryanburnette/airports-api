@@ -10,5 +10,111 @@
     "elevation": 21,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 6999,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222IL33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222R33.PDF"
+            },
+            {
+                "name": "LOC RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222L15.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CONLE FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222CONLE.PDF"
+            },
+            {
+                "name": "FOXHL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222FOXHL.PDF"
+            },
+            {
+                "name": "LINSE TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222LINSE.PDF"
+            },
+            {
+                "name": "TERPZ EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222TERPZ.PDF"
+            },
+            {
+                "name": "TERPZ EIGHT (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222TERPZ_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ANTHM FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804ANTHM.PDF"
+            },
+            {
+                "name": "ANTHM FIVE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804ANTHM_C.PDF"
+            },
+            {
+                "name": "ANTHM FIVE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804ANTHM_C2.PDF"
+            },
+            {
+                "name": "MIIDY FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804MIIDY.PDF"
+            },
+            {
+                "name": "MIIDY FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804MIIDY_C.PDF"
+            },
+            {
+                "name": "RAVNN NINE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804RAVNN.PDF"
+            },
+            {
+                "name": "RAVNN NINE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804RAVNN_C.PDF"
+            },
+            {
+                "name": "RAVNN NINE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804RAVNN_C2.PDF"
+            },
+            {
+                "name": "TRISH FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804TRISH.PDF"
+            },
+            {
+                "name": "TRISH FIVE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804TRISH_C.PDF"
+            },
+            {
+                "name": "WESTMINSTER SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00804WESTMINSTER.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05222AD.PDF"
+            }
+        ]
+    }
 }

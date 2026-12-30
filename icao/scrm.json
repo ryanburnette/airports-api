@@ -10,5 +10,14 @@
     "elevation": 147,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Antarctica/South_Pole"
+    "timezone": "Antarctica/South_Pole",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4238,
+            "width_ft": 125,
+            "surface": "GRE"
+        }
+    ]
 }

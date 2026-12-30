@@ -10,5 +10,14 @@
     "elevation": 39,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Brussels"
+    "timezone": "Europe/Brussels",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4954,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

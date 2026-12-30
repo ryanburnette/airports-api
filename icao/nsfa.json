@@ -10,5 +10,14 @@
     "elevation": 58,
     "utc_offset": 13,
     "_class": "U",
-    "timezone": "Pacific/Apia"
+    "timezone": "Pacific/Apia",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 10,
     "utc_offset": 4,
     "_class": "U",
-    "timezone": "Indian/Mahe"
+    "timezone": "Indian/Mahe",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 3035,
+            "width_ft": 75,
+            "surface": "CON"
+        }
+    ]
 }

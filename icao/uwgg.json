@@ -10,5 +10,35 @@
     "elevation": 256,
     "utc_offset": 4,
     "_class": "N",
-    "timezone": "Europe/Moscow"
+    "timezone": "Europe/Moscow",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 1640,
+            "width_ft": 72,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 1969,
+            "width_ft": 72,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18L",
+            "he_ident": "36R",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18R",
+            "he_ident": "36L",
+            "length_ft": 9203,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

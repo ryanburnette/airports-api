@@ -10,5 +10,14 @@
     "elevation": 251,
     "utc_offset": -4,
     "_class": "E",
-    "timezone": "America/Thule"
+    "timezone": "America/Thule",
+    "runways": [
+        {
+            "le_ident": "08T",
+            "he_ident": "26T",
+            "length_ft": 9997,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

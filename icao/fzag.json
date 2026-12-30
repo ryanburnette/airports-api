@@ -10,5 +10,14 @@
     "elevation": 89,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Kinshasa"
+    "timezone": "Africa/Kinshasa",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 4864,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

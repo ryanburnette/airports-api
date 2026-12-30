@@ -10,5 +10,21 @@
     "elevation": 262,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Berlin"
+    "timezone": "Europe/Berlin",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 3937,
+            "width_ft": 92,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "05R",
+            "he_ident": "23L",
+            "length_ft": 3937,
+            "width_ft": 131,
+            "surface": "GRS"
+        }
+    ]
 }

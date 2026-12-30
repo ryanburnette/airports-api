@@ -10,5 +10,39 @@
     "elevation": 957,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 5000,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05042R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05042R20.PDF"
+            },
+            {
+                "name": "LOC RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05042L20.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DANEI THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00107DANEI.PDF"
+            }
+        ]
+    }
 }

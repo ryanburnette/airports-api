@@ -10,5 +10,254 @@
     "elevation": 20,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04L",
+            "he_ident": "22R",
+            "length_ft": 7864,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "04R",
+            "he_ident": "22L",
+            "length_ft": 10006,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 7001,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5000,
+            "width_ft": 100,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "15L",
+            "he_ident": "33R",
+            "length_ft": 2557,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15R",
+            "he_ident": "33L",
+            "length_ft": 10083,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 04R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058IL4R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 15R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058IL15R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 22L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058IL22L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058IL27.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 33L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058IL33L.PDF"
+            },
+            {
+                "name": "ILS RWY 04R (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058I4RSAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 33L (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058I33LSAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 04R (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058I4RC2_3.PDF"
+            },
+            {
+                "name": "ILS RWY 33L (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058I33LC2_3.PDF"
+            },
+            {
+                "name": "RNAV (RNP) X RWY 33L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058RRX33L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058R4L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058R4R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058R15R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058R27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058R32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 22L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058RX22L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 22L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058RY22L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 33L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058RZ33L.PDF"
+            },
+            {
+                "name": "LIGHT VISUAL RWY 33L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058LIGHT_VIS33L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BLZZR SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058BLZZR.PDF"
+            },
+            {
+                "name": "BLZZR SIX (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058BLZZR_C.PDF"
+            },
+            {
+                "name": "BRUWN SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058BRUWN.PDF"
+            },
+            {
+                "name": "BRUWN SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058BRUWN_C.PDF"
+            },
+            {
+                "name": "CELTK SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058CELTK.PDF"
+            },
+            {
+                "name": "CELTK SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058CELTK_C.PDF"
+            },
+            {
+                "name": "HYLND SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058HYLND.PDF"
+            },
+            {
+                "name": "HYLND SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058HYLND_C.PDF"
+            },
+            {
+                "name": "LBSTA EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058LBSTA.PDF"
+            },
+            {
+                "name": "LBSTA EIGHT (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058LBSTA_C.PDF"
+            },
+            {
+                "name": "LOGAN FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058LOGAN.PDF"
+            },
+            {
+                "name": "LOGAN FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058LOGAN_C.PDF"
+            },
+            {
+                "name": "PATSS SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058PATSS.PDF"
+            },
+            {
+                "name": "PATSS SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058PATSS_C.PDF"
+            },
+            {
+                "name": "REVSS SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058REVSS.PDF"
+            },
+            {
+                "name": "REVSS SIX (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058REVSS_C.PDF"
+            },
+            {
+                "name": "SSOXS SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058SSOXS.PDF"
+            },
+            {
+                "name": "SSOXS SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058SSOXS_C.PDF"
+            },
+            {
+                "name": "WYLYY FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058WYLYY.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JFUND TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058JFUND.PDF"
+            },
+            {
+                "name": "JFUND TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058JFUND_C.PDF"
+            },
+            {
+                "name": "JFUND TWO (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058JFUND_C2.PDF"
+            },
+            {
+                "name": "OOSHN FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058OOSHN.PDF"
+            },
+            {
+                "name": "OOSHN FIVE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058OOSHN_C.PDF"
+            },
+            {
+                "name": "ROBUC THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058ROBUC.PDF"
+            },
+            {
+                "name": "ROBUC THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058ROBUC_C.PDF"
+            },
+            {
+                "name": "ROBUC THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058ROBUC_C2.PDF"
+            },
+            {
+                "name": "WOONS TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058WOONS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058AD.PDF"
+            }
+        ]
+    }
 }

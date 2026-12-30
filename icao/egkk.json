@@ -10,5 +10,21 @@
     "elevation": 202,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/London"
+    "timezone": "Europe/London",
+    "runways": [
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 8402,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 10883,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

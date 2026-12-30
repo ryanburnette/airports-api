@@ -10,5 +10,14 @@
     "elevation": 6,
     "utc_offset": 5,
     "_class": "U",
-    "timezone": "Indian/Maldives"
+    "timezone": "Indian/Maldives",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5905,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

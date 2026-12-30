@@ -10,5 +10,14 @@
     "elevation": 95,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Banjul"
+    "timezone": "Africa/Banjul",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 2431,
     "utc_offset": 1,
     "_class": "U",
-    "timezone": "Africa/Luanda"
+    "timezone": "Africa/Luanda",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5906,
+            "width_ft": 68,
+            "surface": "ASP"
+        }
+    ]
 }

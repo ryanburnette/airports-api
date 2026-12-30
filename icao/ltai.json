@@ -10,5 +10,28 @@
     "elevation": 177,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Istanbul"
+    "timezone": "Europe/Istanbul",
+    "runways": [
+        {
+            "le_ident": "18C",
+            "he_ident": "36C",
+            "length_ft": 11155,
+            "width_ft": 148,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "18L",
+            "he_ident": "36R",
+            "length_ft": 11155,
+            "width_ft": 148,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "18R",
+            "he_ident": "36L",
+            "length_ft": 9811,
+            "width_ft": 148,
+            "surface": "ASPH"
+        }
+    ]
 }

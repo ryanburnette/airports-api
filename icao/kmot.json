@@ -10,5 +10,66 @@
     "elevation": 1716,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6348,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 7700,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635IL31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635R31.PDF"
+            },
+            {
+                "name": "LOC BC RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635LBC13.PDF"
+            },
+            {
+                "name": "VOR RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635V13.PDF"
+            },
+            {
+                "name": "VOR RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635V31.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00635AD.PDF"
+            }
+        ]
+    }
 }

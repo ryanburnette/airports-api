@@ -10,5 +10,14 @@
     "elevation": 165,
     "utc_offset": -3,
     "_class": "E",
-    "timezone": "America/Godthab"
+    "timezone": "America/Godthab",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 9219,
+            "width_ft": 197,
+            "surface": "ASP"
+        }
+    ]
 }

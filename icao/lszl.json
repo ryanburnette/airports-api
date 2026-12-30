@@ -10,5 +10,28 @@
     "elevation": 650,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Zurich"
+    "timezone": "Europe/Zurich",
+    "runways": [
+        {
+            "le_ident": "08C",
+            "he_ident": "26C",
+            "length_ft": 2297,
+            "width_ft": 98,
+            "surface": "GRASS"
+        },
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 2625,
+            "width_ft": 75,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 2297,
+            "width_ft": 98,
+            "surface": "GRASS"
+        }
+    ]
 }

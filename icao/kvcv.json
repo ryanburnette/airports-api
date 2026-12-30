@@ -10,5 +10,56 @@
     "elevation": 2885,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 9138,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 13052,
+            "width_ft": 150,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00794R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00794R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00794R21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00794R35.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ETHER ONE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00794ETHER.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00794AD.PDF"
+            }
+        ]
+    }
 }

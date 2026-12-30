@@ -10,5 +10,14 @@
     "elevation": 142,
     "utc_offset": 1,
     "_class": "U",
-    "timezone": "Europe/Paris"
+    "timezone": "Europe/Paris",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 2733,
+            "width_ft": 79,
+            "surface": "paved"
+        }
+    ]
 }

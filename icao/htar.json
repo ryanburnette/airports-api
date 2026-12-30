@@ -10,5 +10,14 @@
     "elevation": 4550,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Dar_es_Salaam"
+    "timezone": "Africa/Dar_es_Salaam",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5377,
+            "width_ft": 105,
+            "surface": "BIT"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 2075,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Mbabane"
+    "timezone": "Africa/Mbabane",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 8530,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

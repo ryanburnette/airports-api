@@ -10,5 +10,132 @@
     "elevation": 439,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 2900,
+            "width_ft": 75,
+            "surface": "GRVL"
+        },
+        {
+            "le_ident": "02L",
+            "he_ident": "20R",
+            "length_ft": 11800,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "02R",
+            "he_ident": "20L",
+            "length_ft": 4510,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "02W",
+            "he_ident": "20W",
+            "length_ft": 5400,
+            "width_ft": 100,
+            "surface": "WATER"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS Y OR LOC Y RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234HIYLY20R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 02L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234IL2L.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234IZLZ20R.PDF"
+            },
+            {
+                "name": "ILS RWY 02L (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234I2LSAC1.PDF"
+            },
+            {
+                "name": "ILS Z RWY 20R (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234IZ20RSAC1_2.PDF"
+            },
+            {
+                "name": "ILS RWY 02L (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234I2LC2_3.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 02L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234RRZ2L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234RRZ20R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234R2R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234R20L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 02L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234RY2L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234RY20R.PDF"
+            },
+            {
+                "name": "TACAN RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234T20R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DRRLL FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234DRRLL.PDF"
+            },
+            {
+                "name": "GALENA EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234GALENA.PDF"
+            },
+            {
+                "name": "MCKINLEY FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234MCKINLEY.PDF"
+            },
+            {
+                "name": "PUYVO FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234PUYVO.PDF"
+            },
+            {
+                "name": "RDFLG FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234RDFLG.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "HRDNG FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234HRDNG.PDF"
+            },
+            {
+                "name": "LIBER SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234LIBER.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01234AD.PDF"
+            }
+        ]
+    }
 }

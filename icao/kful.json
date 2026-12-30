@@ -10,5 +10,58 @@
     "elevation": 96,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136R24.PDF"
+            },
+            {
+                "name": "LOC/DME RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136LD24.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ANAHEIM TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136ANAHEIM.PDF"
+            },
+            {
+                "name": "ANAHEIM TWO, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136ANAHEIM_C.PDF"
+            },
+            {
+                "name": "HAWWC THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136HAWWC.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "EMMLN THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00236EMMLN.PDF"
+            },
+            {
+                "name": "EMMLN THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00236EMMLN_C.PDF"
+            },
+            {
+                "name": "KAYOH EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00236KAYOH.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05136AD.PDF"
+            }
+        ]
+    }
 }

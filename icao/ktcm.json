@@ -10,5 +10,114 @@
     "elevation": 322,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 10108,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "160",
+            "he_ident": "340",
+            "length_ft": 3000,
+            "width_ft": 60,
+            "surface": "ASPH"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414IL16.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414IL34.PDF"
+            },
+            {
+                "name": "ILS RWY 34 (CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414I34C2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414R34.PDF"
+            },
+            {
+                "name": "TACAN RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414T16.PDF"
+            },
+            {
+                "name": "TACAN RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414T34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ALDER TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414ALDER.PDF"
+            },
+            {
+                "name": "MOCAA FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414MOCAA.PDF"
+            },
+            {
+                "name": "OLYMPIC FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414OLYMPIC.PDF"
+            },
+            {
+                "name": "PUGET SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414PUGET.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ADYMS THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414ADYMS.PDF"
+            },
+            {
+                "name": "ADYMS THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414ADYMS_C.PDF"
+            },
+            {
+                "name": "ARRIE NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414ARRIE.PDF"
+            },
+            {
+                "name": "ELLENSBURG FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414ELLENSBURG.PDF"
+            },
+            {
+                "name": "GLASR THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582GLASR.PDF"
+            },
+            {
+                "name": "GLASR THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582GLASR_C.PDF"
+            },
+            {
+                "name": "JAWBN SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582JAWBN.PDF"
+            },
+            {
+                "name": "WHYTE SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414WHYTE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00414AD.PDF"
+            }
+        ]
+    }
 }

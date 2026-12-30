@@ -10,5 +10,14 @@
     "elevation": 863,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Bamako"
+    "timezone": "Africa/Bamako",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 6923,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

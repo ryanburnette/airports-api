@@ -10,5 +10,21 @@
     "elevation": 4173,
     "utc_offset": -7,
     "_class": "N",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 5760,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 4095,
+            "width_ft": 100,
+            "surface": "GRE"
+        }
+    ]
 }

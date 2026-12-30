@@ -10,5 +10,14 @@
     "elevation": 31,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Monrovia"
+    "timezone": "Africa/Monrovia",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 11000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,80 @@
     "elevation": 1870,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "03L",
+            "he_ident": "21R",
+            "length_ft": 10120,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "03R",
+            "he_ident": "21L",
+            "length_ft": 10051,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 21L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227HILZ21L.PDF"
+            },
+            {
+                "name": "ILS OR LOC X RWY 21L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227ILX21L.PDF"
+            },
+            {
+                "name": "LOC Y RWY 21L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227LY21L.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 03R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227HT3R.PDF"
+            },
+            {
+                "name": "HI-TACAN Y RWY 21L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227HTY21L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 21L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227HTZ21L.PDF"
+            },
+            {
+                "name": "TACAN X RWY 21L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227TX21L.PDF"
+            },
+            {
+                "name": "SIN CITY VISUAL RWY 03L/R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227SINCITY_VIS3LR.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DREAM SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227DREAM.PDF"
+            },
+            {
+                "name": "FYTTR SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227FYTTR.PDF"
+            },
+            {
+                "name": "MORMON MESA EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227MORMONMESA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00227AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,28 @@
     "elevation": 6145,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 3440,
+            "width_ft": 60,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 4500,
+            "width_ft": 40,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 4500,
+            "width_ft": 42,
+            "surface": "ASP"
+        }
+    ]
 }

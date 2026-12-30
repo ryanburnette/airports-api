@@ -10,5 +10,106 @@
     "elevation": 50,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 8000,
+            "width_ft": 198,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 8000,
+            "width_ft": 198,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 8000,
+            "width_ft": 197,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 8000,
+            "width_ft": 198,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS W OR LOC W RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918HIWLW13R.PDF"
+            },
+            {
+                "name": "HI-ILS Y OR LOC Y RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918HIYLY13R.PDF"
+            },
+            {
+                "name": "ILS X OR LOC X RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918IXLX13R.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918IZLZ13R.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918HTZ13R.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918HTZ35R.PDF"
+            },
+            {
+                "name": "TACAN RWY 13L/R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918T13LR.PDF"
+            },
+            {
+                "name": "TACAN RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918T17L.PDF"
+            },
+            {
+                "name": "TACAN RWY 31L/R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918T31LR.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918TY17R.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918TY35R.PDF"
+            },
+            {
+                "name": "TACAN Z RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918TZ17R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "KINGSVILLE FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918KINGSVILLE.PDF"
+            },
+            {
+                "name": "KINGSVILLE FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918KINGSVILLE_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00918AD.PDF"
+            }
+        ]
+    }
 }

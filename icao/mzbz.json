@@ -10,5 +10,14 @@
     "elevation": 15,
     "utc_offset": -6,
     "_class": "U",
-    "timezone": "America/Belize"
+    "timezone": "America/Belize",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 9678,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 2027,
     "utc_offset": -6,
     "_class": "U",
-    "timezone": "America/El_Salvador"
+    "timezone": "America/El_Salvador",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 7349,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

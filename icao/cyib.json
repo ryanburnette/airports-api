@@ -10,5 +10,14 @@
     "elevation": 1408,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/Coral_Harbour"
+    "timezone": "America/Coral_Harbour",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 3500,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

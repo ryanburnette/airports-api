@@ -10,5 +10,33 @@
     "elevation": 108,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 2502,
+            "width_ft": 100,
+            "surface": "ASPH-E"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05786R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05786R28.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05786VD10.PDF"
+            }
+        ]
+    }
 }

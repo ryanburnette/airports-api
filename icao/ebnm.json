@@ -10,5 +10,21 @@
     "elevation": 594,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Brussels"
+    "timezone": "Europe/Brussels",
+    "runways": [
+        {
+            "le_ident": "06L",
+            "he_ident": "24R",
+            "length_ft": 2064,
+            "width_ft": 164,
+            "surface": "grass"
+        },
+        {
+            "le_ident": "06R",
+            "he_ident": "24L",
+            "length_ft": 2264,
+            "width_ft": 82,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,75 @@
     "elevation": 26,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 7193,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 2636,
+            "width_ft": 60,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 6286,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06178IL4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06178R4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06178R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06178R22.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06178R33.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "LUBBR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00640LUBBR.PDF"
+            },
+            {
+                "name": "LUBBR FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00640LUBBR_C.PDF"
+            },
+            {
+                "name": "PIKKR SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020PIKKR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06178AD.PDF"
+            }
+        ]
+    }
 }

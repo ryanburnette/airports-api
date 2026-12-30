@@ -10,5 +10,42 @@
     "elevation": 1966,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Berlin"
+    "timezone": "Europe/Berlin",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 1640,
+            "width_ft": 98,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "12G",
+            "he_ident": "30G",
+            "length_ft": 984,
+            "width_ft": 98,
+            "surface": "GRASS"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5315,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13G",
+            "he_ident": "31G",
+            "length_ft": 820,
+            "width_ft": 98,
+            "surface": "GRASS"
+        },
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 1969,
+            "width_ft": 98,
+            "surface": "GRS"
+        }
+    ]
 }

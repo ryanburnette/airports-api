@@ -10,5 +10,14 @@
     "elevation": 62,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Indian/Comoro"
+    "timezone": "Indian/Comoro",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 4429,
+            "width_ft": 92,
+            "surface": "ASP"
+        }
+    ]
 }

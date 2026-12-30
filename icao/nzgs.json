@@ -10,5 +10,42 @@
     "elevation": 15,
     "utc_offset": 12,
     "_class": "Z",
-    "timezone": "Pacific/Auckland"
+    "timezone": "Pacific/Auckland",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 3773,
+            "width_ft": 197,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3839,
+            "width_ft": 197,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": null,
+            "width_ft": null,
+            "surface": "UNK"
+        },
+        {
+            "le_ident": "14L",
+            "he_ident": "32R",
+            "length_ft": 2503,
+            "width_ft": 197,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "14R",
+            "he_ident": "32L",
+            "length_ft": 4298,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

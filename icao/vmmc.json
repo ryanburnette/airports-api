@@ -10,5 +10,14 @@
     "elevation": 20,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Macau"
+    "timezone": "Asia/Macau",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 10544,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

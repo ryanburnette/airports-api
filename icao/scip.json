@@ -10,5 +10,14 @@
     "elevation": 227,
     "utc_offset": -6,
     "_class": "S",
-    "timezone": "Pacific/Easter"
+    "timezone": "Pacific/Easter",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 10827,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

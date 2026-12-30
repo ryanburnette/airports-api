@@ -10,5 +10,14 @@
     "elevation": 1322,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Damascus"
+    "timezone": "Asia/Damascus",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9449,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 3510,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Kampala"
+    "timezone": "Africa/Kampala",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 10314,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

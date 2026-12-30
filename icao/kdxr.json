@@ -10,5 +10,68 @@
     "elevation": 458,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 4421,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 3135,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05272R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05272RY8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05272RZ8.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05272RA.PDF"
+            },
+            {
+                "name": "LOC RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05272L8.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "EEGOR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651EEGOR.PDF"
+            },
+            {
+                "name": "NOBBI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00289NOBBI.PDF"
+            },
+            {
+                "name": "VALRE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651VALRE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05272AD.PDF"
+            }
+        ]
+    }
 }

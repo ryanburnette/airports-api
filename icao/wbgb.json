@@ -10,5 +10,14 @@
     "elevation": 74,
     "utc_offset": 8,
     "_class": "N",
-    "timezone": "Asia/Kuala_Lumpur"
+    "timezone": "Asia/Kuala_Lumpur",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 9006,
+            "width_ft": 147,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 122,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/Toronto"
+    "timezone": "America/Toronto",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 3519,
+            "width_ft": 100,
+            "surface": "GRAVEL"
+        }
+    ]
 }

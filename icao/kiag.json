@@ -10,5 +10,70 @@
     "elevation": 589,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5188,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 9826,
+            "width_ft": 150,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614IYLY28.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614IZLZ28.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614R28.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614RY24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614RZ24.PDF"
+            },
+            {
+                "name": "TACAN RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614T28.PDF"
+            },
+            {
+                "name": "NDB RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614N28.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00614AD.PDF"
+            }
+        ]
+    }
 }

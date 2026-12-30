@@ -10,5 +10,14 @@
     "elevation": 131,
     "utc_offset": -6,
     "_class": "U",
-    "timezone": "America/Costa_Rica"
+    "timezone": "America/Costa_Rica",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 4265,
+            "width_ft": 49,
+            "surface": "ASP"
+        }
+    ]
 }

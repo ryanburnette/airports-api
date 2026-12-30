@@ -10,5 +10,14 @@
     "elevation": 3360,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Lusaka"
+    "timezone": "Africa/Lusaka",
+    "runways": [
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 4823,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

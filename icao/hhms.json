@@ -10,5 +10,14 @@
     "elevation": 194,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Asmera"
+    "timezone": "Africa/Asmera",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 11483,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

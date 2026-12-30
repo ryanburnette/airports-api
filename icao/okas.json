@@ -10,5 +10,21 @@
     "elevation": 472,
     "utc_offset": 3,
     "_class": "A",
-    "timezone": "Asia/Kuwait"
+    "timezone": "Asia/Kuwait",
+    "runways": [
+        {
+            "le_ident": "12L",
+            "he_ident": "30R",
+            "length_ft": 9805,
+            "width_ft": 132,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "12R",
+            "he_ident": "30L",
+            "length_ft": 9805,
+            "width_ft": 146,
+            "surface": "PEM"
+        }
+    ]
 }

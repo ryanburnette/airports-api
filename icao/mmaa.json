@@ -10,5 +10,21 @@
     "elevation": 16,
     "utc_offset": -6,
     "_class": "S",
-    "timezone": "America/Mexico_City"
+    "timezone": "America/Mexico_City",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5579,
+            "width_ft": 115,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 10832,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 151,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Douala"
+    "timezone": "Africa/Douala",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 4512,
+            "width_ft": 151,
+            "surface": "ASP"
+        }
+    ]
 }

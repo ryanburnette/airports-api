@@ -10,5 +10,85 @@
     "elevation": 1335,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 8800,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251IL14.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251RRZ14.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251RRZ32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251RY14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251RY32.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-D",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251RD.PDF"
+            },
+            {
+                "name": "LOC/DME BC-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251LDBCB.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251VD14.PDF"
+            },
+            {
+                "name": "VOR/DME-C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251VDC.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BLAAZ ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251BLAAZ.PDF"
+            },
+            {
+                "name": "EAGLE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251EAGLE.PDF"
+            },
+            {
+                "name": "JACKSON ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251JACKSON.PDF"
+            },
+            {
+                "name": "KLAMATH FALLS ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251KLAMATHFALLS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00251AD.PDF"
+            }
+        ]
+    }
 }

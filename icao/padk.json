@@ -10,5 +10,57 @@
     "elevation": 18,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 7790,
+            "width_ft": 200,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244IYLY23.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244IZLZ23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244R23.PDF"
+            },
+            {
+                "name": "TACAN RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244T23.PDF"
+            },
+            {
+                "name": "NDB/DME RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244ND23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "JALEX THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244JALEX.PDF"
+            },
+            {
+                "name": "TTAUN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244TTAUN.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01244AD.PDF"
+            }
+        ]
+    }
 }

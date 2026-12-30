@@ -10,5 +10,21 @@
     "elevation": 279,
     "utc_offset": 5,
     "_class": "U",
-    "timezone": "Asia/Ashgabat"
+    "timezone": "Asia/Ashgabat",
+    "runways": [
+        {
+            "le_ident": "16L",
+            "he_ident": "34R",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "16R",
+            "he_ident": "34L",
+            "length_ft": 11483,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

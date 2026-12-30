@@ -10,5 +10,14 @@
     "elevation": 83,
     "utc_offset": -3,
     "_class": "S",
-    "timezone": "America/Fortaleza"
+    "timezone": "America/Fortaleza",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 9039,
+            "width_ft": 148,
+            "surface": "ASPH"
+        }
+    ]
 }

@@ -10,5 +10,90 @@
     "elevation": 82,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 5517,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 6833,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704IL14.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704RRZ14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704R19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704R32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704RY14.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DEEZZ SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704DEEZZ.PDF"
+            },
+            {
+                "name": "REPUBLIC ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704REPUBLIC.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "PARCH FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00610PARCH.PDF"
+            },
+            {
+                "name": "PAWLN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00610PAWLN.PDF"
+            },
+            {
+                "name": "PUCKY ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00610PUCKY.PDF"
+            },
+            {
+                "name": "SARDI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948SARDI.PDF"
+            },
+            {
+                "name": "SARDI ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948SARDI_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00704AD.PDF"
+            }
+        ]
+    }
 }

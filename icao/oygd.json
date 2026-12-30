@@ -10,5 +10,14 @@
     "elevation": 134,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Asia/Aden"
+    "timezone": "Asia/Aden",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 8858,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

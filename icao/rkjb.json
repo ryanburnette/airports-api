@@ -10,5 +10,14 @@
     "elevation": 35,
     "utc_offset": 9,
     "_class": "U",
-    "timezone": "Asia/Seoul"
+    "timezone": "Asia/Seoul",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 9186,
+            "width_ft": null,
+            "surface": "concrete"
+        }
+    ]
 }

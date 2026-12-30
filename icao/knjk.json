@@ -10,5 +10,58 @@
     "elevation": -42,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9503,
+            "width_ft": 200,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 6825,
+            "width_ft": 200,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472R30.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472VD30.PDF"
+            },
+            {
+                "name": "TACAN RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472T26.PDF"
+            },
+            {
+                "name": "TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472TA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00472AD.PDF"
+            }
+        ]
+    }
 }

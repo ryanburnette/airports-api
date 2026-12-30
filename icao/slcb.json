@@ -10,5 +10,21 @@
     "elevation": 8360,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/La_Paz"
+    "timezone": "America/La_Paz",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8692,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 12460,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

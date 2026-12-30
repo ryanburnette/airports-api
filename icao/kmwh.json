@@ -10,5 +10,115 @@
     "elevation": 1189,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 10000,
+            "width_ft": 100,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3500,
+            "width_ft": 90,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "14L",
+            "he_ident": "32R",
+            "length_ft": 13503,
+            "width_ft": 200,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "14R",
+            "he_ident": "32L",
+            "length_ft": 2936,
+            "width_ft": 75,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 3327,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961IL32R.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RRZ4.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RRZ14L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RRZ22.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RRZ32R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RY4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RY14L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RY22.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961RY32R.PDF"
+            },
+            {
+                "name": "VOR RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961V4.PDF"
+            },
+            {
+                "name": "VOR RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961V22.PDF"
+            },
+            {
+                "name": "VOR RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961V32R.PDF"
+            },
+            {
+                "name": "VOR-1 RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961V1_14L.PDF"
+            },
+            {
+                "name": "VOR-3 RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961V3_14L.PDF"
+            },
+            {
+                "name": "NDB RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961N32R.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00961AD.PDF"
+            }
+        ]
+    }
 }

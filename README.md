@@ -29,8 +29,10 @@ Airport, use `kjax.json` even if you searched for its IATA code, `JAX`.
 curl -fsSL https://ryanburnette.github.io/airports-api/icao/kjax.json
 ```
 
-The [checked-in record](icao/kjax.json) below can differ from the published
-response until the next release.
+The CSV and `icao.json` contain the same summary fields as before. Individual
+responses keep all of those fields and add optional `runways` and `faa_charts`
+when data is available. The example below shows the summary fields only.
+See [the complete Jacksonville record](icao/kjax.json) for the nested data.
 
 ```json
 {
@@ -64,8 +66,8 @@ uses [`DJT` and `KDJT`](https://flydjt.org/about/name-change-faqs/). Searches fo
 
 ### Runways
 
-Expand **Runways** on the airport card or fetch [`ui/runways.json`](ui/runways.json)
-and look up the uppercase identifier, such as `KEVB` or `KDJT`. Each entry lists
+Expand **Runways and FAA charts** on the airport card or read `runways` in the
+individual response, such as [KEVB](icao/kevb.json). Each entry lists
 both runway ends, full length and width in feet, and the source surface code.
 Unknown dimensions are `null`.
 
@@ -73,6 +75,18 @@ The December 29, 2026 snapshot includes 7,498 runways at 5,284 airports. It
 excludes rows marked closed or missing either end identifier. Missing data
 does not mean an airport has no runways. Full length can include displaced
 thresholds and overruns. Use current charts and NOTAMs for flight planning.
+
+### FAA chart links
+
+`faa_charts` lists the [FAA terminal procedure charts](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/)
+matched by ICAO identifier. Each available group (`approaches`, `departures`,
+`arrivals`, `airport_diagrams`) contains chart names and PDF URLs. Continuation
+pages appear separately. The catalog contains no coded navigation instructions.
+
+Check the cycle’s UTC timestamps before using a link. The homepage enables
+PDF links from `effective_from` up to, but excluding, `effective_until`. The
+JSON retains the dated URLs even after that window closes. An omitted group
+means no matching entry in this snapshot.
 
 ## Preview locally
 
@@ -115,7 +129,9 @@ go test bin/*.go
 go vet bin/*.go
 ```
 
-The generator writes `icao.json` and `icao/<code>.json`. It lists rows without
+The generator joins the checked-in `ui/runways.json` and
+`airport-data/charts.json` by identifier for the individual files only.
+It writes `icao.json` and `icao/<code>.json`. It lists rows without
 identifiers in `errors.log`. Duplicate identifiers, invalid numbers and
 malformed CSV fail validation before any files are written. If you remove an
 identifier, remove its old JSON file too. The tests check the directory against
@@ -133,7 +149,24 @@ search tests with Node.js 22.
 ```sh
 go run bin/search-data/main.go tmp/airports.csv tmp/regions.csv > ui/search-data.json
 go run bin/search-data/main.go -runways tmp/airports.csv tmp/runways.csv > ui/runways.json
+go run bin/airports-csv-to-json.go --csv airport-data/airports.csv
 node --experimental-default-type=module test/search.mjs
+```
+
+### Refresh chart links
+
+Use the FAA d-TPP cycle effective on the release date. The following commands
+reproduce cycle 2613. The importer skips deleted charts and uses the timestamps
+in the XML catalog. Regenerate the airport files after updating the catalog.
+
+```sh
+mkdir -p tmp
+curl -fsSL https://aeronav.faa.gov/d-tpp/2613/xml_data/d-TPP_Metafile.xml -o tmp/d-TPP_Metafile.xml
+go run bin/charts/main.go tmp/d-TPP_Metafile.xml > tmp/charts.json &&
+    mv tmp/charts.json airport-data/charts.json
+go run bin/airports-csv-to-json.go --csv airport-data/airports.csv
+go test bin/charts/*.go
+go test bin/*.go
 ```
 
 ## License

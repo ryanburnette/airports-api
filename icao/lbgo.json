@@ -10,5 +10,14 @@
     "elevation": 285,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Sofia"
+    "timezone": "Europe/Sofia",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 8038,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

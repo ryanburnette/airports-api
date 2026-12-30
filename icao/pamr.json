@@ -10,5 +10,63 @@
     "elevation": 137,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 2000,
+            "width_ft": 60,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 4000,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 2640,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01522R35.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01522RY8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01522RZ8.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01522RA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MERRILL TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01522MERRILL.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01522AD.PDF"
+            }
+        ]
+    }
 }

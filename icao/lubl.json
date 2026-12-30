@@ -10,5 +10,14 @@
     "elevation": 758,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Chisinau"
+    "timezone": "Europe/Chisinau",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 7251,
+            "width_ft": 140,
+            "surface": "CON"
+        }
+    ]
 }

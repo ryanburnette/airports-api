@@ -10,5 +10,74 @@
     "elevation": 8,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 9008,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 3993,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038IL3.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038IL21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038R21.PDF"
+            },
+            {
+                "name": "TACAN RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038T3.PDF"
+            },
+            {
+                "name": "TACAN RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038T21.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "OCEAN FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038OCEAN.PDF"
+            },
+            {
+                "name": "RIVER FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038RIVER.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BITHO SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571BITHO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00038AD.PDF"
+            }
+        ]
+    }
 }

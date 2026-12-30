@@ -10,5 +10,39 @@
     "elevation": 7012,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8801,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09074R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09074R23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "TRUMA ONE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09074TRUMA.PDF"
+            },
+            {
+                "name": "TRUMA ONE (OBSTACLE) (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09074TRUMA_C.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 9300,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Antarctica/South_Pole"
+    "timezone": "Antarctica/South_Pole",
+    "runways": [
+        {
+            "le_ident": "02T",
+            "he_ident": "20T",
+            "length_ft": 12013,
+            "width_ft": 220,
+            "surface": "SNOW"
+        }
+    ]
 }

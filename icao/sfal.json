@@ -10,5 +10,21 @@
     "elevation": 75,
     "utc_offset": -3,
     "_class": "U",
-    "timezone": "Atlantic/Stanley"
+    "timezone": "Atlantic/Stanley",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3013,
+            "width_ft": 63,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 1110,
+            "width_ft": 42,
+            "surface": "ASP"
+        }
+    ]
 }

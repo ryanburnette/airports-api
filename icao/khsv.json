@@ -10,5 +10,76 @@
     "elevation": 629,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "18L",
+            "he_ident": "36R",
+            "length_ft": 10001,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18R",
+            "he_ident": "36L",
+            "length_ft": 12600,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 18L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488IL18L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 18R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488IL18R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 36L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488IL36L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 36R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488IL36R.PDF"
+            },
+            {
+                "name": "ILS RWY 18R (CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488I18RC2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 18L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488R18L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 18R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488R18R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488R36L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488R36R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HUNTSVILLE FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488HUNTSVILLE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05488AD.PDF"
+            }
+        ]
+    }
 }

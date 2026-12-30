@@ -10,5 +10,14 @@
     "elevation": 265,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Rome"
+    "timezone": "Europe/Rome",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 5692,
+            "width_ft": 154,
+            "surface": "ASP"
+        }
+    ]
 }

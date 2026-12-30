@@ -10,5 +10,49 @@
     "elevation": 1251,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6005,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00728R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00728R34.PDF"
+            },
+            {
+                "name": "LOC RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00728L16.PDF"
+            },
+            {
+                "name": "LDA RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00728LDA34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "RAZORBACK THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00728RAZORBACK.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00728AD.PDF"
+            }
+        ]
+    }
 }

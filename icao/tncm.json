@@ -10,5 +10,14 @@
     "elevation": 13,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Curacao"
+    "timezone": "America/Curacao",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 7546,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

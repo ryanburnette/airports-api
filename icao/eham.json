@@ -10,5 +10,49 @@
     "elevation": -11,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Amsterdam"
+    "timezone": "Europe/Amsterdam",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 6627,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 11283,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 11329,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18C",
+            "he_ident": "36C",
+            "length_ft": 10826,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18L",
+            "he_ident": "36R",
+            "length_ft": 11155,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18R",
+            "he_ident": "36L",
+            "length_ft": 12467,
+            "width_ft": 198,
+            "surface": "ASP"
+        }
+    ]
 }

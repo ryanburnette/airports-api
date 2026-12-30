@@ -10,5 +10,89 @@
     "elevation": 1052,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 11700,
+            "width_ft": 300,
+            "surface": "Ashphalt"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544HILZ31.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544IL13.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544ILY31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544R31.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544HTZ13.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544HTZ31.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544TY13.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544TY31.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AANDY TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00304AANDY.PDF"
+            },
+            {
+                "name": "AANDY TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00304AANDY_C.PDF"
+            },
+            {
+                "name": "HOWRY THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00304HOWRY.PDF"
+            },
+            {
+                "name": "LANTK TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00304LANTK.PDF"
+            },
+            {
+                "name": "MARWI FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00304MARWI.PDF"
+            },
+            {
+                "name": "TIMMO ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00304TIMMO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00544AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,57 @@
     "elevation": 23,
     "utc_offset": -10,
     "_class": "A",
-    "timezone": "Pacific/Honolulu"
+    "timezone": "Pacific/Honolulu",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6002,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930R34.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930HT16.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930HTZ34.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930TY34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "KEKAHA SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930KEKAHA.PDF"
+            },
+            {
+                "name": "SOUTH KAUAI SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930SOUTHKAUAI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/11930AD.PDF"
+            }
+        ]
+    }
 }

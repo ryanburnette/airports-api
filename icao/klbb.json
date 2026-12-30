@@ -10,5 +10,89 @@
     "elevation": 3282,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 8003,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 2891,
+            "width_ft": 74,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 11500,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241HIL17R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241IL17R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241IL26.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241RRZ17R.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241RRZ35L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241RY17R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241RY35L.PDF"
+            },
+            {
+                "name": "HI-LOC/DME BC RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241HLDBC35L.PDF"
+            },
+            {
+                "name": "LOC BC RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241LBC35L.PDF"
+            },
+            {
+                "name": "HI-VOR OR TACAN Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241HVTZ26.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00241AD.PDF"
+            }
+        ]
+    }
 }

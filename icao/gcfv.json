@@ -10,5 +10,14 @@
     "elevation": 85,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Atlantic/Canary"
+    "timezone": "Atlantic/Canary",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 11220,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

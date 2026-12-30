@@ -10,5 +10,21 @@
     "elevation": 39,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/London"
+    "timezone": "Europe/London",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 1689,
+            "width_ft": 59,
+            "surface": "Graded Hardcore"
+        },
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 1348,
+            "width_ft": 98,
+            "surface": "Grass"
+        }
+    ]
 }

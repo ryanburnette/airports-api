@@ -10,5 +10,14 @@
     "elevation": 295,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Havana"
+    "timezone": "America/Havana",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 5905,
+            "width_ft": 95,
+            "surface": "ASP"
+        }
+    ]
 }

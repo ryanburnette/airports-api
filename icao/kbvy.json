@@ -10,5 +10,74 @@
     "elevation": 107,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4755,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 5001,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039R27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039R34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BEVERLY THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039BEVERLY.PDF"
+            },
+            {
+                "name": "BEVERLY THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039BEVERLY_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DREEM FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00626DREEM.PDF"
+            },
+            {
+                "name": "DREEM FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00626DREEM_C.PDF"
+            },
+            {
+                "name": "ZELKA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00626ZELKA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05039AD.PDF"
+            }
+        ]
+    }
 }

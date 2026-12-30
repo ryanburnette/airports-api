@@ -10,5 +10,14 @@
     "elevation": 461,
     "utc_offset": -4,
     "_class": "S",
-    "timezone": "America/Santiago"
+    "timezone": "America/Santiago",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 5760,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

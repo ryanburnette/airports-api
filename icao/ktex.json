@@ -10,5 +10,47 @@
     "elevation": 9070,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 7111,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) X RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06920RX9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06920RY9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06920RZ9.PDF"
+            },
+            {
+                "name": "LOC RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06920L9.PDF"
+            },
+            {
+                "name": "VOR/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06920VDA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06920AD.PDF"
+            }
+        ]
+    }
 }

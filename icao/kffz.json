@@ -10,5 +10,82 @@
     "elevation": 1394,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "04L",
+            "he_ident": "22R",
+            "length_ft": 3799,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "04R",
+            "he_ident": "22L",
+            "length_ft": 5100,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06647R4L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06647R4R.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06647RB.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MESA ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06647MESA.PDF"
+            },
+            {
+                "name": "SACAT FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06647SACAT.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ARLIN FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322ARLIN.PDF"
+            },
+            {
+                "name": "BLYTHE FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322BLYTHE.PDF"
+            },
+            {
+                "name": "DSERT TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322DSERT.PDF"
+            },
+            {
+                "name": "DSERT TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322DSERT_C.PDF"
+            },
+            {
+                "name": "HUUTY ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00074HUUTY.PDF"
+            },
+            {
+                "name": "SUNSS EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322SUNSS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06647AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,89 @@
     "elevation": 5549,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 12001,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188IL15.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188IL33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188R33.PDF"
+            },
+            {
+                "name": "VOR OR TACAN Y RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188VTY15.PDF"
+            },
+            {
+                "name": "VOR OR TACAN Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188VTY33.PDF"
+            },
+            {
+                "name": "VOR OR TACAN Z RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188VTZ15.PDF"
+            },
+            {
+                "name": "VOR OR TACAN Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188VTZ33.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ESSAA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188ESSAA.PDF"
+            },
+            {
+                "name": "JAYSN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188JAYSN.PDF"
+            },
+            {
+                "name": "LEAHI TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188LEAHI.PDF"
+            },
+            {
+                "name": "RANGE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188RANGE.PDF"
+            },
+            {
+                "name": "SILVER TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188SILVER.PDF"
+            },
+            {
+                "name": "STOFF THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188STOFF.PDF"
+            },
+            {
+                "name": "TONOPAH FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188TONOPAH.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/03188AD.PDF"
+            }
+        ]
+    }
 }

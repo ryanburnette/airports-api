@@ -10,5 +10,69 @@
     "elevation": 1041,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 6295,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06424IL27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06424R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06424R27.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06424VD9.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BOKRT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469BOKRT.PDF"
+            },
+            {
+                "name": "BUKHD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469BUKHD.PDF"
+            },
+            {
+                "name": "DEHAN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469DEHAN.PDF"
+            },
+            {
+                "name": "DEHAN THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469DEHAN_C.PDF"
+            },
+            {
+                "name": "SWTEE TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469SWTEE.PDF"
+            },
+            {
+                "name": "WRGNZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469WRGNZ.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06424AD.PDF"
+            }
+        ]
+    }
 }

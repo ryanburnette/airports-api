@@ -10,5 +10,14 @@
     "elevation": 748,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Cairo"
+    "timezone": "Africa/Cairo",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 9905,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

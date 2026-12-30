@@ -10,5 +10,102 @@
     "elevation": 554,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249IL26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249R26.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CLTCH THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249CLTCH.PDF"
+            },
+            {
+                "name": "JDUBB FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249JDUBB.PDF"
+            },
+            {
+                "name": "SCRAM SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249SCRAM.PDF"
+            },
+            {
+                "name": "TRIXY FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249TRIXY.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "HYPER ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100HYPER.PDF"
+            },
+            {
+                "name": "HYPER ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100HYPER_C.PDF"
+            },
+            {
+                "name": "HYPER ONE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100HYPER_C2.PDF"
+            },
+            {
+                "name": "PRIVO THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100PRIVO.PDF"
+            },
+            {
+                "name": "PRIVO THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100PRIVO_C.PDF"
+            },
+            {
+                "name": "PRTZL TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100PRTZL.PDF"
+            },
+            {
+                "name": "PRTZL TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100PRTZL_C.PDF"
+            },
+            {
+                "name": "PRTZL TWO (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100PRTZL_C2.PDF"
+            },
+            {
+                "name": "TRSTN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05326TRSTN.PDF"
+            },
+            {
+                "name": "TRSTN FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05326TRSTN_C.PDF"
+            },
+            {
+                "name": "WAYNZ TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100WAYNZ.PDF"
+            },
+            {
+                "name": "WAYNZ TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05100WAYNZ_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00249AD.PDF"
+            }
+        ]
+    }
 }

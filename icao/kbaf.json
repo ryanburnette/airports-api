@@ -10,5 +10,78 @@
     "elevation": 271,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 9000,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 5000,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446HIL20.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446IL20.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446R20.PDF"
+            },
+            {
+                "name": "VOR RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446V20.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446VT2.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446HT20.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "THUMB ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446THUMB.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DEER PARK THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460DEERPARK.PDF"
+            },
+            {
+                "name": "STELA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460STELA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00446AD.PDF"
+            }
+        ]
+    }
 }

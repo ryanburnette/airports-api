@@ -10,5 +10,14 @@
     "elevation": 6631,
     "utc_offset": -6,
     "_class": "S",
-    "timezone": "America/Guatemala"
+    "timezone": "America/Guatemala",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4090,
+            "width_ft": null,
+            "surface": "ASP"
+        }
+    ]
 }

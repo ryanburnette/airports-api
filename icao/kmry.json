@@ -10,5 +10,64 @@
     "elevation": 257,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "10L",
+            "he_ident": "28R",
+            "length_ft": 3503,
+            "width_ft": 60,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10R",
+            "he_ident": "28L",
+            "length_ft": 7175,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 10R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271IL10R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271R10R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 28L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271RY28L.PDF"
+            },
+            {
+                "name": "LOC RWY 28L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271L28L.PDF"
+            },
+            {
+                "name": "RACEWAY VISUAL RWY 28L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271RACEWAY_VIS28L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MONTEREY FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271MONTEREY.PDF"
+            },
+            {
+                "name": "TORO SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271TORO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00271AD.PDF"
+            }
+        ]
+    }
 }

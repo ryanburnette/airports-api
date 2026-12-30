@@ -10,5 +10,81 @@
     "elevation": 11,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 10002,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185HILZ8.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185HILZ26.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185ILY8.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185ILY26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185R26.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185HTZ8.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185HTZ26.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185TY8.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185TY26.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "KOHLS ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00291KOHLS.PDF"
+            },
+            {
+                "name": "OUTLA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00291OUTLA.PDF"
+            },
+            {
+                "name": "OUTLA ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00291OUTLA_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00185AD.PDF"
+            }
+        ]
+    }
 }

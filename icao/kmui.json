@@ -10,5 +10,45 @@
     "elevation": 488,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 3981,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "COPTER ILS OR LOC RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06422COPTERIL25.PDF"
+            },
+            {
+                "name": "COPTER RNAV (GPS) 054",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06422COPTERR054.PDF"
+            },
+            {
+                "name": "COPTER RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06422COPTERR25.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "COPTER MUIR FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06422COPTERMUIR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06422AD.PDF"
+            }
+        ]
+    }
 }

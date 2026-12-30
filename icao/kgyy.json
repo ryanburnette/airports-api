@@ -10,5 +10,106 @@
     "elevation": 591,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 3604,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 8859,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748IL30.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748RRZ12.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748RRZ30.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748R20.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748RY12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748RY30.PDF"
+            },
+            {
+                "name": "COPTER ILS OR LOC RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748COPTERIL30.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ADELL EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748ADELL.PDF"
+            },
+            {
+                "name": "BLOKR NINE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748BLOKR.PDF"
+            },
+            {
+                "name": "CARYN EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748CARYN.PDF"
+            },
+            {
+                "name": "DARCY EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748DARCY.PDF"
+            },
+            {
+                "name": "ELANR NINE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748ELANR.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "LUCIT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748LUCIT.PDF"
+            },
+            {
+                "name": "LUCIT THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748LUCIT_C.PDF"
+            },
+            {
+                "name": "PANGG SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00081PANGG.PDF"
+            },
+            {
+                "name": "PANGG SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00081PANGG_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00748AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 63,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Efate"
+    "timezone": "Pacific/Efate",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 2953,
+            "width_ft": 82,
+            "surface": "Coral"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 97,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Taipei"
+    "timezone": "Asia/Taipei",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 8012,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

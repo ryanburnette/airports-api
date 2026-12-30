@@ -10,5 +10,21 @@
     "elevation": 1649,
     "utc_offset": 8,
     "_class": "O",
-    "timezone": "Australia/Perth"
+    "timezone": "Australia/Perth",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 3999,
+            "width_ft": 98,
+            "surface": "SAN"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 5942,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

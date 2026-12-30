@@ -10,5 +10,14 @@
     "elevation": 130,
     "utc_offset": 3,
     "_class": "N",
-    "timezone": "Asia/Qatar"
+    "timezone": "Asia/Qatar",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 12303,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

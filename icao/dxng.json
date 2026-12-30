@@ -10,5 +10,14 @@
     "elevation": 1515,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Lome"
+    "timezone": "Africa/Lome",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

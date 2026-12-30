@@ -10,5 +10,14 @@
     "elevation": 911,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Winnipeg"
+    "timezone": "America/Winnipeg",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 3500,
+            "width_ft": 100,
+            "surface": "GRVL"
+        }
+    ]
 }

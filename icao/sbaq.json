@@ -10,5 +10,14 @@
     "elevation": 2334,
     "utc_offset": -3,
     "_class": "S",
-    "timezone": "America/Sao_Paulo"
+    "timezone": "America/Sao_Paulo",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5907,
+            "width_ft": 99,
+            "surface": "ASP"
+        }
+    ]
 }

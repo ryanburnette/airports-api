@@ -10,5 +10,21 @@
     "elevation": 4796,
     "utc_offset": 5,
     "_class": "N",
-    "timezone": "Asia/Karachi"
+    "timezone": "Asia/Karachi",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 5400,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 983,
+            "width_ft": 49,
+            "surface": "CON"
+        }
+    ]
 }

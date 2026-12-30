@@ -10,5 +10,14 @@
     "elevation": 376,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Budapest"
+    "timezone": "Europe/Budapest",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 8200,
+            "width_ft": 197,
+            "surface": "CON"
+        }
+    ]
 }

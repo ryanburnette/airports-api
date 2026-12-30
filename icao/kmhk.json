@@ -10,5 +10,60 @@
     "elevation": 1057,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 7400,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5001,
+            "width_ft": 75,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241IL3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241R21.PDF"
+            },
+            {
+                "name": "VOR RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241V3.PDF"
+            },
+            {
+                "name": "VOR-F",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241VF.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "WILSY THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241WILSY.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05241AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,113 @@
     "elevation": 35,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "01L",
+            "he_ident": "19R",
+            "length_ft": 5930,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "01R",
+            "he_ident": "19L",
+            "length_ft": 2510,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "6",
+            "he_ident": "24",
+            "length_ft": 5008,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Z OR LOC Z RWY 01L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281IZLZ1L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281R19R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 01L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281RY1L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 01L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281RZ1L.PDF"
+            },
+            {
+                "name": "VOR RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281V6.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "NAPAA FOUR (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281NAPAA.PDF"
+            },
+            {
+                "name": "NAPAA FOUR (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281NAPAA_C.PDF"
+            },
+            {
+                "name": "NAPAA FOUR (OBSTACLE), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281NAPAA_C2.PDF"
+            },
+            {
+                "name": "LIZRD SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281LIZRD.PDF"
+            },
+            {
+                "name": "MERLOT FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281MERLOT.PDF"
+            },
+            {
+                "name": "OZIEE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281OZIEE.PDF"
+            },
+            {
+                "name": "OZIEE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281OZIEE_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "REBAS ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281REBAS.PDF"
+            },
+            {
+                "name": "REBAS ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281REBAS_C.PDF"
+            },
+            {
+                "name": "VNYRD ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281VNYRD.PDF"
+            },
+            {
+                "name": "VNYRD ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281VNYRD_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00281AD.PDF"
+            }
+        ]
+    }
 }

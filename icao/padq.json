@@ -10,5 +10,63 @@
     "elevation": 78,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 5010,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 7534,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 5400,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01238IYLY26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01238R26.PDF"
+            },
+            {
+                "name": "VOR RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01238V26.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "KODIAK SEVEN (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01238KODIAK.PDF"
+            },
+            {
+                "name": "KODIAK SEVEN (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01238KODIAK_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01238AD.PDF"
+            }
+        ]
+    }
 }

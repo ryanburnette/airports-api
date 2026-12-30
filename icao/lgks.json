@@ -10,5 +10,14 @@
     "elevation": 35,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Athens"
+    "timezone": "Europe/Athens",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3221,
+            "width_ft": 82,
+            "surface": "ASP"
+        }
+    ]
 }

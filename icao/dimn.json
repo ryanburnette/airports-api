@@ -10,5 +10,14 @@
     "elevation": 1089,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Abidjan"
+    "timezone": "Africa/Abidjan",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 6726,
+            "width_ft": 98,
+            "surface": "CON"
+        }
+    ]
 }

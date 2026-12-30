@@ -10,5 +10,44 @@
     "elevation": 16,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06597R4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06597R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06597R22.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "MARQO THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570MARQO.PDF"
+            },
+            {
+                "name": "QUBEN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570QUBEN.PDF"
+            },
+            {
+                "name": "TEBOW TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05570TEBOW.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06597AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,21 @@
     "elevation": 433,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 4699,
+            "width_ft": 100,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 4000,
+            "width_ft": 100,
+            "surface": "PEM"
+        }
+    ]
 }

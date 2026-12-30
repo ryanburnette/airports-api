@@ -10,5 +10,42 @@
     "elevation": 1335,
     "utc_offset": 10,
     "_class": "O",
-    "timezone": "Australia/Brisbane"
+    "timezone": "Australia/Brisbane",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 2999,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3278,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5410,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "H09L",
+            "he_ident": "H27R",
+            "length_ft": 1000,
+            "width_ft": 95,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "H09R",
+            "he_ident": "H27L",
+            "length_ft": 1000,
+            "width_ft": 95,
+            "surface": "ASP"
+        }
+    ]
 }

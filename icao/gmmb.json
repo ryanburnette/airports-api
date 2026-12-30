@@ -10,5 +10,14 @@
     "elevation": 627,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Casablanca"
+    "timezone": "Africa/Casablanca",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 10085,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,103 @@
     "elevation": 219,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "13C",
+            "he_ident": "31C",
+            "length_ft": 12004,
+            "width_ft": 300,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 8001,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 6320,
+            "width_ft": 175,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091HILZ13C.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091HILZ31C.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091ILY13C.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091ILY31C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091R13C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091R13L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091R31C.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091R31R.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-E",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091RE.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-F",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091RF.PDF"
+            },
+            {
+                "name": "VOR/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091VDA.PDF"
+            },
+            {
+                "name": "VOR/DME-C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091VDC.PDF"
+            },
+            {
+                "name": "TACAN RWY 13L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091T13L.PDF"
+            },
+            {
+                "name": "TACAN RWY 31R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091T31R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "COLUMBUS FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091COLUMBUS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00091AD.PDF"
+            }
+        ]
+    }
 }

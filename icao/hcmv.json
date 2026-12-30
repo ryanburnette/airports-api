@@ -10,5 +10,14 @@
     "elevation": 3400,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Mogadishu"
+    "timezone": "Africa/Mogadishu",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 7875,
+            "width_ft": null,
+            "surface": "dirt"
+        }
+    ]
 }

@@ -10,5 +10,68 @@
     "elevation": 3295,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 7854,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5334,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14L",
+            "he_ident": "32R",
+            "length_ft": 4616,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14R",
+            "he_ident": "32L",
+            "length_ft": 5837,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00071I3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00071R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00071R14R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00071R21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00071R32L.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00071AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,105 @@
     "elevation": 3652,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 5501,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10L",
+            "he_ident": "28R",
+            "length_ft": 10518,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10R",
+            "he_ident": "28L",
+            "length_ft": 3800,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS Z OR LOC Z RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048HIZLZ10L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048IL28R.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC Y RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048IYLY10L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048RRZ28R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048R7.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048R10L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048R25.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048RY28R.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048VD28R.PDF"
+            },
+            {
+                "name": "HI-VOR OR TACAN RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048HVT28R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BILLINGS FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048BILLINGS.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BGHRN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048BGHRN.PDF"
+            },
+            {
+                "name": "CRAZI FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048CRAZI.PDF"
+            },
+            {
+                "name": "KUSTR THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048KUSTR.PDF"
+            },
+            {
+                "name": "YLSTN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048YLSTN.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00048AD.PDF"
+            }
+        ]
+    }
 }

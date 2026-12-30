@@ -10,5 +10,14 @@
     "elevation": 3,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Guadalcanal"
+    "timezone": "Pacific/Guadalcanal",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 2655,
+            "width_ft": 75,
+            "surface": "Coral"
+        }
+    ]
 }

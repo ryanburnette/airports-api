@@ -10,5 +10,14 @@
     "elevation": 5889,
     "utc_offset": 10,
     "_class": "U",
-    "timezone": "Pacific/Port_Moresby"
+    "timezone": "Pacific/Port_Moresby",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5052,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -28,6 +28,13 @@ type Airport struct {
 	Timezone    string  `json:"timezone"`
 }
 
+// Keep search and bulk downloads small. Only individual responses carry details.
+type AirportDetail struct {
+	Airport
+	Runways json.RawMessage `json:"runways,omitempty"`
+	Charts  json.RawMessage `json:"faa_charts,omitempty"`
+}
+
 var (
 	commit  = "0000000"
 	version = "0.0.0-pre0+0000000"
@@ -158,6 +165,14 @@ func generate(csvFile, dir string) error {
 	if len(airports) == 0 {
 		return fmt.Errorf("no airports with identifiers")
 	}
+	runways, err := readInventory(filepath.Join(dir, "ui", "runways.json"))
+	if err != nil {
+		return err
+	}
+	charts, err := readInventory(filepath.Join(dir, "airport-data", "charts.json"))
+	if err != nil {
+		return err
+	}
 	out := filepath.Join(dir, "icao")
 	if err := os.MkdirAll(out, 0755); err != nil {
 		return err
@@ -167,11 +182,13 @@ func generate(csvFile, dir string) error {
 	}
 	for _, a := range airports {
 		code := strings.ToLower(a.ICAO)
-		if err := writeJSON(filepath.Join(out, code+".json"), a); err != nil {
+		id := strings.ToUpper(code)
+		detail := AirportDetail{Airport: a, Runways: runways[id], Charts: charts[id]}
+		if err := writeJSON(filepath.Join(out, code+".json"), detail); err != nil {
 			return err
 		}
 		if old := legacyPaths[code]; old != "" && !seen[old] {
-			if err := writeJSON(filepath.Join(out, old+".json"), a); err != nil {
+			if err := writeJSON(filepath.Join(out, old+".json"), detail); err != nil {
 				return err
 			}
 		}
@@ -181,6 +198,22 @@ func generate(csvFile, dir string) error {
 	}
 	fmt.Printf("Wrote %d airports. Skipped %d records without identifiers (see errors.log).\n", len(airports), len(rows)-1-len(airports))
 	return nil
+}
+
+func readInventory(path string) (map[string]json.RawMessage, error) {
+	data, err := os.ReadFile(path)
+	if os.IsNotExist(err) {
+		// Standalone CSV conversions have no supplemental data.
+		return nil, nil
+	}
+	if err != nil {
+		return nil, err
+	}
+	var records map[string]json.RawMessage
+	if err := json.Unmarshal(data, &records); err != nil {
+		return nil, fmt.Errorf("%s: %w", path, err)
+	}
+	return records, nil
 }
 
 func writeJSON(path string, value interface{}) error {

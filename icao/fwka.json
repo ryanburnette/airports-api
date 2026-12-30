@@ -10,5 +10,14 @@
     "elevation": 1765,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Blantyre"
+    "timezone": "Africa/Blantyre",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 4200,
+            "width_ft": 59,
+            "surface": "ASP"
+        }
+    ]
 }

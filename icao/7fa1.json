@@ -10,5 +10,14 @@
     "elevation": 4,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 2700,
+            "width_ft": 12,
+            "surface": "ASPH-GRVL"
+        }
+    ]
 }

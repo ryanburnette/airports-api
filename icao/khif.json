@@ -10,5 +10,65 @@
     "elevation": 4789,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 13500,
+            "width_ft": 200,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Y RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296HILY14.PDF"
+            },
+            {
+                "name": "ILS OR LOC X RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296ILX14.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296HT32.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296HTZ14.PDF"
+            },
+            {
+                "name": "TACAN X RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296TX14.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DEVLN 1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296DEVLN.PDF"
+            },
+            {
+                "name": "FREMONT 1 (VECTOR)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296FREMONT.PDF"
+            },
+            {
+                "name": "LGTNG 1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296LGTNG.PDF"
+            },
+            {
+                "name": "WILLARD 1 (VECTOR)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296WILLARD.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00296AD.PDF"
+            }
+        ]
+    }
 }

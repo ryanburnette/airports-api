@@ -10,5 +10,21 @@
     "elevation": 371,
     "utc_offset": 11.5,
     "_class": "U",
-    "timezone": "Pacific/Norfolk"
+    "timezone": "Pacific/Norfolk",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 4708,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 6398,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,21 @@
     "elevation": 30,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Maputo"
+    "timezone": "Africa/Maputo",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 2625,
+            "width_ft": 98,
+            "surface": "SAN"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 4921,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

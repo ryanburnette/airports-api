@@ -10,5 +10,43 @@
     "elevation": 14,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Wake"
+    "timezone": "Pacific/Wake",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 9843,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02162R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02162R28.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02162VDT10.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02162VDT28.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02162AD.PDF"
+            }
+        ]
+    }
 }

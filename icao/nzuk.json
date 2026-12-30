@@ -10,5 +10,14 @@
     "elevation": 1575,
     "utc_offset": 12,
     "_class": "Z",
-    "timezone": "Pacific/Auckland"
+    "timezone": "Pacific/Auckland",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 3550,
+            "width_ft": 51,
+            "surface": "ASP"
+        }
+    ]
 }

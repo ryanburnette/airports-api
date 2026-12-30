@@ -10,5 +10,35 @@
     "elevation": 57,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 4500,
+            "width_ft": 100,
+            "surface": "ASPH-E"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09289RA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HIMKI ONE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09289HIMKI.PDF"
+            },
+            {
+                "name": "INOTY ONE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09289INOTY.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,21 @@
     "elevation": 200,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Nairobi"
+    "timezone": "Africa/Nairobi",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 10991,
+            "width_ft": 151,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 4473,
+            "width_ft": 118,
+            "surface": "ASP"
+        }
+    ]
 }

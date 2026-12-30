@@ -10,5 +10,111 @@
     "elevation": 13,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 6276,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00560RRZ23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00560R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00560RY23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MYZNR THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00560MYZNR.PDF"
+            },
+            {
+                "name": "TURPS TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00560TURPS.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CLMNT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CLMNT.PDF"
+            },
+            {
+                "name": "CLMNT THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CLMNT_C.PDF"
+            },
+            {
+                "name": "CLMNT THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CLMNT_C2.PDF"
+            },
+            {
+                "name": "CPTAN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CPTAN.PDF"
+            },
+            {
+                "name": "CPTAN FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CPTAN_C.PDF"
+            },
+            {
+                "name": "CPTAN FOUR (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CPTAN_C2.PDF"
+            },
+            {
+                "name": "JESTR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449JESTR.PDF"
+            },
+            {
+                "name": "JESTR TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449JESTR_C.PDF"
+            },
+            {
+                "name": "MAHHI FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449MAHHI.PDF"
+            },
+            {
+                "name": "MELBOURNE THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449MELBOURNE.PDF"
+            },
+            {
+                "name": "STOOP FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449STOOP.PDF"
+            },
+            {
+                "name": "TTYLR FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TTYLR.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU_C.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU_C2.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00560AD.PDF"
+            }
+        ]
+    }
 }

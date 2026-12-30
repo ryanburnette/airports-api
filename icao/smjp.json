@@ -10,5 +10,14 @@
     "elevation": 59,
     "utc_offset": -3,
     "_class": "U",
-    "timezone": "America/Paramaribo"
+    "timezone": "America/Paramaribo",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 11417,
+            "width_ft": 148,
+            "surface": "ASPHALT"
+        }
+    ]
 }

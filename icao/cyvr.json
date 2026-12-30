@@ -10,5 +10,28 @@
     "elevation": 14,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Vancouver"
+    "timezone": "America/Vancouver",
+    "runways": [
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 9940,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 11500,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 7300,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ]
 }

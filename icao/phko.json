@@ -10,5 +10,75 @@
     "elevation": 47,
     "utc_offset": -10,
     "_class": "N",
-    "timezone": "Pacific/Honolulu"
+    "timezone": "Pacific/Honolulu",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 11000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761IL17.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761RRZ17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761R35.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761RY17.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761VT17.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761VT35.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "AMERY FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761AMERY.PDF"
+            },
+            {
+                "name": "CRISI TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761CRISI.PDF"
+            },
+            {
+                "name": "ONIZU ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761ONIZU.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "KAYAK SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761KAYAK.PDF"
+            },
+            {
+                "name": "VECKI NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761VECKI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05761AD.PDF"
+            }
+        ]
+    }
 }

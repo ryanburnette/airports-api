@@ -10,5 +10,106 @@
     "elevation": 906,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 10R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094IL10R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094R10L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094R10R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094R28L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094R28R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094R36.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094VD36.PDF"
+            },
+            {
+                "name": "VOR RWY 10R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094V10R.PDF"
+            },
+            {
+                "name": "COPTER ILS OR LOC RWY 10R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094COPTERIL10R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BITEZ ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094BITEZ.PDF"
+            },
+            {
+                "name": "BUNYN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094BUNYN.PDF"
+            },
+            {
+                "name": "DUHCK ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094DUHCK.PDF"
+            },
+            {
+                "name": "KBREW ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094KBREW.PDF"
+            },
+            {
+                "name": "NRTHN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094NRTHN.PDF"
+            },
+            {
+                "name": "SNUPE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094SNUPE.PDF"
+            },
+            {
+                "name": "TOTTZ ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094TOTTZ.PDF"
+            },
+            {
+                "name": "ZMBRO ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094ZMBRO.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AGUDE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263AGUDE.PDF"
+            },
+            {
+                "name": "ENCEE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263ENCEE.PDF"
+            },
+            {
+                "name": "GOPHER ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00264GOPHER.PDF"
+            },
+            {
+                "name": "TWOLF FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263TWOLF.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05094AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 73,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Brunei"
+    "timezone": "Asia/Brunei",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 12000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

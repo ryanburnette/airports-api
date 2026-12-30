@@ -10,5 +10,14 @@
     "elevation": 677,
     "utc_offset": -4,
     "_class": "S",
-    "timezone": "America/Boa_Vista"
+    "timezone": "America/Boa_Vista",
+    "runways": [
+        {
+            "le_ident": "8",
+            "he_ident": "26",
+            "length_ft": 5906,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

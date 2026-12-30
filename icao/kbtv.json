@@ -10,5 +10,72 @@
     "elevation": 335,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 4112,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 8319,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070IL15.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070IL33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070RY33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070RZ33.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070HT15.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070HT33.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BURLINGTON ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070BURLINGTON.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00070AD.PDF"
+            }
+        ]
+    }
 }

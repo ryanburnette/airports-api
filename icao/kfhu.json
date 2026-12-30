@@ -10,5 +10,65 @@
     "elevation": 4719,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 4285,
+            "width_ft": 75,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 12001,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 5366,
+            "width_ft": 100,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081IL26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081R26.PDF"
+            },
+            {
+                "name": "VOR RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081V26.PDF"
+            },
+            {
+                "name": "TACAN RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081T8.PDF"
+            },
+            {
+                "name": "TACAN RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081T26.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05081AD.PDF"
+            }
+        ]
+    }
 }

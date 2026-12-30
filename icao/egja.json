@@ -10,5 +10,28 @@
     "elevation": 290,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/Guernsey"
+    "timezone": "Europe/Guernsey",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 1631,
+            "width_ft": 121,
+            "surface": "grass"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 2877,
+            "width_ft": 59,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 2405,
+            "width_ft": 121,
+            "surface": "grass"
+        }
+    ]
 }

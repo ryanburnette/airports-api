@@ -10,5 +10,78 @@
     "elevation": 24,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 9602,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 12903,
+            "width_ft": 150,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC OR RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562ILR1.PDF"
+            },
+            {
+                "name": "ILS OR LOC OR RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562ILR19.PDF"
+            },
+            {
+                "name": "ILS RWY 01 (CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562I1C2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562R32.PDF"
+            },
+            {
+                "name": "TACAN RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562T1.PDF"
+            },
+            {
+                "name": "TACAN RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562T19.PDF"
+            },
+            {
+                "name": "TACAN RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562T32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CANNY ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562CANNY.PDF"
+            },
+            {
+                "name": "WNSTN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562WNSTN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ARLFT TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562ARLFT.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00562AD.PDF"
+            }
+        ]
+    }
 }

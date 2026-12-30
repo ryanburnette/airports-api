@@ -10,5 +10,21 @@
     "elevation": 118,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/Toronto"
+    "timezone": "America/Toronto",
+    "runways": [
+        {
+            "le_ident": "06L",
+            "he_ident": "24R",
+            "length_ft": 11000,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "06R",
+            "he_ident": "24L",
+            "length_ft": 9600,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ]
 }

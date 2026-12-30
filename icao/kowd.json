@@ -10,5 +10,58 @@
     "elevation": 49,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3995,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4007,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00725R35.PDF"
+            },
+            {
+                "name": "LOC RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00725L35.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "NORWOOD FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00725NORWOOD.PDF"
+            },
+            {
+                "name": "NORWOOD FIVE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00725NORWOOD_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "WOONS TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00058WOONS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00725AD.PDF"
+            }
+        ]
+    }
 }

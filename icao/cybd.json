@@ -10,5 +10,14 @@
     "elevation": 117,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Vancouver"
+    "timezone": "America/Vancouver",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 4200,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

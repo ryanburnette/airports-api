@@ -10,5 +10,97 @@
     "elevation": 547,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 14530,
+            "width_ft": 150,
+            "surface": "CONC"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729IL14.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729IYLY32.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729IZLZ32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729R32.PDF"
+            },
+            {
+                "name": "TACAN RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729T14.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729TY32.PDF"
+            },
+            {
+                "name": "TACAN Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729TZ32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ARUNY FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729ARUNY.PDF"
+            },
+            {
+                "name": "BOJAA FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729BOJAA.PDF"
+            },
+            {
+                "name": "CROUK TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729CROUK.PDF"
+            },
+            {
+                "name": "DELTA EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729DELTA.PDF"
+            },
+            {
+                "name": "HAWGG NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729HAWGG.PDF"
+            },
+            {
+                "name": "NENANA SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729NENANA.PDF"
+            },
+            {
+                "name": "RUNDY TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729RUNDY.PDF"
+            },
+            {
+                "name": "WAPAX SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729WAPAX.PDF"
+            },
+            {
+                "name": "WAPAX SIX, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729WAPAX_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01729AD.PDF"
+            }
+        ]
+    }
 }

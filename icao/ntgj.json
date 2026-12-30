@@ -10,5 +10,14 @@
     "elevation": 7,
     "utc_offset": -9,
     "_class": "U",
-    "timezone": "Pacific/Gambier"
+    "timezone": "Pacific/Gambier",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 6562,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

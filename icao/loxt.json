@@ -10,5 +10,35 @@
     "elevation": 576,
     "utc_offset": 1,
     "_class": "U",
-    "timezone": "Europe/Vienna"
+    "timezone": "Europe/Vienna",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 2953,
+            "width_ft": 98,
+            "surface": "grass"
+        },
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 4593,
+            "width_ft": 148,
+            "surface": "Concrete"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 3150,
+            "width_ft": 98,
+            "surface": "grass"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 2461,
+            "width_ft": 98,
+            "surface": "grass"
+        }
+    ]
 }

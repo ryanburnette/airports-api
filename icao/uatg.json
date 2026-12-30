@@ -10,5 +10,14 @@
     "elevation": -72,
     "utc_offset": 5,
     "_class": "U",
-    "timezone": "Asia/Oral"
+    "timezone": "Asia/Oral",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 9842,
+            "width_ft": 144,
+            "surface": "ASP"
+        }
+    ]
 }
