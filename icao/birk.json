@@ -10,5 +10,21 @@
     "elevation": 48,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Atlantic/Reykjavik"
+    "timezone": "Atlantic/Reykjavik",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 5138,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 4035,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

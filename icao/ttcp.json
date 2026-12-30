@@ -10,5 +10,14 @@
     "elevation": 38,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Port_of_Spain"
+    "timezone": "America/Port_of_Spain",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 9002,
+            "width_ft": 159,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,28 @@
     "elevation": 50,
     "utc_offset": 8,
     "_class": "N",
-    "timezone": "Asia/Singapore"
+    "timezone": "Asia/Singapore",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 2258,
+            "width_ft": 66,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 8999,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18R",
+            "he_ident": "36L",
+            "length_ft": 1155,
+            "width_ft": 236,
+            "surface": "GRS"
+        }
+    ]
 }

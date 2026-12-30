@@ -10,5 +10,14 @@
     "elevation": 278,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Atlantic/St_Helena"
+    "timezone": "Atlantic/St_Helena",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 10019,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,21 @@
     "elevation": 217,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Chongqing"
+    "timezone": "Asia/Chongqing",
+    "runways": [
+        {
+            "le_ident": "18L",
+            "he_ident": "36R",
+            "length_ft": 12467,
+            "width_ft": 197,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "18R",
+            "he_ident": "36L",
+            "length_ft": 10499,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

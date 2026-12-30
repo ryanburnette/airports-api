@@ -10,5 +10,61 @@
     "elevation": 73,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 5002,
+            "width_ft": 70,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05848R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05848R28.PDF"
+            },
+            {
+                "name": "VOR-C",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05848VC.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BERMUDA DUNES ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05848BERMUDADUNES.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CLOWD ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545CLOWD.PDF"
+            },
+            {
+                "name": "RDBUL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545RDBUL.PDF"
+            },
+            {
+                "name": "SBONO ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545SBONO.PDF"
+            },
+            {
+                "name": "SIZLR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545SIZLR.PDF"
+            },
+            {
+                "name": "SIZLR FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545SIZLR_C.PDF"
+            }
+        ]
+    }
 }

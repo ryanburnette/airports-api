@@ -1,6 +1,7 @@
 package main
 
 import (
+	"bytes"
 	"encoding/json"
 	"os"
 	"path/filepath"
@@ -9,16 +10,27 @@ import (
 )
 
 func TestPublishedAirports(t *testing.T) {
+	runways, err := readInventory("../ui/runways.json")
+	if err != nil || len(runways) == 0 {
+		t.Fatalf("missing runway inventory: %v", err)
+	}
+	charts, err := readInventory("../airport-data/charts.json")
+	if err != nil || len(charts) == 0 {
+		t.Fatalf("missing FAA charts: %v", err)
+	}
 	data, err := os.ReadFile("../icao.json")
 	if err != nil {
 		t.Fatal(err)
+	}
+	if bytes.Contains(data, []byte(`"runways":`)) || bytes.Contains(data, []byte(`"faa_charts":`)) {
+		t.Fatal("bulk index must keep its original fields")
 	}
 	var airports []Airport
 	if err := json.Unmarshal(data, &airports); err != nil {
 		t.Fatal(err)
 	}
 	files, err := filepath.Glob("../icao/*.json")
-	if err != nil || len(files) != len(airports) || len(files) == 0 {
+	if err != nil || len(files) != len(airports)+1 || len(files) == 0 {
 		t.Fatalf("%d files for %d records: %v", len(files), len(airports), err)
 	}
 	seen := map[string]bool{}
@@ -36,6 +48,21 @@ func TestPublishedAirports(t *testing.T) {
 		if err := json.Unmarshal(raw, &single); err != nil || single != a {
 			t.Fatalf("%s differs from index: %v", code, err)
 		}
+		expected, err := json.MarshalIndent(AirportDetail{a, runways[a.ICAO], charts[a.ICAO]}, "", "    ")
+		if err != nil || !bytes.Equal(raw, expected) {
+			t.Fatalf("%s differs from source inventories: %v", code, err)
+		}
+	}
+	if !seen["kdjt"] || !seen["kevb"] || seen["kpbi"] {
+		t.Fatal("expected KDJT and KEVB in the index with KPBI only as an alias")
+	}
+	current, err := os.ReadFile("../icao/kdjt.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	old, err := os.ReadFile("../icao/kpbi.json")
+	if err != nil || string(current) != string(old) {
+		t.Fatal("legacy KPBI URL must return the KDJT record")
 	}
 }
 

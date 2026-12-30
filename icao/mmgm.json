@@ -10,5 +10,14 @@
     "elevation": 59,
     "utc_offset": -7,
     "_class": "S",
-    "timezone": "America/Hermosillo"
+    "timezone": "America/Hermosillo",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 7710,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

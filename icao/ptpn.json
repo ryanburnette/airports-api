@@ -10,5 +10,37 @@
     "elevation": 10,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Ponape"
+    "timezone": "Pacific/Ponape",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 6600,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) Z RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06167RRZ9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06167R27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06167RX9.PDF"
+            },
+            {
+                "name": "NDB-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06167NA.PDF"
+            }
+        ]
+    }
 }

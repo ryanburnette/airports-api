@@ -10,5 +10,50 @@
     "elevation": 33,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "11L",
+            "he_ident": "29R",
+            "length_ft": 10245,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11R",
+            "he_ident": "29L",
+            "length_ft": 4448,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00407IL29R.PDF"
+            },
+            {
+                "name": "ILS RWY 29R (SA CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00407I29RSAC2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00407R11L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00407R29R.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00407AD.PDF"
+            }
+        ]
+    }
 }

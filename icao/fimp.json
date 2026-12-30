@@ -10,5 +10,14 @@
     "elevation": 186,
     "utc_offset": 4,
     "_class": "N",
-    "timezone": "Indian/Mauritius"
+    "timezone": "Indian/Mauritius",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 11056,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

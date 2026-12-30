@@ -10,5 +10,45 @@
     "elevation": 111,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 6400,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS)-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05619RB.PDF"
+            },
+            {
+                "name": "LDA-D",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05619LDAD.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "PETERSBURG TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05619PETERSBURG.PDF"
+            },
+            {
+                "name": "HAART ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05619HAART.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05619AD.PDF"
+            }
+        ]
+    }
 }

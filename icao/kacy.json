@@ -10,5 +10,92 @@
     "elevation": 75,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 6145,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 10001,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS Y OR LOC Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669HIYLY13.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669ILD31.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669IZLZ13.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669RRZ13.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669RRZ31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669R4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669R22.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669RY13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669RY31.PDF"
+            },
+            {
+                "name": "VOR RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669V4.PDF"
+            },
+            {
+                "name": "VOR RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669V31.PDF"
+            },
+            {
+                "name": "HI-VOR OR TACAN RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669HVT31.PDF"
+            },
+            {
+                "name": "COPTER ILS OR LOC/DME RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669COPTERILD13.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ATLANTIC CITY THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669ATLANTICCITY.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00669AD.PDF"
+            }
+        ]
+    }
 }

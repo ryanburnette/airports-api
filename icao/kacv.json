@@ -10,5 +10,56 @@
     "elevation": 221,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 4501,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 6046,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00519IL32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00519R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00519R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00519R32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HOCUT FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00519HOCUT.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00519AD.PDF"
+            }
+        ]
+    }
 }

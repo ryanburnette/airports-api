@@ -10,5 +10,14 @@
     "elevation": 12,
     "utc_offset": 6,
     "_class": "U",
-    "timezone": "Asia/Dhaka"
+    "timezone": "Asia/Dhaka",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 6790,
+            "width_ft": 125,
+            "surface": "ASP"
+        }
+    ]
 }

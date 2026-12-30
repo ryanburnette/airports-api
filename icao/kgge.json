@@ -10,5 +10,64 @@
     "elevation": 39,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 6005,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4539,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06244R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06244R23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SEFUD ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06244SEFUD.PDF"
+            },
+            {
+                "name": "WINYA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06244WINYA.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BRDWK ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00280BRDWK.PDF"
+            },
+            {
+                "name": "BRDWK ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00280BRDWK_C.PDF"
+            },
+            {
+                "name": "TORST ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00280TORST.PDF"
+            },
+            {
+                "name": "TORST ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00280TORST_C.PDF"
+            }
+        ]
+    }
 }

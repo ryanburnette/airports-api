@@ -10,5 +10,57 @@
     "elevation": 1067,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 6336,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00006R25.PDF"
+            },
+            {
+                "name": "LOC RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00006L25.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BRWNZ FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ.PDF"
+            },
+            {
+                "name": "BRWNZ FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ_C.PDF"
+            },
+            {
+                "name": "BRWNZ FOUR (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ_C2.PDF"
+            },
+            {
+                "name": "HUUVR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638HUUVR.PDF"
+            },
+            {
+                "name": "ZZIPS ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638ZZIPS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00006AD.PDF"
+            }
+        ]
+    }
 }

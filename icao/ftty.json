@@ -10,5 +10,14 @@
     "elevation": 771,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Ndjamena"
+    "timezone": "Africa/Ndjamena",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 9186,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,44 @@
     "elevation": 90,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "19",
+            "he_ident": "1",
+            "length_ft": 6201,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "5",
+            "he_ident": "23",
+            "length_ft": 5001,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06963R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06963R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06963R19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06963R23.PDF"
+            }
+        ]
+    }
 }

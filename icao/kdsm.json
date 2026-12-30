@@ -10,5 +10,80 @@
     "elevation": 958,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 9001,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "5",
+            "he_ident": "23",
+            "length_ft": 9004,
+            "width_ft": 150,
+            "surface": "Concrete-Grooved"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117IL13.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117IL31.PDF"
+            },
+            {
+                "name": "ILS RWY 31 (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117I31SAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 31 (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117I31C2_3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117R23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117R31.PDF"
+            },
+            {
+                "name": "VOR RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117V23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DES MOINES TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117DESMOINES.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00117AD.PDF"
+            }
+        ]
+    }
 }

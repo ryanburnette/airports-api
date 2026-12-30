@@ -10,5 +10,36 @@
     "elevation": 2613,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5953,
+            "width_ft": 80,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 6236,
+            "width_ft": 80,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00186R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00186R32.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,28 @@
     "elevation": 618,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Asia/Baghdad"
+    "timezone": "Asia/Baghdad",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 10125,
+            "width_ft": 338,
+            "surface": "GRE"
+        },
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 13124,
+            "width_ft": 197,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 13123,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

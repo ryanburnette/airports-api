@@ -10,5 +10,28 @@
     "elevation": 400,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Vilnius"
+    "timezone": "Europe/Vilnius",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 1968,
+            "width_ft": 328,
+            "surface": "Grass"
+        },
+        {
+            "le_ident": "15H",
+            "he_ident": "33H",
+            "length_ft": 620,
+            "width_ft": 60,
+            "surface": "paved"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": null,
+            "width_ft": null,
+            "surface": "Grass"
+        }
+    ]
 }

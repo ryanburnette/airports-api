@@ -10,5 +10,33 @@
     "elevation": 22,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 3990,
+            "width_ft": 75,
+            "surface": "GRAVEL-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 18",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10176R18.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10176RY36.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10176RZ36.PDF"
+            }
+        ]
+    }
 }

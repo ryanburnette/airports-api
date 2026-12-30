@@ -10,5 +10,14 @@
     "elevation": 5732,
     "utc_offset": 7,
     "_class": "U",
-    "timezone": "Asia/Hovd"
+    "timezone": "Asia/Hovd",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 7874,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

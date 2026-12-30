@@ -1,0 +1,76 @@
+{
+    "_csv_row": "19779",
+    "airport_name": "New Smyrna Beach Municipal Airport",
+    "city": "New Smyrna Beach",
+    "country": "United States",
+    "iata": "",
+    "icao": "KEVB",
+    "latitude": 29.0557,
+    "longitude": -80.948898,
+    "elevation": 10,
+    "utc_offset": -5,
+    "_class": "A",
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 4000,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 4856,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4319,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06459R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06459R7.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06459R25.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06459R29.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "TTHOR THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00305TTHOR.PDF"
+            },
+            {
+                "name": "TTHOR THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00305TTHOR_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06459AD.PDF"
+            }
+        ]
+    }
+}

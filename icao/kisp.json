@@ -10,5 +10,97 @@
     "elevation": 99,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 7006,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15L",
+            "he_ident": "33R",
+            "length_ft": 3175,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15R",
+            "he_ident": "33L",
+            "length_ft": 5186,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948IL6.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948IL24.PDF"
+            },
+            {
+                "name": "ILS RWY 06 (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948I6SAC1_2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948R15R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948R24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948R33L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "LONG ISLAND SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948LONGISLAND.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "LOVES ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948LOVES.PDF"
+            },
+            {
+                "name": "NELIE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948NELIE.PDF"
+            },
+            {
+                "name": "NELIE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948NELIE_C.PDF"
+            },
+            {
+                "name": "SARDI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948SARDI.PDF"
+            },
+            {
+                "name": "SARDI ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948SARDI_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00948AD.PDF"
+            }
+        ]
+    }
 }

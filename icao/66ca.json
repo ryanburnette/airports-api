@@ -10,5 +10,14 @@
     "elevation": 320,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 1800,
+            "width_ft": 65,
+            "surface": "DIRT"
+        }
+    ]
 }

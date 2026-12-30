@@ -10,5 +10,14 @@
     "elevation": 1682,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Madrid"
+    "timezone": "Europe/Madrid",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 11483,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

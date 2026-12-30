@@ -10,5 +10,64 @@
     "elevation": 7284,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 8503,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 6301,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225R12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225R21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225R30.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225VD12.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225VD30.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "LARAMIE ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225LARAMIE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00225AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,123 @@
     "elevation": 5662,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 11006,
+            "width_ft": 150,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC/DME RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538ILD32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538R32.PDF"
+            },
+            {
+                "name": "TACAN RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538T32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BUCKLEY ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538BUCKLEY.PDF"
+            },
+            {
+                "name": "DENVER THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538DENVER.PDF"
+            },
+            {
+                "name": "DENVER THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538DENVER_C.PDF"
+            },
+            {
+                "name": "PIKES THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538PIKES.PDF"
+            },
+            {
+                "name": "PLAINS TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538PLAINS.PDF"
+            },
+            {
+                "name": "PLAINS TWO, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538PLAINS_C.PDF"
+            },
+            {
+                "name": "ROCKIES SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538ROCKIES.PDF"
+            },
+            {
+                "name": "ROCKIES SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538ROCKIES_C.PDF"
+            },
+            {
+                "name": "YELLOWSTONE FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538YELLOWSTONE.PDF"
+            },
+            {
+                "name": "YELLOWSTONE FIVE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538YELLOWSTONE_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DANDD ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077DANDD.PDF"
+            },
+            {
+                "name": "LANDR THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077LANDR.PDF"
+            },
+            {
+                "name": "LANDR THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077LANDR_C.PDF"
+            },
+            {
+                "name": "LARKS THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077LARKS.PDF"
+            },
+            {
+                "name": "LARKS THREE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077LARKS_C.PDF"
+            },
+            {
+                "name": "POWDR ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077POWDR.PDF"
+            },
+            {
+                "name": "QUAIL ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077QUAIL.PDF"
+            },
+            {
+                "name": "RAMMS EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077RAMMS.PDF"
+            },
+            {
+                "name": "TOMSN NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077TOMSN.PDF"
+            },
+            {
+                "name": "TOMSN NINE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09077TOMSN_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00538AD.PDF"
+            }
+        ]
+    }
 }

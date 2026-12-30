@@ -10,5 +10,21 @@
     "elevation": 2395,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Amman"
+    "timezone": "Asia/Amman",
+    "runways": [
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 12008,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 12008,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ]
 }

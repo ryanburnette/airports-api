@@ -10,5 +10,125 @@
     "elevation": 6187,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 8272,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 13500,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 11022,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087IL17L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087IL35L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087IL35R.PDF"
+            },
+            {
+                "name": "ILS RWY 17L (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087I17LSAC1_2.PDF"
+            },
+            {
+                "name": "ILS RWY 35L (SA CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087I35LSAC2.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RRZ17L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RRZ17R.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RRZ35L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RRZ35R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087R31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RY17L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 17R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RY17R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RY35L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 35R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087RY35R.PDF"
+            },
+            {
+                "name": "VOR RWY 17L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087V17L.PDF"
+            },
+            {
+                "name": "NDB RWY 35L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087N35L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SPRINGS SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087SPRINGS.PDF"
+            },
+            {
+                "name": "SPRINGS SIX, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087SPRINGS_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DEBERRY FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087DEBERRY.PDF"
+            },
+            {
+                "name": "OZZZY FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087OZZZY.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00087AD.PDF"
+            }
+        ]
+    }
 }

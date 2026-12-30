@@ -10,5 +10,14 @@
     "elevation": 20,
     "utc_offset": -4,
     "_class": "A",
-    "timezone": "America/Blanc-Sablon"
+    "timezone": "America/Blanc-Sablon",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 4590,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

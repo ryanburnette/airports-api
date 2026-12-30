@@ -10,5 +10,14 @@
     "elevation": 167,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Efate"
+    "timezone": "Pacific/Efate",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 2887,
+            "width_ft": 92,
+            "surface": "Grass"
+        }
+    ]
 }

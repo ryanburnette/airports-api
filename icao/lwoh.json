@@ -10,5 +10,14 @@
     "elevation": 2313,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Skopje"
+    "timezone": "Europe/Skopje",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 8366,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

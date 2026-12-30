@@ -10,5 +10,68 @@
     "elevation": 5759,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 7510,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 10000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668IL17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668R35.PDF"
+            },
+            {
+                "name": "VOR RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668V13.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MONTROSE TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668MONTROSE.PDF"
+            },
+            {
+                "name": "BLUE MESA THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668BLUEMESA.PDF"
+            },
+            {
+                "name": "BRICK FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668BRICK.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00668AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,82 @@
     "elevation": 1096,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 18",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687R18.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687R36.PDF"
+            },
+            {
+                "name": "LOC RWY 18",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687L18.PDF"
+            },
+            {
+                "name": "LOC RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687L36.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CHIEF NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687CHIEF.PDF"
+            },
+            {
+                "name": "LAKES FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687LAKES.PDF"
+            },
+            {
+                "name": "RACER EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687RACER.PDF"
+            },
+            {
+                "name": "ROYAL TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687ROYAL.PDF"
+            },
+            {
+                "name": "TIFTO EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687TIFTO.PDF"
+            },
+            {
+                "name": "WILDCAT SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687WILDCAT.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BRAYMER EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00780BRAYMER.PDF"
+            },
+            {
+                "name": "BRAYMER EIGHT, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00780BRAYMER_C.PDF"
+            },
+            {
+                "name": "JHAWK EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00780JHAWK.PDF"
+            },
+            {
+                "name": "TYGER SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00780TYGER.PDF"
+            },
+            {
+                "name": "TYGER SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00780TYGER_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05687AD.PDF"
+            }
+        ]
+    }
 }

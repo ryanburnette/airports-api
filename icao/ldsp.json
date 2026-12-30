@@ -10,5 +10,14 @@
     "elevation": 79,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Zagreb"
+    "timezone": "Europe/Zagreb",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8366,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

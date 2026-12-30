@@ -10,5 +10,63 @@
     "elevation": 535,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 8030,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138IYLY17.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138IZLZ17.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138RRZ17.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138RRZ35.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138R35.PDF"
+            },
+            {
+                "name": "VOR RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138V17.PDF"
+            },
+            {
+                "name": "TACAN RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138T17.PDF"
+            },
+            {
+                "name": "TACAN RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138T35.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05138AD.PDF"
+            }
+        ]
+    }
 }

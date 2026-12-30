@@ -10,5 +10,14 @@
     "elevation": 30,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Santo_Domingo"
+    "timezone": "America/Santo_Domingo",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "asphalt"
+        }
+    ]
 }

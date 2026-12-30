@@ -10,5 +10,14 @@
     "elevation": 62,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Antigua"
+    "timezone": "America/Antigua",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 9003,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

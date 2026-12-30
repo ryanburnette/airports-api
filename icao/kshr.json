@@ -10,5 +10,50 @@
     "elevation": 4021,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5039,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 8301,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC/DME RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00388ILD33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00388R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00388R33.PDF"
+            },
+            {
+                "name": "VOR RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00388V15.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00388AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,131 @@
     "elevation": 1510,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 8249,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651RR21.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651RRY3.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651RRZ3.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-D",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651RD.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-E",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651RE.PDF"
+            },
+            {
+                "name": "VOR/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651VDA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MARICOPA ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651MARICOPA.PDF"
+            },
+            {
+                "name": "BNYRD SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651BNYRD.PDF"
+            },
+            {
+                "name": "FTHLS SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651FTHLS.PDF"
+            },
+            {
+                "name": "IZZZO EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651IZZZO.PDF"
+            },
+            {
+                "name": "JONHH TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651JONHH.PDF"
+            },
+            {
+                "name": "JONHH TWO, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651JONHH_C.PDF"
+            },
+            {
+                "name": "JUDTH SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651JUDTH.PDF"
+            },
+            {
+                "name": "KATMN SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651KATMN.PDF"
+            },
+            {
+                "name": "LALUZ SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651LALUZ.PDF"
+            },
+            {
+                "name": "MAYSA SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651MAYSA.PDF"
+            },
+            {
+                "name": "SCOTTSDALE SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651SCOTTSDALE.PDF"
+            },
+            {
+                "name": "SCOTTSDALE SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651SCOTTSDALE_C.PDF"
+            },
+            {
+                "name": "SNOBL SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651SNOBL.PDF"
+            },
+            {
+                "name": "YOTES SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651YOTES.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ARLIN FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322ARLIN.PDF"
+            },
+            {
+                "name": "BLYTHE FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322BLYTHE.PDF"
+            },
+            {
+                "name": "DSERT TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322DSERT.PDF"
+            },
+            {
+                "name": "DSERT TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322DSERT_C.PDF"
+            },
+            {
+                "name": "SUNSS EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00322SUNSS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05651AD.PDF"
+            }
+        ]
+    }
 }

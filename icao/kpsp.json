@@ -10,5 +10,102 @@
     "elevation": 477,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 4953,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 10000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) Y RWY 31L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545RRY31L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 13R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545RRZ13R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 31L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545RZ31L.PDF"
+            },
+            {
+                "name": "VOR-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545VB.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CATHEDRAL ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545CATHEDRAL.PDF"
+            },
+            {
+                "name": "HWRRD ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545HWRRD.PDF"
+            },
+            {
+                "name": "IKONE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545IKONE.PDF"
+            },
+            {
+                "name": "JEEON ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545JEEON.PDF"
+            },
+            {
+                "name": "LGANN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545LGANN.PDF"
+            },
+            {
+                "name": "THERMAL SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545THERMAL.PDF"
+            },
+            {
+                "name": "YUCCA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545YUCCA.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CLOWD ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545CLOWD.PDF"
+            },
+            {
+                "name": "RDBUL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545RDBUL.PDF"
+            },
+            {
+                "name": "SBONO ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545SBONO.PDF"
+            },
+            {
+                "name": "SIZLR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545SIZLR.PDF"
+            },
+            {
+                "name": "SIZLR FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545SIZLR_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00545AD.PDF"
+            }
+        ]
+    }
 }

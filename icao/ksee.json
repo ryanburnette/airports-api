@@ -10,5 +10,75 @@
     "elevation": 388,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 5342,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 2738,
+            "width_ft": 60,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4145,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 09L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402R9L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402R17.PDF"
+            },
+            {
+                "name": "LOC-D",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402LD.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MISSION BAY TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402MISSIONBAY.PDF"
+            },
+            {
+                "name": "MISSION BAY TWO (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402MISSIONBAY_C.PDF"
+            },
+            {
+                "name": "MISSION BAY TWO (OBSTACLE), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402MISSIONBAY_C2.PDF"
+            },
+            {
+                "name": "CWARD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402CWARD.PDF"
+            },
+            {
+                "name": "PADRZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402PADRZ.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05402AD.PDF"
+            }
+        ]
+    }
 }

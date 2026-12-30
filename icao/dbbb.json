@@ -10,5 +10,14 @@
     "elevation": 19,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Porto-Novo"
+    "timezone": "Africa/Porto-Novo",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 7906,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

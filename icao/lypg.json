@@ -10,5 +10,14 @@
     "elevation": 141,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Podgorica"
+    "timezone": "Europe/Podgorica",
+    "runways": [
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

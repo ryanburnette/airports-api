@@ -10,5 +10,37 @@
     "elevation": 1464,
     "utc_offset": -7,
     "_class": "U",
-    "timezone": "America/Phoenix"
+    "timezone": "America/Phoenix",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 5200,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06656IL5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06656R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06656R23.PDF"
+            },
+            {
+                "name": "VOR RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06656V5.PDF"
+            }
+        ]
+    }
 }

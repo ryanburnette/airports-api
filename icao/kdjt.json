@@ -1,0 +1,202 @@
+{
+    "_csv_row": "3722",
+    "airport_name": "President Donald J. Trump International Airport",
+    "city": "West Palm Beach",
+    "country": "United States",
+    "iata": "DJT",
+    "icao": "KDJT",
+    "latitude": 26.683201,
+    "longitude": -80.095596,
+    "elevation": 19,
+    "utc_offset": -5,
+    "_class": "A",
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10L",
+            "he_ident": "28R",
+            "length_ft": 10001,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "10R",
+            "he_ident": "28L",
+            "length_ft": 3214,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 6931,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449IL10L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449IL28R.PDF"
+            },
+            {
+                "name": "RNAV (RNP) W RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RRW28R.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RRZ10L.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RRZ14.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RRZ28R.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RRZ32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RX28R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 10L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RY10L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RY14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 28R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RY28R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449RY32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MIXAE FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449MIXAE.PDF"
+            },
+            {
+                "name": "OLAKE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449OLAKE.PDF"
+            },
+            {
+                "name": "OLAKE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449OLAKE_C.PDF"
+            },
+            {
+                "name": "PALM BEACH FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449PALMBEACH.PDF"
+            },
+            {
+                "name": "SLIDZ FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449SLIDZ.PDF"
+            },
+            {
+                "name": "SLIDZ FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449SLIDZ_C.PDF"
+            },
+            {
+                "name": "TBIRD EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TBIRD.PDF"
+            },
+            {
+                "name": "TBIRD EIGHT (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TBIRD_C.PDF"
+            },
+            {
+                "name": "TBIRD EIGHT (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TBIRD_C2.PDF"
+            },
+            {
+                "name": "WELLY FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449WELLY.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CLMNT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CLMNT.PDF"
+            },
+            {
+                "name": "CLMNT THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CLMNT_C.PDF"
+            },
+            {
+                "name": "CLMNT THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CLMNT_C2.PDF"
+            },
+            {
+                "name": "CPTAN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CPTAN.PDF"
+            },
+            {
+                "name": "CPTAN FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CPTAN_C.PDF"
+            },
+            {
+                "name": "CPTAN FOUR (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449CPTAN_C2.PDF"
+            },
+            {
+                "name": "JESTR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449JESTR.PDF"
+            },
+            {
+                "name": "JESTR TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449JESTR_C.PDF"
+            },
+            {
+                "name": "MAHHI FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449MAHHI.PDF"
+            },
+            {
+                "name": "MELBOURNE THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449MELBOURNE.PDF"
+            },
+            {
+                "name": "STOOP FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449STOOP.PDF"
+            },
+            {
+                "name": "TTYLR FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TTYLR.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU_C.PDF"
+            },
+            {
+                "name": "VUUDU THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449VUUDU_C2.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449AD.PDF"
+            }
+        ]
+    }
+}

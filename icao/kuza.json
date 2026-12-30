@@ -10,5 +10,105 @@
     "elevation": 666,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 5500,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361IL2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361R20.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BATTA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361BATTA.PDF"
+            },
+            {
+                "name": "BEAVY NINE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361BEAVY.PDF"
+            },
+            {
+                "name": "BOBZY EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361BOBZY.PDF"
+            },
+            {
+                "name": "CHARLOTTE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361CHARLOTTE.PDF"
+            },
+            {
+                "name": "DURST ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361DURST.PDF"
+            },
+            {
+                "name": "ESTRR EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361ESTRR.PDF"
+            },
+            {
+                "name": "ICONS EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361ICONS.PDF"
+            },
+            {
+                "name": "IRVVV ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361IRVVV.PDF"
+            },
+            {
+                "name": "JOJJO EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361JOJJO.PDF"
+            },
+            {
+                "name": "KRITR NINE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361KRITR.PDF"
+            },
+            {
+                "name": "KWEEN EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361KWEEN.PDF"
+            },
+            {
+                "name": "LILLS SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361LILLS.PDF"
+            },
+            {
+                "name": "WEAZL EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05361WEAZL.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JOOLS FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00078JOOLS.PDF"
+            },
+            {
+                "name": "LIINN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00078LIINN.PDF"
+            },
+            {
+                "name": "MAJIC ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00078MAJIC.PDF"
+            },
+            {
+                "name": "RASLN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00078RASLN.PDF"
+            }
+        ]
+    }
 }

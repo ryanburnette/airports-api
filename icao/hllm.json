@@ -10,5 +10,14 @@
     "elevation": 36,
     "utc_offset": 2,
     "_class": "N",
-    "timezone": "Africa/Tripoli"
+    "timezone": "Africa/Tripoli",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 11155,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

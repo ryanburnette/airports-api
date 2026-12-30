@@ -10,5 +10,54 @@
     "elevation": 250,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3100,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5900,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00782IL17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00782R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00782R35.PDF"
+            },
+            {
+                "name": "VOR RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00782V17.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00782VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SHEDD FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00782SHEDD.PDF"
+            }
+        ]
+    }
 }

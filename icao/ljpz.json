@@ -10,5 +10,14 @@
     "elevation": 7,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Ljubljana"
+    "timezone": "Europe/Ljubljana",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 3939,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

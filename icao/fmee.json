@@ -10,5 +10,21 @@
     "elevation": 66,
     "utc_offset": 4,
     "_class": "U",
-    "timezone": "Indian/Reunion"
+    "timezone": "Indian/Reunion",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 10499,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 8760,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

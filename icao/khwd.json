@@ -10,5 +10,64 @@
     "elevation": 52,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "10L",
+            "he_ident": "28R",
+            "length_ft": 3108,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10R",
+            "he_ident": "28L",
+            "length_ft": 5694,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 28L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05015R28L.PDF"
+            },
+            {
+                "name": "LOC RWY 28L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05015L28L.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "EMZOH FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00294EMZOH.PDF"
+            },
+            {
+                "name": "EMZOH FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00294EMZOH_C.PDF"
+            },
+            {
+                "name": "OAKES THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00294OAKES.PDF"
+            },
+            {
+                "name": "OAKES THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00294OAKES_C.PDF"
+            },
+            {
+                "name": "PANOCHE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00294PANOCHE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05015AD.PDF"
+            }
+        ]
+    }
 }

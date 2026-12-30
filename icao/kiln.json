@@ -10,5 +10,58 @@
     "elevation": 1077,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04L",
+            "he_ident": "22R",
+            "length_ft": 10701,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "04R",
+            "he_ident": "22L",
+            "length_ft": 9000,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583IL4L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583IL22R.PDF"
+            },
+            {
+                "name": "ILS RWY 22R (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583I22RSAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 22R (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583I22RC2_3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583R4L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583R22R.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00583AD.PDF"
+            }
+        ]
+    }
 }

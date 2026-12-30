@@ -10,5 +10,14 @@
     "elevation": 44,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Fiji"
+    "timezone": "Pacific/Fiji",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 3507,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

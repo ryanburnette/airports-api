@@ -10,5 +10,84 @@
     "elevation": 1519,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8000,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4443,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426IL23.PDF"
+            },
+            {
+                "name": "ILS RWY 23 (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426I23SAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 23 (CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426I23C2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426R23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426R27.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "TRICITIES THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426TRICITIES.PDF"
+            },
+            {
+                "name": "TRICITIES THREE (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426TRICITIES_C.PDF"
+            },
+            {
+                "name": "KINGS TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426KINGS.PDF"
+            },
+            {
+                "name": "KINGS TWO, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426KINGS_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00426AD.PDF"
+            }
+        ]
+    }
 }

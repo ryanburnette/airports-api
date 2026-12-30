@@ -10,5 +10,56 @@
     "elevation": 1287,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "16L",
+            "he_ident": "34R",
+            "length_ft": 8801,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "16R",
+            "he_ident": "34L",
+            "length_ft": 8800,
+            "width_ft": 150,
+            "surface": "concrete"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 16L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09274IL16L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 34R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09274IL34R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09274R16L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09274R34R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HIGHFILL NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09274HIGHFILL.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09274AD.PDF"
+            }
+        ]
+    }
 }

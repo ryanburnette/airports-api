@@ -10,5 +10,14 @@
     "elevation": 21,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Accra"
+    "timezone": "Africa/Accra",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 5745,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

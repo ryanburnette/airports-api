@@ -10,5 +10,58 @@
     "elevation": 526,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 7972,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 3185,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 08L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814R8L.PDF"
+            },
+            {
+                "name": "VOR OR TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814VTA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CWARD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814CWARD.PDF"
+            },
+            {
+                "name": "PADRZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814PADRZ.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CHASR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814CHASR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05814AD.PDF"
+            }
+        ]
+    }
 }

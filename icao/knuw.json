@@ -10,5 +10,92 @@
     "elevation": 47,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 7999,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 8001,
+            "width_ft": 200,
+            "surface": "CONC"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC/DME RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451ILD14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451R7.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451R25.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451R32.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451HTZ7.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451HTZ14.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451HTZ25.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451HTZ32.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451TY7.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451TY14.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451TY25.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451TY32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "NASWI THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451NASWI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00451AD.PDF"
+            }
+        ]
+    }
 }

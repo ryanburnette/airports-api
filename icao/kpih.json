@@ -10,5 +10,56 @@
     "elevation": 4452,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 9059,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 7150,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00327IL21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00327R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00327R21.PDF"
+            },
+            {
+                "name": "VOR RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00327V3.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "KNURL ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00327KNURL.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00327AD.PDF"
+            }
+        ]
+    }
 }

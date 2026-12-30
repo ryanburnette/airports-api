@@ -10,5 +10,14 @@
     "elevation": 509,
     "utc_offset": 7,
     "_class": "U",
-    "timezone": "Asia/Vientiane"
+    "timezone": "Asia/Vientiane",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 5358,
+            "width_ft": 125,
+            "surface": "CON"
+        }
+    ]
 }

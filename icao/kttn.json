@@ -10,5 +10,80 @@
     "elevation": 213,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 6006,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 4800,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982IL6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982RRY6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982RRY24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982R34.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982RZ6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982RZ24.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BUNTS THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00320BUNTS.PDF"
+            },
+            {
+                "name": "JIIMS FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00320JIIMS.PDF"
+            },
+            {
+                "name": "PAATS FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00320PAATS.PDF"
+            },
+            {
+                "name": "PAATS FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00320PAATS_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00982AD.PDF"
+            }
+        ]
+    }
 }

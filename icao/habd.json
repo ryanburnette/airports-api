@@ -10,5 +10,14 @@
     "elevation": 5978,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Addis_Ababa"
+    "timezone": "Africa/Addis_Ababa",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 9842,
+            "width_ft": 148,
+            "surface": "PEM"
+        }
+    ]
 }

@@ -10,5 +10,131 @@
     "elevation": 17,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 9401,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373IYLY9.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373IZLZ9.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373RRZ27.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373RY27.PDF"
+            },
+            {
+                "name": "LOC RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373L27.PDF"
+            },
+            {
+                "name": "SWEETWATER VISUAL RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373SWEETWATER_VIS27.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BORDER SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373BORDER.PDF"
+            },
+            {
+                "name": "CLSSY THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373CLSSY.PDF"
+            },
+            {
+                "name": "CWARD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373CWARD.PDF"
+            },
+            {
+                "name": "ECHHO TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373ECHHO.PDF"
+            },
+            {
+                "name": "FALCC ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373FALCC.PDF"
+            },
+            {
+                "name": "MMOTO TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373MMOTO.PDF"
+            },
+            {
+                "name": "PADRZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373PADRZ.PDF"
+            },
+            {
+                "name": "PEBLE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373PEBLE.PDF"
+            },
+            {
+                "name": "SAYOW TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373SAYOW.PDF"
+            },
+            {
+                "name": "ZZOOO FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373ZZOOO.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BARET FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373BARET.PDF"
+            },
+            {
+                "name": "BARET FIVE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373BARET_C.PDF"
+            },
+            {
+                "name": "COMIX TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373COMIX.PDF"
+            },
+            {
+                "name": "HUBRD ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373HUBRD.PDF"
+            },
+            {
+                "name": "LUCKI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373LUCKI.PDF"
+            },
+            {
+                "name": "PLYYA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373PLYYA.PDF"
+            },
+            {
+                "name": "SHAMU ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373SHAMU.PDF"
+            },
+            {
+                "name": "TOPGN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373TOPGN.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00373AD.PDF"
+            }
+        ]
+    }
 }

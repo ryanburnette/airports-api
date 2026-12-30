@@ -10,5 +10,21 @@
     "elevation": 114,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Amsterdam"
+    "timezone": "Europe/Amsterdam",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 3934,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "03G",
+            "he_ident": "21G",
+            "length_ft": 1969,
+            "width_ft": 99,
+            "surface": "grass"
+        }
+    ]
 }

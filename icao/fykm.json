@@ -10,5 +10,14 @@
     "elevation": 3144,
     "utc_offset": 1,
     "_class": "S",
-    "timezone": "Africa/Windhoek"
+    "timezone": "Africa/Windhoek",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 7520,
+            "width_ft": 128,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 1808,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Conakry"
+    "timezone": "Africa/Conakry",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 5922,
+            "width_ft": null,
+            "surface": "dirt"
+        }
+    ]
 }

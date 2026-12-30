@@ -10,5 +10,14 @@
     "elevation": 23,
     "utc_offset": -4,
     "_class": "N",
-    "timezone": "America/Puerto_Rico"
+    "timezone": "America/Puerto_Rico",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 3963,
+            "width_ft": 60,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 60,
     "utc_offset": -10,
     "_class": "U",
-    "timezone": ""
+    "timezone": "",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 4565,
+            "width_ft": null,
+            "surface": ""
+        }
+    ]
 }

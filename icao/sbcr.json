@@ -10,5 +10,14 @@
     "elevation": 463,
     "utc_offset": -4,
     "_class": "S",
-    "timezone": "America/Campo_Grande"
+    "timezone": "America/Campo_Grande",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4921,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

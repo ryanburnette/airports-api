@@ -10,5 +10,44 @@
     "elevation": 4313,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 4705,
+            "width_ft": 75,
+            "surface": "TURF-G"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 6600,
+            "width_ft": 100,
+            "surface": "CONC-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00875R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00875R31.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00875VD13.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00875VD31.PDF"
+            }
+        ]
+    }
 }

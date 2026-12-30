@@ -10,5 +10,14 @@
     "elevation": 2188,
     "utc_offset": 9,
     "_class": "N",
-    "timezone": "Asia/Irkutsk"
+    "timezone": "Asia/Irkutsk",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "33",
+            "length_ft": 6561,
+            "width_ft": 147,
+            "surface": "CON"
+        }
+    ]
 }

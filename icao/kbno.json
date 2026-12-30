@@ -10,5 +10,36 @@
     "elevation": 4148,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 4600,
+            "width_ft": 60,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 5101,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06331R30.PDF"
+            },
+            {
+                "name": "VOR RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06331V30.PDF"
+            }
+        ]
+    }
 }

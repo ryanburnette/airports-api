@@ -10,5 +10,37 @@
     "elevation": 607,
     "utc_offset": 10,
     "_class": "U",
-    "timezone": "Pacific/Saipan"
+    "timezone": "Pacific/Saipan",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 7000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06596R9.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06596R27.PDF"
+            },
+            {
+                "name": "NDB RWY 09",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06596N9.PDF"
+            },
+            {
+                "name": "NDB RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06596N27.PDF"
+            }
+        ]
+    }
 }

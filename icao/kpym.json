@@ -10,5 +10,54 @@
     "elevation": 148,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 4650,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 4350,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05295IL6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05295R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05295R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05295R24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05295R33.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "WIPOR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333WIPOR.PDF"
+            }
+        ]
+    }
 }

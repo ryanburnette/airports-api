@@ -10,5 +10,14 @@
     "elevation": 23,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Indian/Mayotte"
+    "timezone": "Indian/Mayotte",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6330,
+            "width_ft": 92,
+            "surface": "ASP"
+        }
+    ]
 }

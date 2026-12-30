@@ -10,5 +10,64 @@
     "elevation": 1009,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 7001,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 5000,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652IL11.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652IL29.PDF"
+            },
+            {
+                "name": "ILS RWY 11 (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652I11C2_3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652R29.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652R33.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "STELA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00460STELA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00652AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 66,
     "utc_offset": -8,
     "_class": "S",
-    "timezone": "America/Tijuana"
+    "timezone": "America/Tijuana",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4892,
+            "width_ft": 115,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 15,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Tortola"
+    "timezone": "America/Tortola",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 4642,
+            "width_ft": 89,
+            "surface": "ASP"
+        }
+    ]
 }

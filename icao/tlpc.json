@@ -10,5 +10,14 @@
     "elevation": 22,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/St_Lucia"
+    "timezone": "America/St_Lucia",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5735,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

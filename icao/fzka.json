@@ -10,5 +10,14 @@
     "elevation": 4045,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Lubumbashi"
+    "timezone": "Africa/Lubumbashi",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

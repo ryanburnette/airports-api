@@ -10,5 +10,73 @@
     "elevation": 905,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 5500,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05958IL4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05958R4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05958R22.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CBUSS TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094CBUSS.PDF"
+            },
+            {
+                "name": "CBUSS TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094CBUSS_C.PDF"
+            },
+            {
+                "name": "CLPRR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094CLPRR.PDF"
+            },
+            {
+                "name": "CLPRR FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094CLPRR_C.PDF"
+            },
+            {
+                "name": "DUBLN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094DUBLN.PDF"
+            },
+            {
+                "name": "DUBLN ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094DUBLN_C.PDF"
+            },
+            {
+                "name": "SCRLT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094SCRLT.PDF"
+            },
+            {
+                "name": "SCRLT THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00094SCRLT_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05958AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,39 @@
     "elevation": 1715,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5100,
+            "width_ft": 100,
+            "surface": "GRVL-DIRT-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01216R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01216R24.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01216VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "NORTHWAY ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01216NORTHWAY.PDF"
+            }
+        ]
+    }
 }

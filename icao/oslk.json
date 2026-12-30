@@ -10,5 +10,21 @@
     "elevation": 157,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Damascus"
+    "timezone": "Asia/Damascus",
+    "runways": [
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 9175,
+            "width_ft": 148,
+            "surface": "Asphalt/Concrete"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "Concrete"
+        }
+    ]
 }

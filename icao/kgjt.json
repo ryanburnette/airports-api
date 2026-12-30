@@ -10,5 +10,76 @@
     "elevation": 4858,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 5501,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 9339,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634IL11.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634RRZ11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634R29.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634RY11.PDF"
+            },
+            {
+                "name": "LDA RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634LDA29.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MONUMENT THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634MONUMENT.PDF"
+            },
+            {
+                "name": "GRAND JUNCTION ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634GRANDJUNCTION.PDF"
+            },
+            {
+                "name": "GRAND MESA TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634GRANDMESA.PDF"
+            },
+            {
+                "name": "NOKXI TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634NOKXI.PDF"
+            },
+            {
+                "name": "RHONE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634RHONE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00634AD.PDF"
+            }
+        ]
+    }
 }

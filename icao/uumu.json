@@ -10,5 +10,21 @@
     "elevation": 499,
     "utc_offset": 4,
     "_class": "N",
-    "timezone": "Europe/Moscow"
+    "timezone": "Europe/Moscow",
+    "runways": [
+        {
+            "le_ident": "12L",
+            "he_ident": "30R",
+            "length_ft": 9842,
+            "width_ft": 315,
+            "surface": "concrete"
+        },
+        {
+            "le_ident": "12R",
+            "he_ident": "30L",
+            "length_ft": 11811,
+            "width_ft": 190,
+            "surface": "concrete"
+        }
+    ]
 }

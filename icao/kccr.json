@@ -10,5 +10,92 @@
     "elevation": 26,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "01L",
+            "he_ident": "19R",
+            "length_ft": 5001,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "01R",
+            "he_ident": "19L",
+            "length_ft": 2770,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14L",
+            "he_ident": "32R",
+            "length_ft": 4602,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "14R",
+            "he_ident": "32L",
+            "length_ft": 2798,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 19R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320R19R.PDF"
+            },
+            {
+                "name": "LDA RWY 19R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320LDA19R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CONCORD ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320CONCORD.PDF"
+            },
+            {
+                "name": "CONCORD ONE (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320CONCORD_C.PDF"
+            },
+            {
+                "name": "PITTS ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320PITTS.PDF"
+            },
+            {
+                "name": "PITTS ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320PITTS_C.PDF"
+            },
+            {
+                "name": "VNLLA ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320VNLLA.PDF"
+            },
+            {
+                "name": "VNLLA ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320VNLLA_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BMBER ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320BMBER.PDF"
+            },
+            {
+                "name": "BMBER ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320BMBER_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05320AD.PDF"
+            }
+        ]
+    }
 }

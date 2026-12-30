@@ -10,5 +10,40 @@
     "elevation": 647,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 5190,
+            "width_ft": 150,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "14W",
+            "he_ident": "32W",
+            "length_ft": 4100,
+            "width_ft": 200,
+            "surface": "WATER"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01501R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01501R20.PDF"
+            },
+            {
+                "name": "VOR RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01501V2.PDF"
+            }
+        ]
+    }
 }

@@ -29,8 +29,10 @@ Airport, use `kjax.json` even if you searched for its IATA code, `JAX`.
 curl -fsSL https://ryanburnette.github.io/airports-api/icao/kjax.json
 ```
 
-The [checked-in record](icao/kjax.json) below can differ from the published
-response until the next release.
+The CSV and `icao.json` contain the same summary fields as before. Individual
+responses keep all of those fields and add optional `runways` and `faa_charts`
+when data is available. The example below shows the summary fields only.
+See [the complete Jacksonville record](icao/kjax.json) for the nested data.
 
 ```json
 {
@@ -49,13 +51,42 @@ response until the next release.
 }
 ```
 
-The index contains 6,783 unique identifiers, including some legacy local codes.
+The index contains 6,784 unique identifiers, including some legacy local codes.
 Rows without an identifier stay in the CSV. The `_csv_row` string is the source
 ID. Coordinates are in decimal degrees and elevation is in feet.
 
 The stored `utc_offset` is in hours and can be fractional. It does not track
 daylight saving time. For a specific date, use `timezone` with a time zone
 database.
+
+New Smyrna Beach uses FAA code `EVB` and is listed under `KEVB`. West Palm Beach
+uses [`DJT` and `KDJT`](https://flydjt.org/about/name-change-faqs/). Searches for
+`PBI` and `KPBI` still work. The old `icao/kpbi.json` URL returns the current
+`KDJT` record without duplicating it in the index.
+
+### Runways
+
+Expand **Runways and FAA charts** on the airport card or read `runways` in the
+individual response, such as [KEVB](icao/kevb.json). Each entry lists
+both runway ends, full length and width in feet, and the source surface code.
+Unknown dimensions are `null`.
+
+The December 29, 2026 snapshot includes 7,498 runways at 5,284 airports. It
+excludes rows marked closed or missing either end identifier. Missing data
+does not mean an airport has no runways. Full length can include displaced
+thresholds and overruns. Use current charts and NOTAMs for flight planning.
+
+### FAA chart links
+
+`faa_charts` lists the [FAA terminal procedure charts](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/)
+matched by ICAO identifier. Each available group (`approaches`, `departures`,
+`arrivals`, `airport_diagrams`) contains chart names and PDF URLs. Continuation
+pages appear separately. The catalog contains no coded navigation instructions.
+
+Check the cycle’s UTC timestamps before using a link. The homepage enables
+PDF links from `effective_from` up to, but excluding, `effective_until`. The
+JSON retains the dated URLs even after that window closes. An omitted group
+means no matching entry in this snapshot.
 
 ## Preview locally
 
@@ -98,23 +129,49 @@ go test bin/*.go
 go vet bin/*.go
 ```
 
-The generator writes `icao.json` and `icao/<code>.json`. It lists rows without
+The generator joins the checked-in `ui/runways.json` and
+`airport-data/charts.json` by identifier for the individual files only.
+It writes `icao.json` and `icao/<code>.json`. It lists rows without
 identifiers in `errors.log`. Duplicate identifiers, invalid numbers and
 malformed CSV fail validation before any files are written. If you remove an
 identifier, remove its old JSON file too. The tests check the directory against
 the index.
 
-### Search data
+### Search and runway data
 
 The homepage uses `ui/search-data.json` for US states and scheduled service.
-These fields stay separate from the public API. To regenerate the file, download
-`airports.csv` and `regions.csv` from the pinned snapshot above into `tmp/`.
+These fields and the runway inventory stay separate from the airport records.
+To regenerate both files, download `airports.csv`, `regions.csv` and
+`runways.csv` from the same pinned snapshot above into `tmp/`.
 Keep the project CSV in `airport-data/`. Run the generator with Go and the
 search tests with Node.js 22.
 
 ```sh
 go run bin/search-data/main.go tmp/airports.csv tmp/regions.csv > ui/search-data.json
+go run bin/search-data/main.go -runways tmp/airports.csv tmp/runways.csv > ui/runways.json
+go run bin/airports-csv-to-json.go --csv airport-data/airports.csv
 node --experimental-default-type=module test/search.mjs
+```
+
+### Refresh chart links
+
+The [Refresh FAA charts workflow](.github/workflows/refresh-charts.yml) checks
+the published catalog daily at 09:07 UTC. After expiry it looks for a newer
+cycle whose FAA XML timestamps cover the current time. You can also run it
+manually from Actions. A drop of more than 10% in either airport or chart
+count stops the update for review.
+
+To reproduce cycle 2613 locally, use the commands below. For another cycle,
+replace `2613` in the download URL. The importer skips deleted charts.
+
+```sh
+mkdir -p tmp
+curl -fsSL https://aeronav.faa.gov/d-tpp/2613/xml_data/d-TPP_Metafile.xml -o tmp/d-TPP_Metafile.xml
+go run bin/charts/main.go tmp/d-TPP_Metafile.xml > tmp/charts.json &&
+    mv tmp/charts.json airport-data/charts.json
+go run bin/airports-csv-to-json.go --csv airport-data/airports.csv
+go test bin/charts/*.go
+go test bin/*.go
 ```
 
 ## License

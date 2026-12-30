@@ -10,5 +10,14 @@
     "elevation": 1140,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Stockholm"
+    "timezone": "Europe/Stockholm",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 4928,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

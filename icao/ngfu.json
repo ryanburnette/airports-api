@@ -10,5 +10,14 @@
     "elevation": 9,
     "utc_offset": 12,
     "_class": "U",
-    "timezone": "Pacific/Funafuti"
+    "timezone": "Pacific/Funafuti",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 5040,
+            "width_ft": 78,
+            "surface": "ASP"
+        }
+    ]
 }

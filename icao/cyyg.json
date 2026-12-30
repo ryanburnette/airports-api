@@ -10,5 +10,21 @@
     "elevation": 160,
     "utc_offset": -4,
     "_class": "A",
-    "timezone": "America/Halifax"
+    "timezone": "America/Halifax",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 7002,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 7000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

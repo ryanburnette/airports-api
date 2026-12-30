@@ -10,5 +10,14 @@
     "elevation": 126,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Tirane"
+    "timezone": "Europe/Tirane",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

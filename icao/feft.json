@@ -10,5 +10,14 @@
     "elevation": 1929,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Bangui"
+    "timezone": "Africa/Bangui",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5446,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

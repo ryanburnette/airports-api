@@ -10,5 +10,14 @@
     "elevation": 1657,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Niamey"
+    "timezone": "Africa/Niamey",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 9843,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

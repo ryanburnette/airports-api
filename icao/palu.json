@@ -10,5 +10,45 @@
     "elevation": 16,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4800,
+            "width_ft": 135,
+            "surface": "GVL"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 27",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02327R27.PDF"
+            },
+            {
+                "name": "NDB/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02327NDA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CAPE LISBURNE EIGHT (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02327CAPELISBURNE.PDF"
+            },
+            {
+                "name": "GRAAY FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02327GRAAY.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02327AD.PDF"
+            }
+        ]
+    }
 }

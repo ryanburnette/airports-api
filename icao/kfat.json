@@ -10,5 +10,110 @@
     "elevation": 336,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "11L",
+            "he_ident": "29R",
+            "length_ft": 9539,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11R",
+            "he_ident": "29L",
+            "length_ft": 8008,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS Z OR LOC Z RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162HIZLZ29R.PDF"
+            },
+            {
+                "name": "ILS Y OR LOC Y RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162IYLY29R.PDF"
+            },
+            {
+                "name": "ILS Y RWY 29R (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162IY29RSAC1.PDF"
+            },
+            {
+                "name": "ILS Y RWY 29R (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162IY29RC2_3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162R11L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162R11R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162R29L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162R29R.PDF"
+            },
+            {
+                "name": "HI-LOC Z RWY 11L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162HLZ11L.PDF"
+            },
+            {
+                "name": "LOC Y RWY 11L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162LY11L.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 11L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162HT11L.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162HT29R.PDF"
+            },
+            {
+                "name": "TACAN RWY 11L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162T11L.PDF"
+            },
+            {
+                "name": "TACAN RWY 29R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162T29R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BULLDOG THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162BULLDOG.PDF"
+            },
+            {
+                "name": "COALDALE FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162COALDALE.PDF"
+            },
+            {
+                "name": "YOSEMITE THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162YOSEMITE.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "ALTTA NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162ALTTA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00162AD.PDF"
+            }
+        ]
+    }
 }

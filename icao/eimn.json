@@ -10,5 +10,21 @@
     "elevation": 15,
     "utc_offset": 0,
     "_class": "U",
-    "timezone": "Europe/Dublin"
+    "timezone": "Europe/Dublin",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 869,
+            "width_ft": 65,
+            "surface": ""
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 1791,
+            "width_ft": 65,
+            "surface": "Bituminous"
+        }
+    ]
 }

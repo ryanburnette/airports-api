@@ -10,5 +10,14 @@
     "elevation": 884,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Asia/Jerusalem"
+    "timezone": "Asia/Jerusalem",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 3625,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,33 @@
     "elevation": 125,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4982,
+            "width_ft": 150,
+            "surface": "GVL"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09124IL11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09124R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-D",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09124RD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 1037,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Ouagadougou"
+    "timezone": "Africa/Ouagadougou",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

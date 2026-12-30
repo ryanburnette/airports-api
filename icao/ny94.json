@@ -10,5 +10,14 @@
     "elevation": 323,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "N",
+            "he_ident": "S",
+            "length_ft": 2200,
+            "width_ft": 75,
+            "surface": "DIRT"
+        }
+    ]
 }

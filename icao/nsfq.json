@@ -10,5 +10,14 @@
     "elevation": 110,
     "utc_offset": -11,
     "_class": "U",
-    "timezone": "Pacific/Pago_Pago"
+    "timezone": "Pacific/Pago_Pago",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 3190,
+            "width_ft": 75,
+            "surface": "CON"
+        }
+    ]
 }

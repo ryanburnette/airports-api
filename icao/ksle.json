@@ -10,5 +10,60 @@
     "elevation": 214,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5811,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 5146,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361ILZ31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361R31.PDF"
+            },
+            {
+                "name": "LOC Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361LY31.PDF"
+            },
+            {
+                "name": "LOC BC RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361LBC13.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SALEM FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361SALEM.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00361AD.PDF"
+            }
+        ]
+    }
 }

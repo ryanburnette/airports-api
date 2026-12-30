@@ -10,5 +10,71 @@
     "elevation": 14,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 3256,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 3489,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 3421,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00448R34.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00448RA.PDF"
+            },
+            {
+                "name": "RNAV (GPS)-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00448RB.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JESTR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449JESTR.PDF"
+            },
+            {
+                "name": "JESTR TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449JESTR_C.PDF"
+            },
+            {
+                "name": "MELBOURNE THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449MELBOURNE.PDF"
+            },
+            {
+                "name": "TTYLR FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00449TTYLR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00448AD.PDF"
+            }
+        ]
+    }
 }

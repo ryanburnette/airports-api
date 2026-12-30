@@ -10,5 +10,14 @@
     "elevation": 411,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Bucharest"
+    "timezone": "Europe/Bucharest",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 7874,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

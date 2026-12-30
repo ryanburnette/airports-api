@@ -10,5 +10,14 @@
     "elevation": 20,
     "utc_offset": 7,
     "_class": "N",
-    "timezone": "Asia/Jakarta"
+    "timezone": "Asia/Jakarta",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 4445,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

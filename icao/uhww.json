@@ -10,5 +10,14 @@
     "elevation": 59,
     "utc_offset": 11,
     "_class": "N",
-    "timezone": "Asia/Vladivostok"
+    "timezone": "Asia/Vladivostok",
+    "runways": [
+        {
+            "le_ident": "07R",
+            "he_ident": "25L",
+            "length_ft": 11483,
+            "width_ft": 197,
+            "surface": "ASP"
+        }
+    ]
 }

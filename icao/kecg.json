@@ -10,5 +10,63 @@
     "elevation": 11,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 7219,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617IL10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617R19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617R28.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617VD10.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617VD19.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617VD28.PDF"
+            },
+            {
+                "name": "NDB RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617N10.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00617AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,80 @@
     "elevation": 823,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05L",
+            "he_ident": "23R",
+            "length_ft": 12600,
+            "width_ft": 300,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "05R",
+            "he_ident": "23L",
+            "length_ft": 7000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108IL5L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 23R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108IL23R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108R5L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108R5R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108R23L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108R23R.PDF"
+            },
+            {
+                "name": "TACAN RWY 05L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108T5L.PDF"
+            },
+            {
+                "name": "TACAN RWY 05R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108T5R.PDF"
+            },
+            {
+                "name": "TACAN RWY 23L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108T23L.PDF"
+            },
+            {
+                "name": "TACAN RWY 23R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108T23R.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "DANEI THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00107DANEI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00108AD.PDF"
+            }
+        ]
+    }
 }

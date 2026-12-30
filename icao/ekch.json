@@ -10,5 +10,28 @@
     "elevation": 17,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Copenhagen"
+    "timezone": "Europe/Copenhagen",
+    "runways": [
+        {
+            "le_ident": "04L",
+            "he_ident": "22R",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "04R",
+            "he_ident": "22L",
+            "length_ft": 10827,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 9186,
+            "width_ft": 148,
+            "surface": "ASPH"
+        }
+    ]
 }

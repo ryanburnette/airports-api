@@ -10,5 +10,14 @@
     "elevation": 98,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Dakar"
+    "timezone": "Africa/Dakar",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 5741,
+            "width_ft": 98,
+            "surface": "MAC"
+        }
+    ]
 }

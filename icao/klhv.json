@@ -10,5 +10,32 @@
     "elevation": 556,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 3799,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 2179,
+            "width_ft": 100,
+            "surface": "GRS"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 27R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/09000R27R.PDF"
+            }
+        ]
+    }
 }

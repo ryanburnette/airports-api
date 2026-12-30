@@ -10,5 +10,86 @@
     "elevation": 606,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "16L",
+            "he_ident": "34R",
+            "length_ft": 3004,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16R",
+            "he_ident": "34L",
+            "length_ft": 9010,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 16R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142IYLY16R.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 16R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142IZLZ16R.PDF"
+            },
+            {
+                "name": "ILS Z RWY 16R (SA CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142IZ16RSAC2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142R34L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 16R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142RY16R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 16R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142RZ16R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "PAINE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142PAINE.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "CHINS FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582CHINS.PDF"
+            },
+            {
+                "name": "CHINS FIVE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582CHINS_C.PDF"
+            },
+            {
+                "name": "DEVYN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142DEVYN.PDF"
+            },
+            {
+                "name": "OLYMPIA TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582OLYMPIA.PDF"
+            },
+            {
+                "name": "OLYMPIA TWO, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00582OLYMPIA_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00142AD.PDF"
+            }
+        ]
+    }
 }

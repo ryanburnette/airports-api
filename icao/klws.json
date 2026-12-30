@@ -10,5 +10,72 @@
     "elevation": 1442,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6511,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 5003,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515I26.PDF"
+            },
+            {
+                "name": "RNAV (RNP) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RR30.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RRZ8.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RRZ12.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RRZ26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RY8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RY12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515RY26.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "POTOR TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515POTOR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00515AD.PDF"
+            }
+        ]
+    }
 }

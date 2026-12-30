@@ -10,5 +10,21 @@
     "elevation": 10,
     "utc_offset": 10,
     "_class": "O",
-    "timezone": "Australia/Melbourne"
+    "timezone": "Australia/Melbourne",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 3510,
+            "width_ft": null,
+            "surface": "B"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 5643,
+            "width_ft": null,
+            "surface": "X"
+        }
+    ]
 }

@@ -10,5 +10,175 @@
     "elevation": 5,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 11201,
+            "width_ft": 300,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494HILY6.PDF"
+            },
+            {
+                "name": "ILS OR LOC Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494ILZ6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494R24.PDF"
+            },
+            {
+                "name": "HI-TACAN Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494HTY6.PDF"
+            },
+            {
+                "name": "TACAN RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494T24.PDF"
+            },
+            {
+                "name": "TACAN Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494TZ6.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ALTNN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494ALTNN.PDF"
+            },
+            {
+                "name": "BNGOS FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494BNGOS.PDF"
+            },
+            {
+                "name": "DORRL TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494DORRL.PDF"
+            },
+            {
+                "name": "FLMGO TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494FLMGO.PDF"
+            },
+            {
+                "name": "FOLZZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494FOLZZ.PDF"
+            },
+            {
+                "name": "HURCN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494HURCN.PDF"
+            },
+            {
+                "name": "HURCN FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494HURCN_C.PDF"
+            },
+            {
+                "name": "LIFRR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494LIFRR.PDF"
+            },
+            {
+                "name": "MAYNR THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494MAYNR.PDF"
+            },
+            {
+                "name": "MAYNR THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494MAYNR_C.PDF"
+            },
+            {
+                "name": "MELLZ TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494MELLZ.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BNFSH THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257BNFSH.PDF"
+            },
+            {
+                "name": "BNFSH THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257BNFSH_C.PDF"
+            },
+            {
+                "name": "BNFSH THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257BNFSH_C2.PDF"
+            },
+            {
+                "name": "CSTAL THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257CSTAL.PDF"
+            },
+            {
+                "name": "CSTAL THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257CSTAL_C.PDF"
+            },
+            {
+                "name": "CSTAL THREE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257CSTAL_C2.PDF"
+            },
+            {
+                "name": "DVALL FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257DVALL.PDF"
+            },
+            {
+                "name": "FOWEE TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257FOWEE.PDF"
+            },
+            {
+                "name": "FROGZ FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257FROGZ.PDF"
+            },
+            {
+                "name": "FROGZ FIVE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257FROGZ_C.PDF"
+            },
+            {
+                "name": "FROGZ FIVE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257FROGZ_C2.PDF"
+            },
+            {
+                "name": "PALMZ TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257PALMZ.PDF"
+            },
+            {
+                "name": "SNDBR THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257SNDBR.PDF"
+            },
+            {
+                "name": "SNDBR THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257SNDBR_C.PDF"
+            },
+            {
+                "name": "TARPN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00744TARPN.PDF"
+            },
+            {
+                "name": "VIICE TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257VIICE.PDF"
+            },
+            {
+                "name": "VIICE TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257VIICE_C.PDF"
+            },
+            {
+                "name": "VIICE TWO (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00257VIICE_C2.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00494AD.PDF"
+            }
+        ]
+    }
 }

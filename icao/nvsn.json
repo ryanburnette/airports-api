@@ -10,5 +10,14 @@
     "elevation": 509,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Efate"
+    "timezone": "Pacific/Efate",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 2789,
+            "width_ft": 98,
+            "surface": "Grass"
+        }
+    ]
 }

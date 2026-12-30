@@ -10,5 +10,121 @@
     "elevation": 28,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 7136,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "07L",
+            "he_ident": "25R",
+            "length_ft": 8001,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "07R",
+            "he_ident": "25L",
+            "length_ft": 8000,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Z OR LOC Z RWY 07L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736IZLZ7L.PDF"
+            },
+            {
+                "name": "ILS OR RNAV (GPS) Y RWY 07L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736IRY7L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 07R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736R7R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736R19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736R25L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736R25R.PDF"
+            },
+            {
+                "name": "HI-VOR Z RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736HVZ19.PDF"
+            },
+            {
+                "name": "VOR Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736VY19.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736HTZ1.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 07L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736HTZ7L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 07R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736HTZ7R.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 25L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736HTZ25L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736HTZ25R.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736TY1.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 07L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736TY7L.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 07R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736TY7R.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736TY19.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 25L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736TY25L.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736TY25R.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00736AD.PDF"
+            }
+        ]
+    }
 }

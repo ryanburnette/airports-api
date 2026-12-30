@@ -10,5 +10,62 @@
     "elevation": 328,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310IL24.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310RRZ6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310RRZ24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310RY6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310RY24.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310VA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CWARD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310CWARD.PDF"
+            },
+            {
+                "name": "PADRZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310PADRZ.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "LEGOZ FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310LEGOZ.PDF"
+            },
+            {
+                "name": "LEGOZ FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310LEGOZ_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05310AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 65,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Tallinn"
+    "timezone": "Europe/Tallinn",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 6562,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

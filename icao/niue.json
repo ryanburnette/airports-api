@@ -10,5 +10,14 @@
     "elevation": 209,
     "utc_offset": -11,
     "_class": "U",
-    "timezone": "Pacific/Niue"
+    "timezone": "Pacific/Niue",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 7660,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

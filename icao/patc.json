@@ -10,5 +10,49 @@
     "elevation": 271,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4702,
+            "width_ft": 100,
+            "surface": "GRVL"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02334R35.PDF"
+            },
+            {
+                "name": "NDB/DME RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02334ND35.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "HONPO THREE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02334HONPO.PDF"
+            },
+            {
+                "name": "JEKLI THREE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02334JEKLI.PDF"
+            },
+            {
+                "name": "TIN CITY FIVE RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02334TINCITY17.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/02334AD.PDF"
+            }
+        ]
+    }
 }

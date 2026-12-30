@@ -10,5 +10,142 @@
     "elevation": 9,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Puerto_Rico"
+    "timezone": "America/Puerto_Rico",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 10400,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 8016,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784IL8.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784IL10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784R28.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784VT8.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784VT10.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784VT26.PDF"
+            },
+            {
+                "name": "NDB RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784N8.PDF"
+            },
+            {
+                "name": "BRIDGE VISUAL RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784BRIDGE_VIS10.PDF"
+            },
+            {
+                "name": "LAGOON VISUAL RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784LAGOON_VIS8.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ACONY THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784ACONY.PDF"
+            },
+            {
+                "name": "GANBO ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784GANBO.PDF"
+            },
+            {
+                "name": "GLADA THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784GLADA.PDF"
+            },
+            {
+                "name": "HAMAR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784HAMAR.PDF"
+            },
+            {
+                "name": "JAAWS TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784JAAWS.PDF"
+            },
+            {
+                "name": "JETSS ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784JETSS.PDF"
+            },
+            {
+                "name": "SNGRA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784SNGRA.PDF"
+            },
+            {
+                "name": "VERMO SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784VERMO.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BEANO THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784BEANO.PDF"
+            },
+            {
+                "name": "CHAKA FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784CHAKA.PDF"
+            },
+            {
+                "name": "JOSHE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784JOSHE.PDF"
+            },
+            {
+                "name": "JOSHE THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784JOSHE_C.PDF"
+            },
+            {
+                "name": "SAALR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784SAALR.PDF"
+            },
+            {
+                "name": "TROCO THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784TROCO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00784AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,66 @@
     "elevation": 3967,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8002,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 8279,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383IL30.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383ILD12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383R12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383R23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383R30.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383VD5.PDF"
+            },
+            {
+                "name": "VOR OR TACAN RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383VT23.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00383AD.PDF"
+            }
+        ]
+    }
 }

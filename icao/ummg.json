@@ -10,5 +10,21 @@
     "elevation": 443,
     "utc_offset": 3,
     "_class": "E",
-    "timezone": "Europe/Minsk"
+    "timezone": "Europe/Minsk",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 2172,
+            "width_ft": 92,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 8399,
+            "width_ft": 138,
+            "surface": "CON"
+        }
+    ]
 }

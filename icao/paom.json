@@ -10,5 +10,62 @@
     "elevation": 37,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 6176,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 6009,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231IYLY28.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231IZLZ28.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231R28.PDF"
+            },
+            {
+                "name": "LOC BC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231LBC10.PDF"
+            },
+            {
+                "name": "VOR RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231V28.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01231AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,79 @@
     "elevation": 7820,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 8006,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS)-F",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889RF.PDF"
+            },
+            {
+                "name": "LOC/DME-E",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889LDE.PDF"
+            },
+            {
+                "name": "ROARING FORK VISUAL RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889ROARINGFORK_VIS15.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SARDD THREE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889SARDD.PDF"
+            },
+            {
+                "name": "ASPEN SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889ASPEN.PDF"
+            },
+            {
+                "name": "LINDZ ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889LINDZ.PDF"
+            },
+            {
+                "name": "LINDZ ONE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889LINDZ_C.PDF"
+            },
+            {
+                "name": "PITKN FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889PITKN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "HAREI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889HAREI.PDF"
+            },
+            {
+                "name": "LOYYD ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889LOYYD.PDF"
+            },
+            {
+                "name": "MMARY ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889MMARY.PDF"
+            },
+            {
+                "name": "MMARY ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889MMARY_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05889AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 11,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Nassau"
+    "timezone": "America/Nassau",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 7297,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

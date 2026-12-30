@@ -10,5 +10,94 @@
     "elevation": 212,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 10000,
+            "width_ft": 200,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 7493,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC/DME Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196IYLDY6.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC/DME Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196IZLDZ6.PDF"
+            },
+            {
+                "name": "ILS X RWY 06 (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196IX6SAC1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196R6.PDF"
+            },
+            {
+                "name": "TACAN RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196T6.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196TY17.PDF"
+            },
+            {
+                "name": "TACAN Z RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196TZ17.PDF"
+            },
+            {
+                "name": "TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196TA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "EEEGL SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196EEEGL.PDF"
+            },
+            {
+                "name": "ELMENDORF FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196ELMENDORF.PDF"
+            },
+            {
+                "name": "YUKLA THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196YUKLA.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "GRUUB ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196GRUUB.PDF"
+            },
+            {
+                "name": "GRUUB ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196GRUUB_C.PDF"
+            },
+            {
+                "name": "JINXX ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196JINXX.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01196AD.PDF"
+            }
+        ]
+    }
 }

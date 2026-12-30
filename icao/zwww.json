@@ -10,5 +10,28 @@
     "elevation": 2125,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Chongqing"
+    "timezone": "Asia/Chongqing",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 10498,
+            "width_ft": 198,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 11811,
+            "width_ft": 198,
+            "surface": "PEM"
+        }
+    ]
 }

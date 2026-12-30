@@ -10,5 +10,102 @@
     "elevation": 439,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4451,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6549,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651IL16.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651IL34.PDF"
+            },
+            {
+                "name": "ILS RWY 16 (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651I16SAC1_2.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651RRZ16.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651RRZ34.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651RY16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651RY34.PDF"
+            },
+            {
+                "name": "SOUND VISUAL RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651SOUND_VIS34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "PROP ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651PROP.PDF"
+            },
+            {
+                "name": "PROP ONE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651PROP_C.PDF"
+            },
+            {
+                "name": "WESTCHESTER EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651WESTCHESTER.PDF"
+            },
+            {
+                "name": "WESTCHESTER EIGHT, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651WESTCHESTER_C.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BOUNO FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651BOUNO.PDF"
+            },
+            {
+                "name": "EEGOR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651EEGOR.PDF"
+            },
+            {
+                "name": "NOBBI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00289NOBBI.PDF"
+            },
+            {
+                "name": "VALRE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651VALRE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00651AD.PDF"
+            }
+        ]
+    }
 }

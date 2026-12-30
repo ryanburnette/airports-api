@@ -10,5 +10,14 @@
     "elevation": 19,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Panama"
+    "timezone": "America/Panama",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 3609,
+            "width_ft": 82,
+            "surface": "ASP"
+        }
+    ]
 }

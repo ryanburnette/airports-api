@@ -10,5 +10,14 @@
     "elevation": 15,
     "utc_offset": 4,
     "_class": "U",
-    "timezone": "Asia/Dubai"
+    "timezone": "Asia/Dubai",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 3438,
+            "width_ft": 72,
+            "surface": "MAC"
+        }
+    ]
 }

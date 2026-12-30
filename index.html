@@ -189,6 +189,94 @@
                             >View on OpenStreetMap ↗</a
                         >
                     </div>
+                    <details class="runways" @toggle="toggleDetails">
+                        <summary>Runways and FAA charts</summary>
+                        <p v-if="detailError" role="alert">
+                            Could not load airport details.
+                            <button @click="loadDetails">Retry</button>
+                        </p>
+                        <p v-else-if="!details" role="status">
+                            Loading airport details…
+                        </p>
+                        <p v-else-if="!runways.length">
+                            No runway data for {{ airport.icao }} in this
+                            snapshot.
+                        </p>
+                        <template v-else>
+                            <table :aria-label="airport.icao + ' runways'">
+                                <thead>
+                                    <tr>
+                                        <th>Ends</th>
+                                        <th>Length (ft)</th>
+                                        <th>Width (ft)</th>
+                                        <th>Surface</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr v-for="runway in runways">
+                                        <th scope="row">
+                                            {{ runway.le_ident }} / {{
+                                            runway.he_ident }}
+                                        </th>
+                                        <td>
+                                            {{
+                                            runway.length_ft?.toLocaleString('en-US')
+                                            ?? '—' }}
+                                        </td>
+                                        <td>
+                                            {{
+                                            runway.width_ft?.toLocaleString('en-US')
+                                            ?? '—' }}
+                                        </td>
+                                        <td>{{ surface(runway.surface) }}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p>
+                                <a href="./ui/runways.json"
+                                    >OurAirports snapshot</a
+                                >
+                                · Dec 29, 2026. Full dimensions only. Check
+                                current charts and NOTAMs before flight.
+                            </p>
+                        </template>
+                        <div v-if="charts" class="charts">
+                            <h3>FAA charts · Cycle {{ charts.cycle }}</h3>
+                            <p>
+                                {{ charts.effective_from.slice(0,10) }} to {{
+                                charts.effective_until.slice(0,10) }} at {{
+                                charts.effective_until.slice(11,16) }} UTC.
+                                <span v-if="!inCycle"
+                                    >Outside the effective period.&nbsp;</span
+                                >
+                                <a
+                                    href="https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/"
+                                    >Check the latest FAA charts</a
+                                >
+                            </p>
+                            <div class="chart-groups">
+                                <div
+                                    v-for="group in chartGroups"
+                                    :key="group.title"
+                                >
+                                    <h4>{{ group.title }}</h4>
+                                    <div v-for="link in group.links">
+                                        <a
+                                            v-if="inCycle"
+                                            :href="link.url"
+                                            target="_blank"
+                                            rel="noopener"
+                                            >{{ link.name }}</a
+                                        >
+                                        <span v-else>{{ link.name }}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p v-else-if="details">
+                            No FAA charts in this snapshot.
+                        </p>
+                    </details>
                     <footer>
                         <span class="method">GET</span
                         ><a :href="endpoint">{{ endpoint.slice(2) }}</a>

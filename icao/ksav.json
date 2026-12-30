@@ -10,5 +10,78 @@
     "elevation": 50,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 7002,
+            "width_ft": 150,
+            "surface": "CONC-G"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 9351,
+            "width_ft": 150,
+            "surface": "CONC-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380HIL10.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380IL1.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380IL10.PDF"
+            },
+            {
+                "name": "ILS RWY 10 (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380I10SAC1_2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 10",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380R10.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380R19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 28",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380R28.PDF"
+            },
+            {
+                "name": "VOR/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380VDA.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380VDT1.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380VDT19.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00380AD.PDF"
+            }
+        ]
+    }
 }

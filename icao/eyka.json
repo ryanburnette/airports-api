@@ -10,5 +10,14 @@
     "elevation": 256,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Vilnius"
+    "timezone": "Europe/Vilnius",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 10663,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

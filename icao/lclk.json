@@ -10,5 +10,14 @@
     "elevation": 8,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Nicosia"
+    "timezone": "Asia/Nicosia",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 9823,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 75,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Beirut"
+    "timezone": "Asia/Beirut",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

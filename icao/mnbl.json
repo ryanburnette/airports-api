@@ -10,5 +10,14 @@
     "elevation": 20,
     "utc_offset": -6,
     "_class": "U",
-    "timezone": "America/Managua"
+    "timezone": "America/Managua",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 6625,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

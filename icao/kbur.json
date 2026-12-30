@@ -10,5 +10,126 @@
     "elevation": 778,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5802,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 6886,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067IYLY8.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067IZLZ8.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067RRY8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067RZ8.PDF"
+            },
+            {
+                "name": "VOR RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067V8.PDF"
+            },
+            {
+                "name": "FOUR STACKS VISUAL RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067FOURSTACKS_VIS15.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ELMOO NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067ELMOO.PDF"
+            },
+            {
+                "name": "OROSZ TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067OROSZ.PDF"
+            },
+            {
+                "name": "SLAPP TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067SLAPP.PDF"
+            },
+            {
+                "name": "SLAPP TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067SLAPP_C.PDF"
+            },
+            {
+                "name": "VAN NUYS FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067VANNUYS.PDF"
+            },
+            {
+                "name": "VAN NUYS FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067VANNUYS_C.PDF"
+            },
+            {
+                "name": "VVERA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067VVERA.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "FERNANDO SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067FERNANDO.PDF"
+            },
+            {
+                "name": "FERNANDO SEVEN, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067FERNANDO_C.PDF"
+            },
+            {
+                "name": "JANNY FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067JANNY.PDF"
+            },
+            {
+                "name": "LYNXX EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067LYNXX.PDF"
+            },
+            {
+                "name": "ROKKR THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067ROKKR.PDF"
+            },
+            {
+                "name": "ROKKR THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067ROKKR_C.PDF"
+            },
+            {
+                "name": "THRNE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067THRNE.PDF"
+            },
+            {
+                "name": "THRNE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067THRNE_C.PDF"
+            },
+            {
+                "name": "WEESL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067WEESL.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00067AD.PDF"
+            }
+        ]
+    }
 }

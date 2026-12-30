@@ -10,5 +10,72 @@
     "elevation": 546,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 4358,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 3580,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00238R24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00238R33.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JMONY TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239JMONY.PDF"
+            },
+            {
+                "name": "JMONY TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239JMONY_C.PDF"
+            },
+            {
+                "name": "JMONY TWO (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239JMONY_C2.PDF"
+            },
+            {
+                "name": "LEDDL ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239LEDDL.PDF"
+            },
+            {
+                "name": "LEDDL ONE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239LEDDL_C.PDF"
+            },
+            {
+                "name": "MBELL FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239MBELL.PDF"
+            },
+            {
+                "name": "MBELL FIVE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00239MBELL_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00238AD.PDF"
+            }
+        ]
+    }
 }

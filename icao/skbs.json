@@ -10,5 +10,21 @@
     "elevation": 80,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Bogota"
+    "timezone": "America/Bogota",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": null,
+            "width_ft": null,
+            "surface": "UNK"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 3973,
+            "width_ft": 78,
+            "surface": "ASP"
+        }
+    ]
 }

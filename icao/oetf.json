@@ -10,5 +10,21 @@
     "elevation": 4848,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Asia/Riyadh"
+    "timezone": "Asia/Riyadh",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 12254,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 10991,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

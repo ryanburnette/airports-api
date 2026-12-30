@@ -10,5 +10,14 @@
     "elevation": 209,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 2905,
+            "width_ft": 61,
+            "surface": "ASPH-G"
+        }
+    ]
 }

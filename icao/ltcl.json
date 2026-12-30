@@ -10,5 +10,14 @@
     "elevation": 2001,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Istanbul"
+    "timezone": "Europe/Istanbul",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5905,
+            "width_ft": 98,
+            "surface": "CON"
+        }
+    ]
 }

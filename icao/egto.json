@@ -10,5 +10,14 @@
     "elevation": 436,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/London"
+    "timezone": "Europe/London",
+    "runways": [
+        {
+            "le_ident": "02L",
+            "he_ident": "20R",
+            "length_ft": 2713,
+            "width_ft": 105,
+            "surface": "Grass"
+        }
+    ]
 }

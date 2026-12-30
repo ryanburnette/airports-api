@@ -10,5 +10,69 @@
     "elevation": 369,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 15000,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC/DME RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770HILD12.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC/DME RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770HILD30.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770ILD12.PDF"
+            },
+            {
+                "name": "ILS OR LOC/DME RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770ILD30.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770HT12.PDF"
+            },
+            {
+                "name": "HI-TACAN RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770HT30.PDF"
+            },
+            {
+                "name": "TACAN RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770T12.PDF"
+            },
+            {
+                "name": "TACAN RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770T30.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "GAVIOTA THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770GAVIOTA.PDF"
+            },
+            {
+                "name": "VANDENBERG THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770VANDENBERG.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00770AD.PDF"
+            }
+        ]
+    }
 }

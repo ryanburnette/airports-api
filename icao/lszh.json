@@ -10,5 +10,35 @@
     "elevation": 1417,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Zurich"
+    "timezone": "Europe/Zurich",
+    "runways": [
+        {
+            "le_ident": "01H",
+            "he_ident": "19H",
+            "length_ft": 1010,
+            "width_ft": 91,
+            "surface": "GRASS"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 8202,
+            "width_ft": 197,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 10827,
+            "width_ft": 197,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 12139,
+            "width_ft": 197,
+            "surface": "CON"
+        }
+    ]
 }

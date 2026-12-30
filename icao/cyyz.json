@@ -10,5 +10,42 @@
     "elevation": 569,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/Toronto"
+    "timezone": "America/Toronto",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 11120,
+            "width_ft": 200,
+            "surface": "ASP/CONC"
+        },
+        {
+            "le_ident": "06L",
+            "he_ident": "24R",
+            "length_ft": 9697,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "06R",
+            "he_ident": "24L",
+            "length_ft": 9000,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15L",
+            "he_ident": "33R",
+            "length_ft": 11050,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15R",
+            "he_ident": "33L",
+            "length_ft": 9088,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ]
 }

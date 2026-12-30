@@ -10,5 +10,42 @@
     "elevation": 50,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Chongqing"
+    "timezone": "Asia/Chongqing",
+    "runways": [
+        {
+            "le_ident": "01L",
+            "he_ident": "19R",
+            "length_ft": 11155,
+            "width_ft": 148,
+            "surface": "CONC"
+        },
+        {
+            "le_ident": "01R",
+            "he_ident": "19L",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "02L",
+            "he_ident": "20R",
+            "length_ft": 12467,
+            "width_ft": 197,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "02R",
+            "he_ident": "20L",
+            "length_ft": 12467,
+            "width_ft": 197,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

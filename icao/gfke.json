@@ -10,5 +10,14 @@
     "elevation": 485,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Freetown"
+    "timezone": "Africa/Freetown",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 3770,
+            "width_ft": null,
+            "surface": "TURF"
+        }
+    ]
 }

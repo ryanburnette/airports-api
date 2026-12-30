@@ -10,5 +10,14 @@
     "elevation": 10,
     "utc_offset": 7,
     "_class": "U",
-    "timezone": "Asia/Saigon"
+    "timezone": "Asia/Saigon",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 10007,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

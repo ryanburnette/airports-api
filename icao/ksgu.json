@@ -10,5 +10,44 @@
     "elevation": 2941,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546R19.PDF"
+            },
+            {
+                "name": "LDA RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546LDA19.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "JITKA TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546JITKA.PDF"
+            },
+            {
+                "name": "HIVKA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546HIVKA.PDF"
+            },
+            {
+                "name": "PHYLI TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546PHYLI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10546AD.PDF"
+            }
+        ]
+    }
 }

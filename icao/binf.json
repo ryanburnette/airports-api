@@ -10,5 +10,14 @@
     "elevation": 13,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Atlantic/Reykjavik"
+    "timezone": "Atlantic/Reykjavik",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 3648,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

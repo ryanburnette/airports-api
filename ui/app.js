@@ -15,9 +15,40 @@ Vue.createApp({
             error: "",
             copyLabel: "Copy URL",
             mapError: false,
+            details: null,
+            detailError: false,
+            expanded: false,
+            now: Date.now(),
         };
     },
     computed: {
+        runways() {
+            return this.details?.runways || [];
+        },
+        charts() {
+            return this.details?.faa_charts;
+        },
+        chartGroups() {
+            const groups = {
+                airport_diagrams: "Airport diagrams",
+                approaches: "Approaches",
+                departures: "Departures",
+                arrivals: "Arrivals",
+            };
+            return Object.keys(groups)
+                .filter((key) => this.charts?.[key]?.length)
+                .map((key) => ({
+                    title: groups[key],
+                    links: this.charts[key],
+                }));
+        },
+        inCycle() {
+            return (
+                this.charts &&
+                Date.parse(this.charts.effective_from) <= this.now &&
+                this.now < Date.parse(this.charts.effective_until)
+            );
+        },
         matches() {
             if (!this.airport) return [];
             return search(this.query);
@@ -55,6 +86,9 @@ Vue.createApp({
     },
     async mounted() {
         document.addEventListener("keydown", this.shortcut);
+        this.clock = setInterval(() => {
+            this.now = Date.now();
+        }, 60000);
         try {
             const [response, hints] = await Promise.all([
                 fetch("./icao.json"),
@@ -70,7 +104,38 @@ Vue.createApp({
             this.error = "Could not load airport data.";
         }
     },
+    beforeUnmount() {
+        clearInterval(this.clock);
+        document.removeEventListener("keydown", this.shortcut);
+    },
     methods: {
+        toggleDetails(event) {
+            this.expanded = event.target.open;
+            if (this.expanded && !this.details) this.loadDetails();
+        },
+        async loadDetails() {
+            const airport = this.airport;
+            this.detailError = false;
+            try {
+                const response = await fetch(this.endpoint);
+                if (!response.ok) throw new Error(response.status);
+                const data = await response.json();
+                if (data.icao !== airport.icao)
+                    throw new Error("Airport mismatch");
+                if (this.airport === airport) this.details = data;
+            } catch {
+                if (this.airport === airport) this.detailError = true;
+            }
+        },
+        surface(value) {
+            const code = value.toUpperCase().split("-")[0];
+            if (["ASP", "ASPH", "ASPHALT"].includes(code)) return "Asphalt";
+            if (["CON", "CONC", "CONCRETE"].includes(code)) return "Concrete";
+            if (["GRS", "GRASS"].includes(code)) return "Grass";
+            if (["GRVL", "GVL", "GRE"].includes(code)) return "Gravel";
+            if (!value || code === "UNK") return "Unknown";
+            return value;
+        },
         shortcut(event) {
             if (
                 event.key === "/" &&
@@ -107,6 +172,9 @@ Vue.createApp({
         select(item) {
             if (!item) return;
             this.airport = item;
+            this.details = null;
+            this.detailError = false;
+            if (this.expanded) this.loadDetails();
             this.query = "";
             this.copyLabel = "Copy URL";
             this.$nextTick(this.showMap);

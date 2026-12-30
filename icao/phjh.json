@@ -10,5 +10,14 @@
     "elevation": 256,
     "utc_offset": -10,
     "_class": "N",
-    "timezone": "Pacific/Honolulu"
+    "timezone": "Pacific/Honolulu",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 3000,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ]
 }

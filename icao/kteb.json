@@ -10,5 +10,110 @@
     "elevation": 9,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "1",
+            "he_ident": "19",
+            "length_ft": 6997,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "6",
+            "he_ident": "24",
+            "length_ft": 6014,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890IL19.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890IZLZ6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890RRZ6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890RRZ19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890R24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890RX6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) X RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890RX19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890RY6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890RY19.PDF"
+            },
+            {
+                "name": "COPTER ILS Y OR LOC Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890COPTERIYLY6.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "TETERBORO FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890TETERBORO.PDF"
+            },
+            {
+                "name": "TETERBORO FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890TETERBORO_C.PDF"
+            },
+            {
+                "name": "WENTZ ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890WENTZ.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JAIKE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890JAIKE.PDF"
+            },
+            {
+                "name": "JAIKE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890JAIKE_C.PDF"
+            },
+            {
+                "name": "MAZIE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890MAZIE.PDF"
+            },
+            {
+                "name": "WILKES-BARRE FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890WILKES-BARRE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00890AD.PDF"
+            }
+        ]
+    }
 }

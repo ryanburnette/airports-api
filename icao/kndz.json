@@ -10,5 +10,38 @@
     "elevation": 75,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Berlin"
+    "timezone": "Europe/Berlin",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01909IYLY32.PDF"
+            },
+            {
+                "name": "ILS Z OR RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01909IZR32.PDF"
+            },
+            {
+                "name": "TACAN RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01909T32.PDF"
+            },
+            {
+                "name": "COPTER RNAV (GPS) 004",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01909COPTERR004.PDF"
+            },
+            {
+                "name": "COPTER TACAN 004",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01909COPTERT004.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01909AD.PDF"
+            }
+        ]
+    }
 }

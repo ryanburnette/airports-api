@@ -10,5 +10,14 @@
     "elevation": 1831,
     "utc_offset": 5.5,
     "_class": "N",
-    "timezone": "Asia/Calcutta"
+    "timezone": "Asia/Calcutta",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 7000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

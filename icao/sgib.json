@@ -10,5 +10,14 @@
     "elevation": 762,
     "utc_offset": -4,
     "_class": "S",
-    "timezone": "America/Asuncion"
+    "timezone": "America/Asuncion",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 4987,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ]
 }

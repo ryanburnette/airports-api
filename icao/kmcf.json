@@ -10,5 +10,95 @@
     "elevation": 14,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 11421,
+            "width_ft": 151,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418IL23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418R23.PDF"
+            },
+            {
+                "name": "TACAN RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418T5.PDF"
+            },
+            {
+                "name": "TACAN RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418T23.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MACDILL ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418MACDILL.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BLFRG THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416BLFRG.PDF"
+            },
+            {
+                "name": "BLFRG THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416BLFRG_C.PDF"
+            },
+            {
+                "name": "DADES TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416DADES.PDF"
+            },
+            {
+                "name": "DADES TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416DADES_C.PDF"
+            },
+            {
+                "name": "MAATY SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416MAATY.PDF"
+            },
+            {
+                "name": "MAATY SIX (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416MAATY_C.PDF"
+            },
+            {
+                "name": "MAATY SIX (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416MAATY_C2.PDF"
+            },
+            {
+                "name": "RAYZZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416RAYZZ.PDF"
+            },
+            {
+                "name": "RAYZZ THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00416RAYZZ_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00418AD.PDF"
+            }
+        ]
+    }
 }

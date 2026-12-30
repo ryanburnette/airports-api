@@ -10,5 +10,14 @@
     "elevation": 49,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Africa/Djibouti"
+    "timezone": "Africa/Djibouti",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 10335,
+            "width_ft": 148,
+            "surface": "PEM"
+        }
+    ]
 }

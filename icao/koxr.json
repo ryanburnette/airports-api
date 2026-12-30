@@ -10,5 +10,63 @@
     "elevation": 45,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 5953,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674IL25.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 07",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674R7.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674R25.PDF"
+            },
+            {
+                "name": "VOR RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674V25.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CAMARILLO SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674CAMARILLO.PDF"
+            },
+            {
+                "name": "SKIFF SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674SKIFF.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "GUERA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674GUERA.PDF"
+            },
+            {
+                "name": "GUERA TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674GUERA_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00674AD.PDF"
+            }
+        ]
+    }
 }

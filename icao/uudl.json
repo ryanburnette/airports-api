@@ -10,5 +10,14 @@
     "elevation": 287,
     "utc_offset": 4,
     "_class": "N",
-    "timezone": "Europe/Moscow"
+    "timezone": "Europe/Moscow",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 9870,
+            "width_ft": 135,
+            "surface": "ASP"
+        }
+    ]
 }

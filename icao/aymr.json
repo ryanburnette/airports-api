@@ -10,5 +10,14 @@
     "elevation": 2740,
     "utc_offset": 10,
     "_class": "U",
-    "timezone": "Pacific/Port_Moresby"
+    "timezone": "Pacific/Port_Moresby",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 5774,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

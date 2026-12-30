@@ -10,5 +10,61 @@
     "elevation": 759,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 5760,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06152R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06152R19.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BOKRT THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469BOKRT.PDF"
+            },
+            {
+                "name": "BUKHD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469BUKHD.PDF"
+            },
+            {
+                "name": "DEHAN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469DEHAN.PDF"
+            },
+            {
+                "name": "DEHAN THREE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469DEHAN_C.PDF"
+            },
+            {
+                "name": "SWTEE TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469SWTEE.PDF"
+            },
+            {
+                "name": "WRGNZ THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00469WRGNZ.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06152AD.PDF"
+            }
+        ]
+    }
 }

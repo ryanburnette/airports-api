@@ -10,5 +10,14 @@
     "elevation": 151,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Helsinki"
+    "timezone": "Europe/Helsinki",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 8858,
+            "width_ft": 197,
+            "surface": "ASP"
+        }
+    ]
 }

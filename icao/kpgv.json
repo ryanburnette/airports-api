@@ -10,5 +10,58 @@
     "elevation": 26,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 7175,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 4997,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521IYLY20.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521IZLZ20.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521R20.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521R26.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05521AD.PDF"
+            }
+        ]
+    }
 }

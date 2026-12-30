@@ -10,5 +10,42 @@
     "elevation": 170,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Copenhagen"
+    "timezone": "Europe/Copenhagen",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 2818,
+            "width_ft": 50,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 2789,
+            "width_ft": 197,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 9816,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 9607,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 2296,
+            "width_ft": 60,
+            "surface": "PEM"
+        }
+    ]
 }

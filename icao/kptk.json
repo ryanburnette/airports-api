@@ -10,5 +10,110 @@
     "elevation": 980,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 09R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052IL9R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052R9R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052R27L.PDF"
+            },
+            {
+                "name": "LOC BC RWY 27L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052LBC27L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BARII THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052BARII.PDF"
+            },
+            {
+                "name": "CCOBB THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052CCOBB.PDF"
+            },
+            {
+                "name": "CLVIN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052CLVIN.PDF"
+            },
+            {
+                "name": "HHOWE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052HHOWE.PDF"
+            },
+            {
+                "name": "KAYLN THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052KAYLN.PDF"
+            },
+            {
+                "name": "KZLOV TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052KZLOV.PDF"
+            },
+            {
+                "name": "LIDDS FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052LIDDS.PDF"
+            },
+            {
+                "name": "METRO FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052METRO.PDF"
+            },
+            {
+                "name": "METRO FOUR, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052METRO_C.PDF"
+            },
+            {
+                "name": "MIGGY THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052MIGGY.PDF"
+            },
+            {
+                "name": "PAVYL THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052PAVYL.PDF"
+            },
+            {
+                "name": "SNDRS THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052SNDRS.PDF"
+            },
+            {
+                "name": "TRMML FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052TRMML.PDF"
+            },
+            {
+                "name": "ZETTR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052ZETTR.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "FOREY THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052FOREY.PDF"
+            },
+            {
+                "name": "OKLND ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052OKLND.PDF"
+            },
+            {
+                "name": "PETTE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052PETTE.PDF"
+            },
+            {
+                "name": "RRALF THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052RRALF.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05052AD.PDF"
+            }
+        ]
+    }
 }

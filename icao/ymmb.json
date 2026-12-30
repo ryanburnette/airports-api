@@ -10,5 +10,42 @@
     "elevation": 50,
     "utc_offset": 10,
     "_class": "O",
-    "timezone": "Australia/Hobart"
+    "timezone": "Australia/Hobart",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 1873,
+            "width_ft": 60,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13L",
+            "he_ident": "31R",
+            "length_ft": 3770,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13R",
+            "he_ident": "31L",
+            "length_ft": 3478,
+            "width_ft": 60,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17L",
+            "he_ident": "35R",
+            "length_ft": 4380,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 4069,
+            "width_ft": 60,
+            "surface": "ASP"
+        }
+    ]
 }

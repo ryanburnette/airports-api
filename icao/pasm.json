@@ -10,5 +10,40 @@
     "elevation": 312,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 1520,
+            "width_ft": 60,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5997,
+            "width_ft": 150,
+            "surface": "GVL"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06072R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06072R35.PDF"
+            },
+            {
+                "name": "LOC RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06072L17.PDF"
+            }
+        ]
+    }
 }

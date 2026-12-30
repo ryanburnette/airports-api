@@ -10,5 +10,88 @@
     "elevation": 1175,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 6800,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 5810,
+            "width_ft": 150,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349IL34.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349RRZ6.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349RRZ24.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349RRZ34.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349RY6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349RY24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349RY34.PDF"
+            },
+            {
+                "name": "LDA Y RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349LDAY6.PDF"
+            },
+            {
+                "name": "LDA Z RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349LDAZ6.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BUFIY FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349BUFIY.PDF"
+            },
+            {
+                "name": "DIXXY EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349DIXXY.PDF"
+            },
+            {
+                "name": "MONAT FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349MONAT.PDF"
+            },
+            {
+                "name": "SCUTA THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349SCUTA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00349AD.PDF"
+            }
+        ]
+    }
 }

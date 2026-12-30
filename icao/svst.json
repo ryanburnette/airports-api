@@ -10,5 +10,14 @@
     "elevation": 861,
     "utc_offset": -4.5,
     "_class": "U",
-    "timezone": "America/Caracas"
+    "timezone": "America/Caracas",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6299,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

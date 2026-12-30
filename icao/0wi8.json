@@ -10,5 +10,21 @@
     "elevation": 885,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 1200,
+            "width_ft": 100,
+            "surface": "TURF"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 1400,
+            "width_ft": 200,
+            "surface": "TURF"
+        }
+    ]
 }

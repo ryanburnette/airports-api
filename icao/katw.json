@@ -10,5 +10,58 @@
     "elevation": 918,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 8003,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 6502,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216IL3.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216IL30.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216R3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216R12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216R21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216R30.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05216AD.PDF"
+            }
+        ]
+    }
 }

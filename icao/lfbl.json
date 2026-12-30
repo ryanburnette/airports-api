@@ -10,5 +10,21 @@
     "elevation": 1300,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Paris"
+    "timezone": "Europe/Paris",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 8202,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "03R",
+            "he_ident": "21L",
+            "length_ft": 2625,
+            "width_ft": 262,
+            "surface": "GRS"
+        }
+    ]
 }

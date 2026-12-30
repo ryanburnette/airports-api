@@ -10,5 +10,67 @@
     "elevation": 294,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 12001,
+            "width_ft": 300,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442HILZ15.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442HILZ33.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442ILY15.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442ILY33.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442R33.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442HTZ15.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442HTZ33.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442TY15.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442TY33.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00442AD.PDF"
+            }
+        ]
+    }
 }

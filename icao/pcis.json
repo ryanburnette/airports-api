@@ -10,5 +10,14 @@
     "elevation": 9,
     "utc_offset": 13,
     "_class": "U",
-    "timezone": "Pacific/Enderbury"
+    "timezone": "Pacific/Enderbury",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 6230,
+            "width_ft": 140,
+            "surface": "ASP"
+        }
+    ]
 }

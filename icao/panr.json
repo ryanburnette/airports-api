@@ -10,5 +10,14 @@
     "elevation": 0,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "NE",
+            "he_ident": "SW",
+            "length_ft": 10500,
+            "width_ft": 500,
+            "surface": "WATER-E"
+        }
+    ]
 }

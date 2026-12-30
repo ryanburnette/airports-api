@@ -10,5 +10,14 @@
     "elevation": 1765,
     "utc_offset": 6,
     "_class": "U",
-    "timezone": "Asia/Qyzylorda"
+    "timezone": "Asia/Qyzylorda",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 11814,
+            "width_ft": 197,
+            "surface": "CON"
+        }
+    ]
 }

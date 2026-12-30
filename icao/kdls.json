@@ -10,5 +10,46 @@
     "elevation": 247,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 4647,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5097,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS)-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00530RA.PDF"
+            },
+            {
+                "name": "LDA/DME RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00530LDAD25.PDF"
+            },
+            {
+                "name": "COPTER LDA/DME RWY 25",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00530COPTERLDAD25.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "DALLES ONE (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00530DALLES.PDF"
+            }
+        ]
+    }
 }

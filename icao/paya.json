@@ -10,5 +10,54 @@
     "elevation": 33,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": ""
+    "timezone": "",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193IL11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 11",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193R11.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193R29.PDF"
+            },
+            {
+                "name": "LOC BC RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193LBC29.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 29",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193VD29.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "FAKES FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193FAKES.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "YAKUTAT THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193YAKUTAT.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01193AD.PDF"
+            }
+        ]
+    }
 }

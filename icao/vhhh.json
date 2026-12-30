@@ -10,5 +10,28 @@
     "elevation": 28,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Hong_Kong"
+    "timezone": "Asia/Hong_Kong",
+    "runways": [
+        {
+            "le_ident": "07C",
+            "he_ident": "25C",
+            "length_ft": 12467,
+            "width_ft": 197,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "07L",
+            "he_ident": "25R",
+            "length_ft": 12467,
+            "width_ft": 197,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "07R",
+            "he_ident": "25L",
+            "length_ft": 12467,
+            "width_ft": 197,
+            "surface": "ASP"
+        }
+    ]
 }

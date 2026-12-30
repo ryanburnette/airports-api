@@ -10,5 +10,42 @@
     "elevation": 95,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 5000,
+            "width_ft": 100,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 4000,
+            "width_ft": 100,
+            "surface": "GVL"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01240R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01240R14.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ITAWU TWO (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01240ITAWU.PDF"
+            }
+        ]
+    }
 }

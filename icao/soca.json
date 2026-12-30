@@ -10,5 +10,14 @@
     "elevation": 26,
     "utc_offset": -3,
     "_class": "U",
-    "timezone": "America/Cayenne"
+    "timezone": "America/Cayenne",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 10486,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

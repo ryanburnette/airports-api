@@ -10,5 +10,14 @@
     "elevation": 1430,
     "utc_offset": 6,
     "_class": "N",
-    "timezone": "Asia/Yekaterinburg"
+    "timezone": "Asia/Yekaterinburg",
+    "runways": [
+        {
+            "le_ident": "36",
+            "he_ident": "18",
+            "length_ft": 10663,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

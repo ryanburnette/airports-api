@@ -10,5 +10,82 @@
     "elevation": 346,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "16L",
+            "he_ident": "34R",
+            "length_ft": 8500,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16R",
+            "he_ident": "34L",
+            "length_ft": 8500,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 16L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132IL16L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 34L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132IL34L.PDF"
+            },
+            {
+                "name": "ILS RWY 16L (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132I16LSAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 16L (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132I16LC2_3.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132R16L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132R16R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132R34L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132R34R.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 16L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132VDT16L.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 16R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132VDT16R.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 34L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132VDT34L.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 34R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132VDT34R.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05132AD.PDF"
+            }
+        ]
+    }
 }

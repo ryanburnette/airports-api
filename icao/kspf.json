@@ -10,5 +10,55 @@
     "elevation": 3931,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 1995,
+            "width_ft": 120,
+            "surface": "TURF-G"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 4003,
+            "width_ft": 100,
+            "surface": "GRS"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 6401,
+            "width_ft": 75,
+            "surface": "ASPH-G"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00592R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00592R31.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "SWUNG TWO (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00592SWUNG.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00592AD.PDF"
+            }
+        ]
+    }
 }

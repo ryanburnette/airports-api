@@ -10,5 +10,44 @@
     "elevation": 869,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05158R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05158R32.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AGUDE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263AGUDE.PDF"
+            },
+            {
+                "name": "ENCEE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263ENCEE.PDF"
+            },
+            {
+                "name": "GOPHER ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00264GOPHER.PDF"
+            },
+            {
+                "name": "TWOLF FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263TWOLF.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05158AD.PDF"
+            }
+        ]
+    }
 }

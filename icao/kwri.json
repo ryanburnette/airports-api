@@ -10,5 +10,110 @@
     "elevation": 131,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 11451,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 7126,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150IL6.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150IL24.PDF"
+            },
+            {
+                "name": "ILS RWY 06 (CAT II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150I6C2.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150RRZ24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150R6.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 18",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150R18.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150R24.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150R36.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 06",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150VDT6.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 18",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150VDT18.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 24",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150VDT24.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 36",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150VDT36.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MANTA TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150MANTA.PDF"
+            },
+            {
+                "name": "NAGGS TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150NAGGS.PDF"
+            },
+            {
+                "name": "THMAS TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150THMAS.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "HARRISBURG FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150HARRISBURG.PDF"
+            },
+            {
+                "name": "WAALK TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05623WAALK.PDF"
+            },
+            {
+                "name": "WAALK TWO (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05623WAALK_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00150AD.PDF"
+            }
+        ]
+    }
 }

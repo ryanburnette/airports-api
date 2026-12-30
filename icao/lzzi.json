@@ -10,5 +10,14 @@
     "elevation": 1020,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Bratislava"
+    "timezone": "Europe/Bratislava",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 3773,
+            "width_ft": 98,
+            "surface": "CON"
+        }
+    ]
 }

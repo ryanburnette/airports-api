@@ -10,5 +10,14 @@
     "elevation": 36,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/El_Aaiun"
+    "timezone": "Africa/El_Aaiun",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 9842,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,49 @@
     "elevation": 924,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 3803,
+            "width_ft": 144,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "COPTER RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05031COPTERR34.PDF"
+            },
+            {
+                "name": "COPTER VOR 032",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05031COPTERV032.PDF"
+            },
+            {
+                "name": "COPTER NDB RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05031COPTERN34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CONRA FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05031CONRA.PDF"
+            },
+            {
+                "name": "LAMPS NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05031LAMPS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05031AD.PDF"
+            }
+        ]
+    }
 }

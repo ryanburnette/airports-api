@@ -10,5 +10,14 @@
     "elevation": 88,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Arctic/Longyearbyen"
+    "timezone": "Arctic/Longyearbyen",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 7608,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

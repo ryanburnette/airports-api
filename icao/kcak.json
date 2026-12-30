@@ -10,5 +10,96 @@
     "elevation": 1228,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 7601,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8204,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638IL1.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638IL19.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638IL23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638R1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638R19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638R23.PDF"
+            },
+            {
+                "name": "VOR RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638V5.PDF"
+            },
+            {
+                "name": "VOR RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638V23.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BRWNZ FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ.PDF"
+            },
+            {
+                "name": "BRWNZ FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ_C.PDF"
+            },
+            {
+                "name": "BRWNZ FOUR (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ_C2.PDF"
+            },
+            {
+                "name": "HUUVR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638HUUVR.PDF"
+            },
+            {
+                "name": "ZZIPS ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638ZZIPS.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00638AD.PDF"
+            }
+        ]
+    }
 }

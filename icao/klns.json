@@ -10,5 +10,74 @@
     "elevation": 403,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6933,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 4102,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927IL8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927R8.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927R13.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927R26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927R31.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927VD8.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927VD26.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927VD31.PDF"
+            },
+            {
+                "name": "VOR RWY 08",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927V8.PDF"
+            },
+            {
+                "name": "VOR RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927V31.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00927AD.PDF"
+            }
+        ]
+    }
 }

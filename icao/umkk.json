@@ -10,5 +10,14 @@
     "elevation": 42,
     "utc_offset": 3,
     "_class": "N",
-    "timezone": "Europe/Kaliningrad"
+    "timezone": "Europe/Kaliningrad",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 10991,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

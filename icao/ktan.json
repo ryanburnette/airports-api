@@ -10,5 +10,42 @@
     "elevation": 43,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 1034,
+            "width_ft": 60,
+            "surface": "GRE"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 3499,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05175R12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05175R30.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "WIPOR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333WIPOR.PDF"
+            }
+        ]
+    }
 }

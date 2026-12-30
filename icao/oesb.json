@@ -10,5 +10,21 @@
     "elevation": 300,
     "utc_offset": 3,
     "_class": "N",
-    "timezone": "Asia/Riyadh"
+    "timezone": "Asia/Riyadh",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6082,
+            "width_ft": 80,
+            "surface": "SAN"
+        },
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 10005,
+            "width_ft": 98,
+            "surface": "CON"
+        }
+    ]
 }

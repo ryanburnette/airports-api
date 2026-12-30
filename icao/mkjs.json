@@ -10,5 +10,14 @@
     "elevation": 4,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Jamaica"
+    "timezone": "America/Jamaica",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 10039,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,57 @@
     "elevation": 930,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 5400,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 3451,
+            "width_ft": 75,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 5545,
+            "width_ft": 150,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 6002,
+            "width_ft": 100,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "17R",
+            "he_ident": "35L",
+            "length_ft": 3224,
+            "width_ft": 140,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00195R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00195R35.PDF"
+            }
+        ]
+    }
 }

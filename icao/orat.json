@@ -10,5 +10,21 @@
     "elevation": 275,
     "utc_offset": 3,
     "_class": "U",
-    "timezone": "Asia/Baghdad"
+    "timezone": "Asia/Baghdad",
+    "runways": [
+        {
+            "le_ident": "12L",
+            "he_ident": "30R",
+            "length_ft": 12087,
+            "width_ft": 150,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "12R",
+            "he_ident": "30L",
+            "length_ft": 13186,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ]
 }

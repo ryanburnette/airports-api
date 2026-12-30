@@ -10,5 +10,97 @@
     "elevation": 33,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 3001,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09L",
+            "he_ident": "27R",
+            "length_ft": 6000,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "09R",
+            "he_ident": "27L",
+            "length_ft": 10181,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 09R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252IL9R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252R9L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 09R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252R9R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252R27L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 27R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252R27R.PDF"
+            },
+            {
+                "name": "LOC BC RWY 27L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252LBC27L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "MELBOURNE EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252MELBOURNE.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BITHO SEVEN",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571BITHO.PDF"
+            },
+            {
+                "name": "JOKRS FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571JOKRS.PDF"
+            },
+            {
+                "name": "JOKRS FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571JOKRS_C.PDF"
+            },
+            {
+                "name": "PRICY FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571PRICY.PDF"
+            },
+            {
+                "name": "PRICY FIVE (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571PRICY_C.PDF"
+            },
+            {
+                "name": "PRICY FIVE (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00571PRICY_C2.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00252AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,14 @@
     "elevation": 52,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Copenhagen"
+    "timezone": "Europe/Copenhagen",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 6568,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 1083,
     "utc_offset": 4,
     "_class": "E",
-    "timezone": "Asia/Baku"
+    "timezone": "Asia/Baku",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 10827,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

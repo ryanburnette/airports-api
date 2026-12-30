@@ -10,5 +10,14 @@
     "elevation": 738,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 1800,
+            "width_ft": 25,
+            "surface": "TURF-GRVL"
+        }
+    ]
 }

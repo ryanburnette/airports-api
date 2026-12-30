@@ -10,5 +10,14 @@
     "elevation": 8,
     "utc_offset": -10,
     "_class": "U",
-    "timezone": "Pacific/Rarotonga"
+    "timezone": "Pacific/Rarotonga",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 7077,
+            "width_ft": 98,
+            "surface": "UNK"
+        }
+    ]
 }

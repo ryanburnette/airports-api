@@ -10,5 +10,14 @@
     "elevation": 35,
     "utc_offset": -6,
     "_class": "N",
-    "timezone": "Pacific/Galapagos"
+    "timezone": "Pacific/Galapagos",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 4921,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

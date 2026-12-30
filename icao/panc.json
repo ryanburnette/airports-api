@@ -10,5 +10,157 @@
     "elevation": 152,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "07L",
+            "he_ident": "25R",
+            "length_ft": 10600,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "07R",
+            "he_ident": "25L",
+            "length_ft": 12400,
+            "width_ft": 200,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 10865,
+            "width_ft": 200,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 07L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500IL7L.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 07R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500IL7R.PDF"
+            },
+            {
+                "name": "ILS RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500I15.PDF"
+            },
+            {
+                "name": "ILS RWY 07R (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500I7RSAC1.PDF"
+            },
+            {
+                "name": "ILS RWY 07L (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500I7LSAC1_2.PDF"
+            },
+            {
+                "name": "ILS RWY 07R (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500I7RC2_3.PDF"
+            },
+            {
+                "name": "RNAV (RNP) RWY 33",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500RR33.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 07R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500RRZ7R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 07L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500R7L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 15",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500R15.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 07R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500RY7R.PDF"
+            },
+            {
+                "name": "HIGHWAY VISUAL RWY 25R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500HIGHWAY_VIS25R.PDF"
+            },
+            {
+                "name": "SEWARD VISUAL RWY 25L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500SEWARD_VIS25L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ANCHORAGE ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500ANCHORAGE.PDF"
+            },
+            {
+                "name": "FFITZ FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500FFITZ.PDF"
+            },
+            {
+                "name": "KNIK THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500KNIK.PDF"
+            },
+            {
+                "name": "NOEND FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500NOEND.PDF"
+            },
+            {
+                "name": "POTTR THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500POTTR.PDF"
+            },
+            {
+                "name": "TURNAGAIN EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500TURNAGAIN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AMOTT FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500AMOTT.PDF"
+            },
+            {
+                "name": "ELLAM FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500ELLAM.PDF"
+            },
+            {
+                "name": "KROTO FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500KROTO.PDF"
+            },
+            {
+                "name": "NEELL SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500NEELL.PDF"
+            },
+            {
+                "name": "NEELL SEVEN (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500NEELL_C.PDF"
+            },
+            {
+                "name": "PTERS THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500PTERS.PDF"
+            },
+            {
+                "name": "TAGER NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500TAGER.PDF"
+            },
+            {
+                "name": "WITTI FIVE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500WITTI.PDF"
+            },
+            {
+                "name": "YESKA SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500YESKA.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01500AD.PDF"
+            }
+        ]
+    }
 }

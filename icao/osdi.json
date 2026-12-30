@@ -10,5 +10,14 @@
     "elevation": 2020,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Asia/Damascus"
+    "timezone": "Asia/Damascus",
+    "runways": [
+        {
+            "le_ident": "05R",
+            "he_ident": "23L",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

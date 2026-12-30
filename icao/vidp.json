@@ -10,5 +10,35 @@
     "elevation": 777,
     "utc_offset": 5.5,
     "_class": "N",
-    "timezone": "Asia/Calcutta"
+    "timezone": "Asia/Calcutta",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 9239,
+            "width_ft": 148,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 12510,
+            "width_ft": 148,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "11L",
+            "he_ident": "29R",
+            "length_ft": 13681,
+            "width_ft": 148,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "11R",
+            "he_ident": "29L",
+            "length_ft": 14534,
+            "width_ft": 197,
+            "surface": "ASPH"
+        }
+    ]
 }

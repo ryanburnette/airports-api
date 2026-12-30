@@ -10,5 +10,69 @@
     "elevation": 3276,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 13497,
+            "width_ft": 300,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "HI-ILS OR LOC Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343HILZ13.PDF"
+            },
+            {
+                "name": "HI-ILS OR LOC Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343HILZ31.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343ILY13.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343ILY31.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343HTZ13.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343HTZ31.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 13",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343TY13.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343TY31.PDF"
+            },
+            {
+                "name": "TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343TA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ELLSWORTH THREE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343ELLSWORTH.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00343AD.PDF"
+            }
+        ]
+    }
 }

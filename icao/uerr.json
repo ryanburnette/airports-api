@@ -10,5 +10,14 @@
     "elevation": 1156,
     "utc_offset": 10,
     "_class": "N",
-    "timezone": "Asia/Yakutsk"
+    "timezone": "Asia/Yakutsk",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 9187,
+            "width_ft": 148,
+            "surface": "CON"
+        }
+    ]
 }

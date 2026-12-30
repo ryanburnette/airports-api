@@ -10,5 +10,21 @@
     "elevation": 2034,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Madrid"
+    "timezone": "Europe/Madrid",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 8136,
+            "width_ft": 197,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "05R",
+            "he_ident": "23L",
+            "length_ft": 3018,
+            "width_ft": 98,
+            "surface": "GRE"
+        }
+    ]
 }

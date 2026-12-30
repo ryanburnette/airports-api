@@ -10,5 +10,102 @@
     "elevation": 463,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "08L",
+            "he_ident": "26R",
+            "length_ft": 5000,
+            "width_ft": 75,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08R",
+            "he_ident": "26L",
+            "length_ft": 7486,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 08R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400IL8R.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 26L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400IL26L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400R8L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 08R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400R8R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400R26L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400R26R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "GATEWAY ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400GATEWAY.PDF"
+            },
+            {
+                "name": "GATEWAY ONE, CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400GATEWAY_C.PDF"
+            },
+            {
+                "name": "LINDBERGH NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400LINDBERGH.PDF"
+            },
+            {
+                "name": "OZARK EIGHT",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400OZARK.PDF"
+            },
+            {
+                "name": "PLESS FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400PLESS.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BUUDD THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00046BUUDD.PDF"
+            },
+            {
+                "name": "DELMA FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00046DELMA.PDF"
+            },
+            {
+                "name": "DIRTT TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400DIRTT.PDF"
+            },
+            {
+                "name": "JHAUN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400JHAUN.PDF"
+            },
+            {
+                "name": "SLVER ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400SLVER.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05400AD.PDF"
+            }
+        ]
+    }
 }

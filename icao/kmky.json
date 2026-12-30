@@ -10,5 +10,53 @@
     "elevation": 5,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5000,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 17",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06449R17.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 35",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06449R35.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "CSHEL EIGHT (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06449CSHEL.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "PIKKR SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020PIKKR.PDF"
+            },
+            {
+                "name": "SHFTY SIX (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00154SHFTY.PDF"
+            },
+            {
+                "name": "SHFTY SIX (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00154SHFTY_C.PDF"
+            },
+            {
+                "name": "ZEILR SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06020ZEILR.PDF"
+            }
+        ]
+    }
 }

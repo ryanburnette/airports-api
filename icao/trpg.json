@@ -10,5 +10,14 @@
     "elevation": 550,
     "utc_offset": -4,
     "_class": "N",
-    "timezone": "America/Montserrat"
+    "timezone": "America/Montserrat",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 1968,
+            "width_ft": null,
+            "surface": "ASP"
+        }
+    ]
 }

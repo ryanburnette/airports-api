@@ -10,5 +10,14 @@
     "elevation": 13,
     "utc_offset": -4,
     "_class": "U",
-    "timezone": "America/Dominica"
+    "timezone": "America/Dominica",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 3130,
+            "width_ft": 75,
+            "surface": "ASP"
+        }
+    ]
 }

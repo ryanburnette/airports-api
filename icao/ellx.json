@@ -10,5 +10,14 @@
     "elevation": 1234,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Luxembourg"
+    "timezone": "Europe/Luxembourg",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 13123,
+            "width_ft": 148,
+            "surface": "ASPHALT"
+        }
+    ]
 }

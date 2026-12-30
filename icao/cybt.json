@@ -10,5 +10,14 @@
     "elevation": 1136,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Winnipeg"
+    "timezone": "America/Winnipeg",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 3500,
+            "width_ft": 90,
+            "surface": "CRUSHED ROCK"
+        }
+    ]
 }

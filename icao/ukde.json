@@ -10,5 +10,14 @@
     "elevation": 373,
     "utc_offset": 2,
     "_class": "E",
-    "timezone": "Europe/Kiev"
+    "timezone": "Europe/Kiev",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 8210,
+            "width_ft": 138,
+            "surface": "CON"
+        }
+    ]
 }

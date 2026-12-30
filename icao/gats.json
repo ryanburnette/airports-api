@@ -10,5 +10,35 @@
     "elevation": 1621,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Bamako"
+    "timezone": "Africa/Bamako",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": null,
+            "width_ft": null,
+            "surface": "UNK"
+        },
+        {
+            "le_ident": "05L",
+            "he_ident": "23R",
+            "length_ft": 8201,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 3924,
+            "width_ft": 154,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": null,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

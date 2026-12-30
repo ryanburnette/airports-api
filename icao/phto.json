@@ -10,5 +10,78 @@
     "elevation": 38,
     "utc_offset": -10,
     "_class": "N",
-    "timezone": "Pacific/Honolulu"
+    "timezone": "Pacific/Honolulu",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 5600,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 9800,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756IL26.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 21",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756R21.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756R26.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN RWY 26",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756VDT26.PDF"
+            },
+            {
+                "name": "VOR/DME OR TACAN-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756VDTA.PDF"
+            },
+            {
+                "name": "VOR-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756VB.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "PARIS FOUR (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756PARIS.PDF"
+            },
+            {
+                "name": "PARIS FOUR (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756PARIS_C.PDF"
+            },
+            {
+                "name": "PPKEO ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756PPKEO.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "LYCHI ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756LYCHI.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00756AD.PDF"
+            }
+        ]
+    }
 }

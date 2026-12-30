@@ -10,5 +10,109 @@
     "elevation": 705,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "09",
+            "he_ident": "27",
+            "length_ft": 3642,
+            "width_ft": 100,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 4004,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 6491,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263IL14.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263IL32.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263R14.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263R32.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BITEZ ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263BITEZ.PDF"
+            },
+            {
+                "name": "BUNYN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263BUNYN.PDF"
+            },
+            {
+                "name": "DUHCK ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263DUHCK.PDF"
+            },
+            {
+                "name": "KBREW ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263KBREW.PDF"
+            },
+            {
+                "name": "NRTHN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263NRTHN.PDF"
+            },
+            {
+                "name": "SNUPE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263SNUPE.PDF"
+            },
+            {
+                "name": "TOTTZ ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263TOTTZ.PDF"
+            },
+            {
+                "name": "ZMBRO ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263ZMBRO.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AGUDE SIX",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263AGUDE.PDF"
+            },
+            {
+                "name": "ENCEE THREE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263ENCEE.PDF"
+            },
+            {
+                "name": "GOPHER ONE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00264GOPHER.PDF"
+            },
+            {
+                "name": "TWOLF FOUR",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263TWOLF.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00263AD.PDF"
+            }
+        ]
+    }
 }

@@ -10,5 +10,64 @@
     "elevation": 98,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "04L",
+            "he_ident": "22R",
+            "length_ft": 6081,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "04R",
+            "he_ident": "22L",
+            "length_ft": 11301,
+            "width_ft": 150,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 22L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356IYLY22L.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 22L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356IZLZ22L.PDF"
+            },
+            {
+                "name": "ILS Z RWY 22L (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356IZ22LSAC1_2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356R4R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356R22L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356R22R.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "AMRVR TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356AMRVR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00356AD.PDF"
+            }
+        ]
+    }
 }

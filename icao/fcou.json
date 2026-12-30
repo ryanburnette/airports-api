@@ -10,5 +10,14 @@
     "elevation": 1158,
     "utc_offset": 1,
     "_class": "N",
-    "timezone": "Africa/Brazzaville"
+    "timezone": "Africa/Brazzaville",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 6726,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

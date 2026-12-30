@@ -10,5 +10,14 @@
     "elevation": 72,
     "utc_offset": -3.5,
     "_class": "A",
-    "timezone": "America/St_Johns"
+    "timezone": "America/St_Johns",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 8005,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ]
 }

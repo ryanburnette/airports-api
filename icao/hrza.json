@@ -10,5 +10,14 @@
     "elevation": 5192,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Kigali"
+    "timezone": "Africa/Kigali",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 4921,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 404,
     "utc_offset": 10,
     "_class": "O",
-    "timezone": "Australia/Brisbane"
+    "timezone": "Australia/Brisbane",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 4600,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

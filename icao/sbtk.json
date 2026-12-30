@@ -10,5 +10,14 @@
     "elevation": 646,
     "utc_offset": -5,
     "_class": "S",
-    "timezone": "America/Rio_Branco"
+    "timezone": "America/Rio_Branco",
+    "runways": [
+        {
+            "le_ident": "15",
+            "he_ident": "33",
+            "length_ft": 4039,
+            "width_ft": 46,
+            "surface": "ASP"
+        }
+    ]
 }

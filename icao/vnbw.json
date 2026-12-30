@@ -10,5 +10,14 @@
     "elevation": 358,
     "utc_offset": 5.75,
     "_class": "N",
-    "timezone": "Asia/Katmandu"
+    "timezone": "Asia/Katmandu",
+    "runways": [
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 9843,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

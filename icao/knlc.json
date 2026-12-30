@@ -10,5 +10,80 @@
     "elevation": 232,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "14L",
+            "he_ident": "32R",
+            "length_ft": 13502,
+            "width_ft": 200,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "14R",
+            "he_ident": "32L",
+            "length_ft": 13501,
+            "width_ft": 200,
+            "surface": "CON"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067R14L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 14R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067R14R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067R32L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 32R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067R32R.PDF"
+            },
+            {
+                "name": "HI-TACAN X RWY 32L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067HTX32L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067HTZ14L.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 14R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067HTZ14R.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 14L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067TY14L.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 32L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067TY32L.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "LEMOORE TWO",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067LEMOORE.PDF"
+            },
+            {
+                "name": "REEVES FIVE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067REEVES.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05067AD.PDF"
+            }
+        ]
+    }
 }

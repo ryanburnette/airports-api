@@ -10,5 +10,45 @@
     "elevation": 81,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "01",
+            "he_ident": "19",
+            "length_ft": 6400,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (RNP) Y RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05166RRY1.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Y RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05166RRY19.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05166RZ1.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05166RZ19.PDF"
+            },
+            {
+                "name": "LOC RWY 19",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05166L19.PDF"
+            },
+            {
+                "name": "VOR RWY 01",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05166V1.PDF"
+            }
+        ]
+    }
 }

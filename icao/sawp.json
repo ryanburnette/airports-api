@@ -10,5 +10,28 @@
     "elevation": 1410,
     "utc_offset": -3,
     "_class": "N",
-    "timezone": "America/Cordoba"
+    "timezone": "America/Cordoba",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 2790,
+            "width_ft": 130,
+            "surface": "GRE"
+        },
+        {
+            "le_ident": "10",
+            "he_ident": "28",
+            "length_ft": 5577,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 4405,
+            "width_ft": 100,
+            "surface": "GRE"
+        }
+    ]
 }

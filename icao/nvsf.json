@@ -10,5 +10,14 @@
     "elevation": 69,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Efate"
+    "timezone": "Pacific/Efate",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 2674,
+            "width_ft": 69,
+            "surface": "Volcanic ash impregnated with bitumen"
+        }
+    ]
 }

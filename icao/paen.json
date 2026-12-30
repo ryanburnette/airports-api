@@ -10,5 +10,65 @@
     "elevation": 99,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "02L",
+            "he_ident": "20R",
+            "length_ft": 7855,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "02R",
+            "he_ident": "20L",
+            "length_ft": 1980,
+            "width_ft": 75,
+            "surface": "GVL"
+        },
+        {
+            "le_ident": "2W",
+            "he_ident": "20W",
+            "length_ft": 4600,
+            "width_ft": 240,
+            "surface": "WATER-E"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y OR LOC Y RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235IYLY20R.PDF"
+            },
+            {
+                "name": "ILS Z OR LOC Z RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235IZLZ20R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235R2L.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235R20R.PDF"
+            },
+            {
+                "name": "VOR RWY 02L",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235V2L.PDF"
+            },
+            {
+                "name": "VOR RWY 20R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235V20R.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/01235AD.PDF"
+            }
+        ]
+    }
 }

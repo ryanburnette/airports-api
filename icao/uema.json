@@ -10,5 +10,14 @@
     "elevation": 656,
     "utc_offset": 12,
     "_class": "N",
-    "timezone": "Asia/Magadan"
+    "timezone": "Asia/Magadan",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 5906,
+            "width_ft": 98,
+            "surface": ""
+        }
+    ]
 }

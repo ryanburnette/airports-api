@@ -10,5 +10,106 @@
     "elevation": 583,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "06L",
+            "he_ident": "24R",
+            "length_ft": 6604,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "06R",
+            "he_ident": "24L",
+            "length_ft": 5197,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 24R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370IL24R.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 24R",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370R24R.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ZEYOU TWO (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370ZEYOU.PDF"
+            },
+            {
+                "name": "ZEYOU TWO (OBSTACLE) (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370ZEYOU_C.PDF"
+            },
+            {
+                "name": "AYYLE ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370AYYLE.PDF"
+            },
+            {
+                "name": "LBRON ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370LBRON.PDF"
+            },
+            {
+                "name": "MOHUM ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370MOHUM.PDF"
+            },
+            {
+                "name": "OCIFR ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370OCIFR.PDF"
+            },
+            {
+                "name": "TLAND ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370TLAND.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "BRWNZ FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ.PDF"
+            },
+            {
+                "name": "BRWNZ FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ_C.PDF"
+            },
+            {
+                "name": "BRWNZ FOUR (RNAV), CONT.2",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084BRWNZ_C2.PDF"
+            },
+            {
+                "name": "ROKNN FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084ROKNN.PDF"
+            },
+            {
+                "name": "ROKNN FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084ROKNN_C.PDF"
+            },
+            {
+                "name": "ROLLN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084ROLLN.PDF"
+            },
+            {
+                "name": "TRYBE FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084TRYBE.PDF"
+            },
+            {
+                "name": "TRYBE FOUR (RNAV), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00084TRYBE_C.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05370AD.PDF"
+            }
+        ]
+    }
 }

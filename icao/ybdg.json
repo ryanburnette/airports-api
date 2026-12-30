@@ -10,5 +10,21 @@
     "elevation": 705,
     "utc_offset": 10,
     "_class": "U",
-    "timezone": "Australia/Hobart"
+    "timezone": "Australia/Hobart",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 2516,
+            "width_ft": 60,
+            "surface": "paved"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 5249,
+            "width_ft": 98,
+            "surface": "ASP"
+        }
+    ]
 }

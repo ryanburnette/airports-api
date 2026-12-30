@@ -10,5 +10,28 @@
     "elevation": 267,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/London"
+    "timezone": "Europe/London",
+    "runways": [
+        {
+            "le_ident": "06",
+            "he_ident": "24",
+            "length_ft": 3372,
+            "width_ft": 151,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 6006,
+            "width_ft": 151,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "18",
+            "he_ident": "36",
+            "length_ft": 3448,
+            "width_ft": 151,
+            "surface": "ASP"
+        }
+    ]
 }

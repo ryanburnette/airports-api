@@ -10,5 +10,51 @@
     "elevation": 5318,
     "utc_offset": -7,
     "_class": "A",
-    "timezone": "America/Denver"
+    "timezone": "America/Denver",
+    "runways": [
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 7550,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) Y RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06239RY31.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Z RWY 31",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06239RZ31.PDF"
+            },
+            {
+                "name": "NDB/DME-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06239NDA.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "FLIYN ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06239FLIYN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "YAWNY ONE (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06239YAWNY.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/06239AD.PDF"
+            }
+        ]
+    }
 }

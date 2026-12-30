@@ -10,5 +10,21 @@
     "elevation": 600,
     "utc_offset": 1,
     "_class": "E",
-    "timezone": "Europe/Vienna"
+    "timezone": "Europe/Vienna",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 11483,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

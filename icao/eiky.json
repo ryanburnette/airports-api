@@ -10,5 +10,14 @@
     "elevation": 112,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/Dublin"
+    "timezone": "Europe/Dublin",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 6562,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

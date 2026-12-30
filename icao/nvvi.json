@@ -10,5 +10,14 @@
     "elevation": 23,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Efate"
+    "timezone": "Pacific/Efate",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 2995,
+            "width_ft": 98,
+            "surface": "Grass on coral"
+        }
+    ]
 }

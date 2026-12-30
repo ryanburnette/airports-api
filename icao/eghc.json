@@ -10,5 +10,35 @@
     "elevation": 398,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/London"
+    "timezone": "Europe/London",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 1585,
+            "width_ft": 62,
+            "surface": "Grass"
+        },
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 2274,
+            "width_ft": 59,
+            "surface": "ASPH"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 1571,
+            "width_ft": 59,
+            "surface": "Grass"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 2572,
+            "width_ft": 59,
+            "surface": "ASPH"
+        }
+    ]
 }

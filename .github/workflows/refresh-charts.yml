@@ -1,0 +1,42 @@
+name: Refresh FAA charts
+
+on:
+  schedule:
+    - cron: '7 9 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-faa-charts
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: write
+    defaults:
+      run:
+        shell: sh
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: gh-pages
+
+      - name: Check the published cycle and validate any replacement
+        if: hashFiles('airport-data/charts.json') != ''
+        run: |
+          set -eu
+          docker run --rm -v "$PWD:/work" -w /work golang:1.27.5 sh .github/scripts/refresh-charts.sh
+          git diff --exit-code --quiet -- icao.json airport-data/airports.csv
+          if ! git diff --quiet -- airport-data/charts.json; then
+            docker run --rm -v "$PWD:/work:ro" -w /work node:22-slim node --experimental-default-type=module test/search.mjs
+          fi
+
+      - name: Publish validated changes and verify the Pages build
+        if: hashFiles('airport-data/charts.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: sh .github/scripts/publish-charts.sh

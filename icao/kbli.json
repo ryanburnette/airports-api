@@ -10,5 +10,67 @@
     "elevation": 170,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6700,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045IL16.PDF"
+            },
+            {
+                "name": "ILS RWY 16 (SA CAT I)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045I16SAC1.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045RRZ16.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045RRZ34.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045RY16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045RY34.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "BELLINGHAM ONE (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045BELLINGHAM.PDF"
+            },
+            {
+                "name": "KLSHN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045KLSHN.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "MADEE SEVEN (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045MADEE.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00045AD.PDF"
+            }
+        ]
+    }
 }

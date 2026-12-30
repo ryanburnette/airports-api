@@ -10,5 +10,69 @@
     "elevation": 1249,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 7000,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS Y RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641IY12.PDF"
+            },
+            {
+                "name": "ILS Z RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641IZ12.PDF"
+            },
+            {
+                "name": "RNAV (RNP) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641RR12.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641RRZ30.PDF"
+            },
+            {
+                "name": "VOR-A",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641VA.PDF"
+            },
+            {
+                "name": "VOR-B",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641VB.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "WENATCHEE TWO (OBSTACLE)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641WENATCHEE.PDF"
+            },
+            {
+                "name": "WENATCHEE TWO (OBSTACLE), CONT.1",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641WENATCHEE_C.PDF"
+            },
+            {
+                "name": "OFARO TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641OFARO.PDF"
+            },
+            {
+                "name": "ZARLO TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641ZARLO.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00641AD.PDF"
+            }
+        ]
+    }
 }

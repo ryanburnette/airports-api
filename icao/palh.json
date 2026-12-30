@@ -10,5 +10,46 @@
     "elevation": 71,
     "utc_offset": -9,
     "_class": "A",
-    "timezone": "America/Anchorage"
+    "timezone": "America/Anchorage",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 2200,
+            "width_ft": 75,
+            "surface": "GRVL-DIRT-G"
+        },
+        {
+            "le_ident": "E",
+            "he_ident": "W",
+            "length_ft": 4541,
+            "width_ft": 188,
+            "surface": "WATER"
+        },
+        {
+            "le_ident": "S",
+            "he_ident": "N",
+            "length_ft": 1930,
+            "width_ft": 200,
+            "surface": "WATER"
+        },
+        {
+            "le_ident": "SE",
+            "he_ident": "NW",
+            "length_ft": 1370,
+            "width_ft": 150,
+            "surface": "WATER"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/10443AD.PDF"
+            }
+        ]
+    }
 }

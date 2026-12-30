@@ -10,5 +10,14 @@
     "elevation": 5932,
     "utc_offset": 8,
     "_class": "U",
-    "timezone": "Asia/Ulaanbaatar"
+    "timezone": "Asia/Ulaanbaatar",
+    "runways": [
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 7546,
+            "width_ft": null,
+            "surface": "UNK"
+        }
+    ]
 }

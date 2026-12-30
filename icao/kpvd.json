@@ -10,5 +10,84 @@
     "elevation": 55,
     "utc_offset": -5,
     "_class": "A",
-    "timezone": "America/New_York"
+    "timezone": "America/New_York",
+    "runways": [
+        {
+            "le_ident": "05",
+            "he_ident": "23",
+            "length_ft": 8700,
+            "width_ft": 150,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6081,
+            "width_ft": 150,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333IL5.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333IL23.PDF"
+            },
+            {
+                "name": "ILS OR LOC RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333IL34.PDF"
+            },
+            {
+                "name": "ILS RWY 23 (SA CAT I - II)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333I23SAC1_2.PDF"
+            },
+            {
+                "name": "ILS RWY 05 (CAT II - III)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333I5C2_3.PDF"
+            },
+            {
+                "name": "RNAV (RNP) Z RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333RRZ23.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 05",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333R5.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333R34.PDF"
+            },
+            {
+                "name": "RNAV (GPS) Y RWY 23",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333RY23.PDF"
+            }
+        ],
+        "arrivals": [
+            {
+                "name": "JORDN TWO (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333JORDN.PDF"
+            },
+            {
+                "name": "WIPOR FOUR (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333WIPOR.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00333AD.PDF"
+            }
+        ]
+    }
 }

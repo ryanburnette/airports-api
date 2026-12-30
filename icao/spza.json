@@ -10,5 +10,14 @@
     "elevation": 1860,
     "utc_offset": -5,
     "_class": "U",
-    "timezone": "America/Lima"
+    "timezone": "America/Lima",
+    "runways": [
+        {
+            "le_ident": "07",
+            "he_ident": "25",
+            "length_ft": 3355,
+            "width_ft": 65,
+            "surface": "ASP"
+        }
+    ]
 }

@@ -10,5 +10,70 @@
     "elevation": 1999,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "04",
+            "he_ident": "22",
+            "length_ft": 4501,
+            "width_ft": 75,
+            "surface": "CON"
+        },
+        {
+            "le_ident": "16",
+            "he_ident": "34",
+            "length_ft": 6501,
+            "width_ft": 100,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440IL34.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 04",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440R4.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440R16.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 22",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440R22.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440R34.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440VD16.PDF"
+            },
+            {
+                "name": "VOR/DME RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440VD34.PDF"
+            },
+            {
+                "name": "VOR RWY 16",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440V16.PDF"
+            },
+            {
+                "name": "VOR RWY 34",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440V34.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/05440AD.PDF"
+            }
+        ]
+    }
 }

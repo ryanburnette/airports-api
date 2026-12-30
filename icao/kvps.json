@@ -10,5 +10,82 @@
     "elevation": 87,
     "utc_offset": -6,
     "_class": "A",
-    "timezone": "America/Chicago"
+    "timezone": "America/Chicago",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": 10012,
+            "width_ft": 300,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "12",
+            "he_ident": "30",
+            "length_ft": 12004,
+            "width_ft": 300,
+            "surface": "ASP"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "ILS OR LOC Y RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436ILY20.PDF"
+            },
+            {
+                "name": "ILS OR LOC Y RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436ILY30.PDF"
+            },
+            {
+                "name": "ILS OR LOC Z RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436ILZ20.PDF"
+            },
+            {
+                "name": "ILS OR LOC Z RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436ILZ30.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436R2.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436R12.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436R20.PDF"
+            },
+            {
+                "name": "RNAV (GPS) RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436R30.PDF"
+            },
+            {
+                "name": "TACAN RWY 02",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436T2.PDF"
+            },
+            {
+                "name": "TACAN RWY 12",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436T12.PDF"
+            },
+            {
+                "name": "TACAN RWY 20",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436T20.PDF"
+            },
+            {
+                "name": "TACAN RWY 30",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436T30.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00436AD.PDF"
+            }
+        ]
+    }
 }

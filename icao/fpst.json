@@ -10,5 +10,14 @@
     "elevation": 33,
     "utc_offset": 0,
     "_class": "N",
-    "timezone": "Africa/Sao_Tome"
+    "timezone": "Africa/Sao_Tome",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 7283,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

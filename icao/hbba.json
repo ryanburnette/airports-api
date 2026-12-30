@@ -10,5 +10,21 @@
     "elevation": 2582,
     "utc_offset": 2,
     "_class": "U",
-    "timezone": "Africa/Bujumbura"
+    "timezone": "Africa/Bujumbura",
+    "runways": [
+        {
+            "le_ident": "02",
+            "he_ident": "20",
+            "length_ft": null,
+            "width_ft": null,
+            "surface": "UNK"
+        },
+        {
+            "le_ident": "17",
+            "he_ident": "35",
+            "length_ft": 11811,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

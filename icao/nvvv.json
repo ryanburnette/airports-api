@@ -10,5 +10,21 @@
     "elevation": 70,
     "utc_offset": 11,
     "_class": "U",
-    "timezone": "Pacific/Efate"
+    "timezone": "Pacific/Efate",
+    "runways": [
+        {
+            "le_ident": "11",
+            "he_ident": "29",
+            "length_ft": 8530,
+            "width_ft": 148,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "11R",
+            "he_ident": "29L",
+            "length_ft": 3310,
+            "width_ft": 105,
+            "surface": "GRS"
+        }
+    ]
 }

@@ -10,5 +10,14 @@
     "elevation": 277,
     "utc_offset": 0,
     "_class": "E",
-    "timezone": "Europe/Jersey"
+    "timezone": "Europe/Jersey",
+    "runways": [
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 5594,
+            "width_ft": 148,
+            "surface": "ASP"
+        }
+    ]
 }

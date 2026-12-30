@@ -10,5 +10,21 @@
     "elevation": 646,
     "utc_offset": 9.5,
     "_class": "O",
-    "timezone": "Australia/Darwin"
+    "timezone": "Australia/Darwin",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 4101,
+            "width_ft": 98,
+            "surface": "ASP"
+        },
+        {
+            "le_ident": "13",
+            "he_ident": "31",
+            "length_ft": 3038,
+            "width_ft": 60,
+            "surface": "GVL"
+        }
+    ]
 }

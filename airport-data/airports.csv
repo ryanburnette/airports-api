@@ -3618,7 +3618,7 @@ id,airport_name,city,country,iata,icao,latitude,longitude,elevation,utc_offset,_
 3719,Columbia Regional Airport,Columbia,United States,COU,KCOU,38.8181,-92.219597,889,-6,A,America/Chicago
 3720,Portland International Airport,Portland,United States,PDX,KPDX,45.588699,-122.598,31,-8,A,America/Los_Angeles
 3721,Dade Collier Training and Transition Airport,Miami,United States,TNT,KTNT,25.861788,-80.89701,13,-5,A,America/New_York
-3722,"Palm Beach Intl","West Palm Beach","United States","PBI","KPBI",26.683161,-80.095589,19,-5,"A","America/New_York"
+3722,President Donald J. Trump International Airport,West Palm Beach,United States,DJT,KDJT,26.683201,-80.095596,19,-5,A,America/New_York
 3723,Fort Worth Meacham International Airport,Fort Worth,United States,FTW,KFTW,32.819919,-97.360818,710,-6,A,America/Chicago
 3724,Ogdensburg International Airport,Ogdensburg,United States,OGS,KOGS,44.6819,-75.4655,297,-5,A,America/New_York
 3725,Cape Cod Coast Guard Air Station,Falmouth,United States,FMH,KFMH,41.657899,-70.52163,131,-5,A,America/New_York
@@ -8102,3 +8102,4 @@ id,airport_name,city,country,iata,icao,latitude,longitude,elevation,utc_offset,_
 9539,"Sullivan Bay Water Aerodrome","Sullivan Bay","Canada","YTG","",50.883333,-126.833333,0,-8,"A","America/Vancouver"
 9540,"Deer Harbor Seaplane","Deer Harbor","United States","DHB","",48.618397,-123.00596,0,-8,"A","America/Los_Angeles"
 9541,"San Diego Old Town Transit Center","San Diego","United States","OLT","",32.7552,-117.1995,0,-8,"A","America/Los_Angeles"
+19779,New Smyrna Beach Municipal Airport,New Smyrna Beach,United States,,KEVB,29.0557,-80.948898,10,-5,A,America/New_York

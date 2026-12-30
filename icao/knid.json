@@ -10,5 +10,63 @@
     "elevation": 2283,
     "utc_offset": -8,
     "_class": "A",
-    "timezone": "America/Los_Angeles"
+    "timezone": "America/Los_Angeles",
+    "runways": [
+        {
+            "le_ident": "03",
+            "he_ident": "21",
+            "length_ft": 10000,
+            "width_ft": 200,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "08",
+            "he_ident": "26",
+            "length_ft": 11199,
+            "width_ft": 200,
+            "surface": "PEM"
+        },
+        {
+            "le_ident": "14",
+            "he_ident": "32",
+            "length_ft": 9014,
+            "width_ft": 200,
+            "surface": "PEM"
+        }
+    ],
+    "faa_charts": {
+        "cycle": "2613",
+        "effective_from": "2026-12-24T09:01:00Z",
+        "effective_until": "2027-01-21T09:01:00Z",
+        "approaches": [
+            {
+                "name": "RNAV (GPS) RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00914R3.PDF"
+            },
+            {
+                "name": "HI-TACAN Z RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00914HTZ3.PDF"
+            },
+            {
+                "name": "TACAN Y RWY 03",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00914TY3.PDF"
+            }
+        ],
+        "departures": [
+            {
+                "name": "ROSIE SIX (OBSTACLE) (RNAV)",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00914ROSIE.PDF"
+            },
+            {
+                "name": "SALTD NINE",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00914SALTD.PDF"
+            }
+        ],
+        "airport_diagrams": [
+            {
+                "name": "AIRPORT DIAGRAM",
+                "url": "https://aeronav.faa.gov/d-tpp/2613/00914AD.PDF"
+            }
+        ]
+    }
 }
