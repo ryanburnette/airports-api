@@ -117,12 +117,6 @@ go run bin/search-data/main.go tmp/airports.csv tmp/regions.csv > ui/search-data
 node --experimental-default-type=module test/search.mjs
 ```
 
-## Publish to GitHub Pages
-
-GitHub Pages serves the root of `gh-pages`. To publish an approved release,
-fast-forward `gh-pages` to the reviewed commit on `main`. Verify the homepage,
-the index and an individual airport URL after publishing.
-
 ## License
 
 [Apache License 2.0](LICENSE)
