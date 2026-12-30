@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { createSearch } from "../ui/search.js";
+
+function load(path) {
+    return JSON.parse(readFileSync(new URL(path, import.meta.url)));
+}
+
+const airports = load("../icao.json");
+const search = createSearch(airports, load("../ui/search-data.json"));
+
+for (const query of ["Jacksonville", "jax", "KJAX", "Jax FL"]) {
+    assert.equal(search(query)[0].icao, "KJAX", query);
+}
+
+for (const query of [
+    "Jacksonville, FL",
+    "jacksonville fl",
+    "Jacksonville Florida",
+]) {
+    const results = search(query);
+    assert.equal(results[0].icao, "KJAX");
+    assert.ok(results.some((item) => item.icao === "KVQQ"));
+    assert.ok(results.every((item) => item.place.includes(", FL,")));
+}
+assert.equal(search("Jacksonville NC")[0].icao, "KOAJ");
+assert.ok(search("New York").some((item) => item.icao === "KJFK"));
+assert.deepEqual(search("Sao Paulo"), search("São Paulo"));
+assert.deepEqual(search("zzzzzzzz"), []);
+assert.equal(createSearch(airports)("LHR")[0].icao, "EGLL");

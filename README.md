@@ -1,8 +1,8 @@
 # Airports API
 
 Look up an airport by its lowercase identifier or download the
-[full index](https://ryanburnette.github.io/airports-api/icao.json).
-GitHub Pages serves both as static JSON.
+[full index](https://ryanburnette.github.io/airports-api/icao.json). GitHub
+Pages serves both as static JSON.
 
 ```sh
 curl -fsSL https://ryanburnette.github.io/airports-api/icao/katl.json
@@ -26,9 +26,33 @@ curl -fsSL https://ryanburnette.github.io/airports-api/icao/katl.json
 ```
 
 The index contains 6,783 unique identifiers. Some legacy identifiers are local
-codes. The `_csv_row` string is the source ID. Elevation is in feet and coordinates
-are in decimal degrees. The stored UTC offset can be fractional and does not
-track daylight saving time.
+codes. The `_csv_row` string is the source ID. Elevation is in feet and
+coordinates are in decimal degrees. The stored UTC offset can be fractional and
+does not track daylight saving time. For a specific date, use the airport’s
+`timezone` and a time zone database. Rows without an identifier stay in the CSV
+and have no ICAO endpoint.
+
+## Preview the homepage
+
+Serve this directory with a local static HTTP server and open `index.html`. The
+Vue page loads the same `icao.json` as API clients. It uses relative paths so
+the site works under `/airports-api/` without a router or build step. Vue and
+Leaflet load from jsDelivr. Map tiles come from OpenStreetMap.
+
+The search ranks exact codes first and favors scheduled service. It accepts US
+state names and abbreviations where a nearby source record supplies a state. To
+rebuild the search hints, download `airports.csv` and `regions.csv` from the
+pinned snapshot below into `tmp/`. Keep the project CSV in `airport-data/`.
+
+```sh
+go run bin/search-data/main.go tmp/airports.csv tmp/regions.csv > ui/search-data.json
+node --experimental-default-type=module test/search.mjs
+```
+
+The dedicated release branch is `gh-pages`. Before merging the first homepage
+release, switch the Pages source to the root of that branch while it still
+matches the live site. Publish approved releases by fast-forwarding `gh-pages`
+to the reviewed commit on `master`.
 
 ## Data coverage
 
@@ -56,9 +80,10 @@ go vet bin/*.go
 ```
 
 The generator writes `icao.json` and `icao/<code>.json`. It lists rows without
-identifiers in `errors.log`. Duplicate identifiers, invalid numbers and malformed
-CSV fail validation before any files are written. If you remove an identifier,
-remove its old JSON file too. The tests check the directory against the index.
+identifiers in `errors.log`. Duplicate identifiers, invalid numbers and
+malformed CSV fail validation before any files are written. If you remove an
+identifier, remove its old JSON file too. The tests check the directory against
+the index.
 
 ## License
 

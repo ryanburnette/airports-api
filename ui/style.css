@@ -1,0 +1,365 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #f6f8fc;
+    color: #0f1c34;
+    font:
+        16px/1.5 -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+}
+nav,
+main {
+    width: min(920px, 90%);
+    margin: auto;
+}
+header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+nav,
+.brand,
+.github,
+.search,
+.codes,
+.location,
+footer,
+button,
+[role="option"] {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+nav span {
+    line-height: 1;
+    text-box: trim-both cap alphabetic;
+}
+nav {
+    height: 72px;
+    justify-content: space-between;
+}
+a {
+    text-decoration: none;
+    color: #225cd3;
+}
+a:hover {
+    text-decoration: underline;
+}
+.brand span {
+    /* Optical correction for the descender in Airports. */
+    transform: translateY(-1px);
+}
+.brand {
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: -0.6px;
+    color: inherit;
+}
+.github,
+button {
+    font-size: 14px;
+    color: #42526b;
+    font-weight: 550;
+}
+svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: none;
+}
+main {
+    --stack-gap: 24px;
+    padding: 56px 0;
+}
+.intro p {
+    /* Keep descenders inside the subtitle before measuring the shared gap. */
+    text-box: trim-end text alphabetic;
+    padding-bottom: 3px;
+    text-wrap: balance;
+}
+.intro {
+    position: relative;
+    margin-bottom: var(--stack-gap);
+}
+.route {
+    position: absolute;
+    right: 0;
+    bottom: -4px;
+    width: 33%;
+    height: auto;
+    color: #2563eb;
+}
+h1,
+h2,
+p,
+dl,
+dd {
+    margin: 0;
+}
+h1 {
+    font-size: clamp(32px, 5vw, 42px);
+    letter-spacing: -1.8px;
+    line-height: 48px;
+    margin-bottom: 8px;
+}
+p,
+dt,
+small {
+    color: #5b6b82;
+}
+.search,
+article,
+#matches {
+    background: white;
+    border: 1px solid #dce3ed;
+    border-radius: 16px;
+    box-shadow:
+        0 3px 7px #152b5006,
+        0 1px 2px #152b5008;
+}
+.search {
+    position: relative;
+    height: 60px;
+    padding: 0 20px;
+    gap: 14px;
+    color: #64748b;
+    border-radius: 13px;
+    z-index: 2;
+}
+.search:focus-within {
+    border-color: #548bf5;
+    box-shadow: 0 0 0 4px #dbeafe;
+}
+.search > svg {
+    width: 23px;
+    height: 23px;
+}
+input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    font: inherit;
+    font-size: 17px;
+    color: #0f172a;
+}
+input::placeholder {
+    color: #79889d;
+}
+kbd {
+    padding: 1px 8px;
+    border: 1px solid #dce3ed;
+    border-radius: 6px;
+    font: 14px/1.6 monospace;
+}
+button {
+    background: white;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+.search button {
+    font-size: 24px;
+}
+#matches {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 9px);
+    padding: 7px;
+    max-height: 55vh;
+    overflow: auto;
+}
+#matches p {
+    padding: 12px;
+}
+[role="option"] {
+    border-radius: 9px;
+    padding: 9px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+[role="option"]:hover,
+[aria-selected="true"] {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+[role="option"] span {
+    flex: 1;
+    color: #17223a;
+}
+[role="option"] strong {
+    min-width: 52px;
+}
+small {
+    display: block;
+}
+article {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    margin-top: var(--stack-gap);
+    overflow: hidden;
+}
+section {
+    padding: 32px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.codes b,
+.method {
+    font:
+        700 14px/1.5 ui-monospace,
+        monospace;
+    background: #f1f5f9;
+    color: #465670;
+    letter-spacing: 0.6px;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+.codes b:first-child {
+    background: #e8f0ff;
+    color: #1d54d4;
+}
+h2 {
+    margin: 16px 0 8px;
+    font-size: 26px;
+    line-height: 1.22;
+    letter-spacing: -0.85px;
+    text-wrap: balance;
+}
+.location {
+    font-size: 15px;
+    gap: 6px;
+}
+.location svg,
+button svg {
+    width: 17px;
+    height: 17px;
+}
+dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 12px;
+    border-top: 1px solid #e5eaf2;
+    padding-top: 20px;
+    margin-top: 24px;
+}
+dt {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+dd {
+    font-size: 16px;
+    font-weight: 550;
+    font-variant-numeric: tabular-nums;
+}
+.zone {
+    grid-column: 1/-1;
+}
+.map {
+    margin: 24px 24px 24px 0;
+    border-radius: 12px;
+    background: #e2ebf4;
+    isolation: isolate;
+    position: relative;
+    overflow: hidden;
+}
+.map > a {
+    position: absolute;
+    left: 10px;
+    bottom: 24px;
+    background: white;
+    padding: 6px;
+    z-index: 1000;
+}
+.map .leaflet-tile-pane {
+    filter: saturate(0.68);
+}
+.map .leaflet-bar {
+    border: 0;
+    box-shadow: 0 1px 6px #152b5030;
+}
+.pin {
+    background: url("./plane.svg") center / 48px 48px no-repeat;
+    filter: drop-shadow(0 2px 3px #12244c45);
+}
+footer {
+    grid-column: 1/-1;
+    border-top: 1px solid #e3e9f1;
+    padding: 16px 32px;
+    background: #fbfcfe;
+}
+.method {
+    background: #dcfce7;
+    color: #166534;
+    font-size: 12px;
+    padding: 2px 7px;
+}
+footer a {
+    font:
+        14px ui-monospace,
+        monospace;
+}
+footer button {
+    margin-left: auto;
+    border: 1px solid #dce3ed;
+    box-shadow: 0 1px 2px #152b5008;
+    border-radius: 8px;
+    padding: 7px 11px;
+    gap: 7px;
+}
+button:hover {
+    color: #2563eb;
+}
+@media (max-width: 740px) {
+    main {
+        --stack-gap: 20px;
+        padding: 40px 0;
+    }
+    h1 {
+        line-height: 40px;
+    }
+    nav {
+        height: 64px;
+    }
+    .route {
+        display: none;
+    }
+    .intro p {
+        line-height: 22px;
+        padding-bottom: 2.5px;
+        font-size: 15px;
+    }
+    article {
+        grid-template-columns: 100%;
+    }
+    section {
+        padding: 20px;
+    }
+    h2 {
+        font-size: 23px;
+    }
+    .map {
+        height: 240px;
+        margin: 0 16px 16px;
+    }
+    footer {
+        padding: 16px;
+        gap: 7px;
+    }
+    footer a,
+    footer button {
+        font-size: 12px;
+    }
+    footer button {
+        padding: 7px;
+    }
+}

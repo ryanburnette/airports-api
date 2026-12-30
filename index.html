@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Airport lookup · Airports API</title>
+        <link rel="icon" href="./ui/plane.svg" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+            integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="./ui/style.css" />
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/vue@3.5.22/dist/vue.global.prod.js"
+            integrity="sha384-8b+88atXoPL4ijtVqe+2pA+PC8VNYSGqubRseMLV0qxfa5GMHeftEEHvk4eM4RFT"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"
+            crossorigin="anonymous"
+        ></script>
+        <script type="module" src="./ui/app.js"></script>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="./" class="brand"
+                    ><img
+                        src="./ui/plane.svg"
+                        width="48"
+                        height="48"
+                        alt=""
+                    /><span>Airports API</span></a
+                >
+                <a
+                    href="https://github.com/ryanburnette/airports-api"
+                    class="github"
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            fill="currentColor"
+                            stroke="none"
+                            d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"
+                        /></svg
+                    ><span>GitHub</span></a
+                >
+            </nav>
+        </header>
+        <main>
+            <div class="intro">
+                <h1>Airport lookup</h1>
+                <p>Search by name, city, state, ICAO or IATA code.</p>
+                <svg class="route" viewBox="0 0 300 90" aria-hidden="true">
+                    <path
+                        d="M12 67C80 64 104 6 144 23S116 94 111 55S205 69 259 24"
+                        stroke-dasharray="5 6"
+                        stroke="#8ab4fa"
+                    />
+                    <circle cx="12" cy="67" r="5" fill="white" />
+                    <path
+                        fill="currentColor"
+                        stroke="none"
+                        transform="translate(270 17) rotate(56)"
+                        d="M-2 -6Q0 -24 2 -6L3 -2L16 6V9L3 5L2 13L6 16V18L0 16L-6 18V16L-2 13L-3 5L-16 9V6L-3 -2Z"
+                    />
+                </svg>
+            </div>
+            <div id="app">
+                <p>
+                    Loading airports… If this takes too long,
+                    <a href="./icao.json">open the JSON index</a>.
+                </p>
+            </div>
+            <template id="lookup">
+                <div class="search" @focusout="leave">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="7.5" />
+                        <path d="m16 16 5 5" />
+                    </svg>
+                    <input
+                        ref="search"
+                        v-model="query"
+                        type="text"
+                        role="combobox"
+                        aria-label="Search airports"
+                        aria-autocomplete="list"
+                        aria-controls="matches"
+                        :aria-expanded="open"
+                        :aria-activedescendant="activeId"
+                        autocomplete="off"
+                        spellcheck="false"
+                        placeholder="Search airports…"
+                        @input="start"
+                        @focus="start"
+                        @keydown.down.prevent="move(1)"
+                        @keydown.up.prevent="move(-1)"
+                        @keydown.enter.prevent="select(matches[active])"
+                        @keydown.esc="clear"
+                    />
+                    <button
+                        v-if="query"
+                        @click="clear"
+                        aria-label="Clear search"
+                    >
+                        ×</button
+                    ><kbd v-else>/</kbd>
+                    <div
+                        v-show="open"
+                        id="matches"
+                        role="listbox"
+                        aria-label="Matching airports"
+                    >
+                        <div
+                            v-for="(item,i) in matches"
+                            :id="'match-'+i"
+                            :key="item.icao"
+                            role="option"
+                            :aria-selected="active===i"
+                            @mousedown.prevent
+                            @click="select(item)"
+                        >
+                            <strong>{{ item.icao }}</strong
+                            ><span
+                                >{{ item.airport_name }}<small
+                                    >{{ item.place }}</small
+                                ></span
+                            >{{ item.iata }}
+                        </div>
+                        <p v-if="!matches.length" role="status">
+                            No matching airports. Try another city or code.
+                        </p>
+                    </div>
+                </div>
+                <p v-if="error" role="alert">
+                    {{ error }} <a href="./">Retry</a>
+                </p>
+                <p v-else-if="!airport" role="status">Loading airports…</p>
+                <article v-else>
+                    <section aria-live="polite">
+                        <div class="codes">
+                            <b>{{ airport.icao }}</b
+                            ><b v-if="airport.iata">{{ airport.iata }}</b>
+                        </div>
+                        <h2>{{ airport.airport_name }}</h2>
+                        <p class="location">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M20 10Q20 15 12 22Q4 15 4 10A8 8 0 0 1 20 10Z"
+                                />
+                                <circle cx="12" cy="10" r="2.6" /></svg
+                            >{{ airport.place }}
+                        </p>
+                        <dl>
+                            <div>
+                                <dt>Latitude</dt>
+                                <dd>
+                                    {{ Number(airport.latitude.toFixed(6)) }}°
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Longitude</dt>
+                                <dd>
+                                    {{ Number(airport.longitude.toFixed(6)) }}°
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Elevation</dt>
+                                <dd>
+                                    {{ airport.elevation.toLocaleString('en-US')
+                                    }} ft
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Stored UTC offset</dt>
+                                <dd>{{ offset }}</dd>
+                            </div>
+                            <div class="zone">
+                                <dt>Time zone</dt>
+                                <dd>{{ airport.timezone || 'Unknown' }}</dd>
+                            </div>
+                        </dl>
+                    </section>
+                    <div class="map" ref="map" aria-label="Airport location">
+                        <a v-if="mapError" :href="mapURL"
+                            >View on OpenStreetMap ↗</a
+                        >
+                    </div>
+                    <footer>
+                        <span class="method">GET</span
+                        ><a :href="endpoint">{{ endpoint.slice(2) }}</a>
+                        <button @click="copy" aria-label="Copy API URL">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect
+                                    x="8"
+                                    y="8"
+                                    width="13"
+                                    height="13"
+                                    rx="2"
+                                />
+                                <path
+                                    d="M15 5V4Q15 2 13 2H4Q2 2 2 4V13Q2 15 4 15H5"
+                                /></svg
+                            >{{ copyLabel }}
+                        </button>
+                    </footer>
+                </article>
+            </template>
+        </main>
+    </body>
+</html>
