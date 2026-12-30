@@ -2,7 +2,10 @@ package main
 
 import (
 	"encoding/xml"
+	"fmt"
+	"strings"
 	"testing"
+	"time"
 )
 
 func TestBuild(t *testing.T) {
@@ -36,5 +39,58 @@ func TestBuild(t *testing.T) {
 	source.Until = source.From
 	if _, err := build(source, known); err == nil {
 		t.Fatal("accepted invalid cycle dates")
+	}
+}
+
+func TestRefresh(t *testing.T) {
+	now := time.Date(2027, 1, 21, 9, 1, 0, 0, time.UTC)
+	previous := map[string]*charts{"TEST": {Cycle: "2613", From: now.AddDate(0, 0, -28), Until: now, Approaches: []chart{{Name: "old"}}}}
+	known := map[string]bool{"TEST": true}
+	const listing = `<a href="/d-tpp/2702/">future</a><a HREF="/d-tpp/2613/">old</a><a href="/d-tpp/2701/">current</a>`
+	const xmlData = `<digital_tpp cycle="2701" from_edate="0901Z  01/21/27" to_edate="0901Z  02/18/27">
+	<state_code><city_name><airport_name icao_ident="TEST">
+	<record><chart_code>IAP</chart_code><chart_name>New</chart_name><pdf_name>TEST.PDF</pdf_name></record>
+	</airport_name></city_name></state_code></digital_tpp>`
+	unchanged, err := refresh(now.Add(-time.Second), previous, known, func(string) ([]byte, error) { t.Fatal("download before expiry"); return nil, nil })
+	if err != nil || unchanged != nil {
+		t.Fatal("expected a no-op before expiry")
+	}
+	for _, tc := range []struct {
+		name, body string
+		ok         bool
+	}{
+		{"rollover", xmlData, true},
+		{"wrong cycle", strings.Replace(xmlData, "2701", "2702", 1), false},
+		{"future", strings.Replace(xmlData, "01/21/27", "01/22/27", 1), false},
+		{"expired", strings.ReplaceAll(xmlData, "/27", "/26"), false},
+		{"truncated", xmlData[:100], false},
+		{"empty", strings.Replace(xmlData, "TEST", "SKIP", 1), false},
+		{"lost coverage", xmlData, false},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			if tc.name == "lost coverage" {
+				previous["OTHER"] = previous["TEST"]
+				defer delete(previous, "OTHER")
+			}
+			next, err := refresh(now, previous, known, func(url string) ([]byte, error) {
+				switch url {
+				case directory:
+					return []byte(listing), nil
+				case directory + "2701/xml_data/d-TPP_Metafile.xml":
+					return []byte(tc.body), nil
+				default:
+					return nil, fmt.Errorf("unexpected URL: %s", url)
+				}
+			})
+			if !tc.ok {
+				if err == nil {
+					t.Fatal("invalid cycle accepted")
+				}
+				return
+			}
+			if err != nil || next["TEST"] == nil || next["TEST"].Cycle != "2701" {
+				t.Fatalf("unexpected refresh: %v %v", next, err)
+			}
+		})
 	}
 }

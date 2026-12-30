@@ -5,10 +5,14 @@ import (
 	"encoding/csv"
 	"encoding/json"
 	"encoding/xml"
+	"flag"
 	"fmt"
+	"io"
 	"log"
+	"net/http"
 	"os"
 	"regexp"
+	"sort"
 	"strings"
 	"time"
 )
@@ -48,6 +52,7 @@ func parseDate(value string) (time.Time, error) {
 	return time.Parse("1504Z 01/02/06", strings.Join(strings.Fields(value), " "))
 }
 
+var cycleID = regexp.MustCompile(`^[0-9]{4}$`)
 var pdf = regexp.MustCompile(`^[A-Za-z0-9_-]+[.]PDF$`)
 
 func build(source catalog, known map[string]bool) (map[string]*charts, error) {
@@ -59,7 +64,7 @@ func build(source catalog, known map[string]bool) (map[string]*charts, error) {
 	if err != nil {
 		return nil, err
 	}
-	if !regexp.MustCompile(`^[0-9]{4}$`).MatchString(source.Cycle) || !end.After(start) {
+	if !cycleID.MatchString(source.Cycle) || !end.After(start) {
 		return nil, fmt.Errorf("invalid chart cycle %q", source.Cycle)
 	}
 	out := map[string]*charts{}
@@ -91,7 +96,7 @@ func build(source catalog, known map[string]bool) (map[string]*charts, error) {
 			if !pdf.MatchString(r.File) || r.Name == "" {
 				return nil, fmt.Errorf("invalid chart for %s: %q %q", a.ICAO, r.Name, r.File)
 			}
-			*dest = append(*dest, chart{r.Name, "https://aeronav.faa.gov/d-tpp/" + source.Cycle + "/" + r.File})
+			*dest = append(*dest, chart{r.Name, directory + source.Cycle + "/" + r.File})
 			out[a.ICAO] = group
 		}
 	}
@@ -101,9 +106,105 @@ func build(source catalog, known map[string]bool) (map[string]*charts, error) {
 	return out, nil
 }
 
+const directory = "https://aeronav.faa.gov/d-tpp/"
+
+func download(url string) ([]byte, error) {
+	client := http.Client{Timeout: 90 * time.Second}
+	resp, err := client.Get(url)
+	if err != nil {
+		return nil, err
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return nil, fmt.Errorf("%s: %s", url, resp.Status)
+	}
+	const limit = 64 << 20
+	body, err := io.ReadAll(io.LimitReader(resp.Body, limit+1))
+	if len(body) > limit {
+		return nil, fmt.Errorf("%s exceeds size limit", url)
+	}
+	return body, err
+}
+
+func chartCount(data map[string]*charts) int {
+	n := 0
+	for _, c := range data {
+		n += len(c.Approaches) + len(c.Departures) + len(c.Arrivals) + len(c.Diagrams)
+	}
+	return n
+}
+
+// The directory includes prepublished cycles. Only the XML window determines
+// which edition is effective. Never promote a future or older catalog.
+func refresh(now time.Time, previous map[string]*charts, known map[string]bool, fetch func(string) ([]byte, error)) (map[string]*charts, error) {
+	var old *charts
+	for _, c := range previous {
+		if c == nil || c.From.IsZero() || !c.Until.After(c.From) || !cycleID.MatchString(c.Cycle) {
+			return nil, fmt.Errorf("invalid installed chart metadata")
+		}
+		if old != nil && (c.Cycle != old.Cycle || !c.From.Equal(old.From) || !c.Until.Equal(old.Until)) {
+			return nil, fmt.Errorf("mixed installed chart cycles")
+		}
+		old = c
+	}
+	if old == nil || now.Before(old.From) {
+		return nil, fmt.Errorf("missing or future installed chart cycle")
+	}
+	if now.Before(old.Until) {
+		log.Printf("cycle %s is effective until %s", old.Cycle, old.Until)
+		return nil, nil
+	}
+	listing, err := fetch(directory)
+	if err != nil {
+		return nil, err
+	}
+	links := regexp.MustCompile(`(?i)href=["']/d-tpp/([0-9]{4})/["']`).FindAllSubmatch(listing, -1)
+	var ids []string
+	for _, m := range links {
+		if id := string(m[1]); id > old.Cycle {
+			ids = append(ids, id)
+		}
+	}
+	sort.Strings(ids)
+	for _, id := range ids {
+		data, err := fetch(directory + id + "/xml_data/d-TPP_Metafile.xml")
+		if err != nil {
+			return nil, err
+		}
+		var source catalog
+		if err := xml.Unmarshal(data, &source); err != nil {
+			return nil, err
+		}
+		if source.Cycle != id {
+			return nil, fmt.Errorf("expected cycle %s, got %s", id, source.Cycle)
+		}
+		next, err := build(source, known)
+		if err != nil {
+			return nil, err
+		}
+		var sample *charts
+		for _, c := range next {
+			sample = c
+			break
+		}
+		if now.Before(sample.From) || !now.Before(sample.Until) {
+			continue
+		}
+		// A truncated or reformatted feed can still be valid XML.
+		if len(next)*10 < len(previous)*9 || chartCount(next)*10 < chartCount(previous)*9 {
+			return nil, fmt.Errorf("cycle %s lost over 10%% of airports or chart entries; review manually", id)
+		}
+		log.Printf("cycle %s: %d airports and %d charts", id, len(next), chartCount(next))
+		return next, nil
+	}
+	return nil, fmt.Errorf("no effective FAA cycle after %s at %s", old.Cycle, now)
+}
+
 func main() {
-	if len(os.Args) != 2 {
-		log.Fatal("usage: go run bin/charts/main.go d-TPP_Metafile.xml")
+	update := flag.Bool("refresh", false, "write the next effective FAA catalog to stdout, or nothing if current")
+	flag.Parse()
+	if (*update && flag.NArg() != 0) || (!*update && flag.NArg() != 1) {
+		log.Fatal("usage: go run bin/charts/main.go [-refresh | d-TPP_Metafile.xml]")
 	}
 	f, err := os.Open("airport-data/airports.csv")
 	if err != nil {
@@ -121,17 +222,36 @@ func main() {
 	for _, row := range rows[1:] {
 		known[row[5]] = true
 	}
-	data, err := os.ReadFile(os.Args[1])
-	if err != nil {
-		log.Fatal(err)
-	}
-	var source catalog
-	if err := xml.Unmarshal(data, &source); err != nil {
-		log.Fatal(err)
-	}
-	out, err := build(source, known)
-	if err != nil {
-		log.Fatal(err)
+	var out map[string]*charts
+	if *update {
+		data, err := os.ReadFile("airport-data/charts.json")
+		if err != nil {
+			log.Fatal(err)
+		}
+		var previous map[string]*charts
+		if err := json.Unmarshal(data, &previous); err != nil {
+			log.Fatal(err)
+		}
+		out, err = refresh(time.Now().UTC(), previous, known, download)
+		if err != nil {
+			log.Fatal(err)
+		}
+		if out == nil {
+			return
+		}
+	} else {
+		data, err := os.ReadFile(flag.Arg(0))
+		if err != nil {
+			log.Fatal(err)
+		}
+		var source catalog
+		if err := xml.Unmarshal(data, &source); err != nil {
+			log.Fatal(err)
+		}
+		out, err = build(source, known)
+		if err != nil {
+			log.Fatal(err)
+		}
 	}
 	if err := json.NewEncoder(os.Stdout).Encode(out); err != nil {
 		log.Fatal(err)

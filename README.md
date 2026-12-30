@@ -155,9 +155,14 @@ node --experimental-default-type=module test/search.mjs
 
 ### Refresh chart links
 
-Use the FAA d-TPP cycle effective on the release date. The following commands
-reproduce cycle 2613. The importer skips deleted charts and uses the timestamps
-in the XML catalog. Regenerate the airport files after updating the catalog.
+The [Refresh FAA charts workflow](.github/workflows/refresh-charts.yml) checks
+the published catalog daily at 09:07 UTC. After expiry it looks for a newer
+cycle whose FAA XML timestamps cover the current time. You can also run it
+manually from Actions. A drop of more than 10% in either airport or chart
+count stops the update for review.
+
+To reproduce cycle 2613 locally, use the commands below. For another cycle,
+replace `2613` in the download URL. The importer skips deleted charts.
 
 ```sh
 mkdir -p tmp
