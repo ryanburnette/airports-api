@@ -1,13 +1,13 @@
 {
     "_csv_row": "1738",
-    "airport_name": "Gibraltar",
+    "airport_name": "Gibraltar Airport",
     "city": "Gibraltar",
     "country": "Gibraltar",
     "iata": "GIB",
     "icao": "LXGB",
-    "latitude": 36.151219,
-    "longitude": -5.349664,
-    "elevation": 15,
+    "latitude": 36.151679,
+    "longitude": -5.34978,
+    "elevation": 12,
     "utc_offset": 1,
     "_class": "N",
     "timezone": "Europe/Gibraltar"

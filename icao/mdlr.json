@@ -1,13 +1,13 @@
 {
     "_csv_row": "1759",
-    "airport_name": "Casa De Campo Intl",
+    "airport_name": "Casa De Campo International Airport",
     "city": "La Romana",
     "country": "Dominican Republic",
     "iata": "LRM",
     "icao": "MDLR",
-    "latitude": 18.450711,
-    "longitude": -68.911833,
-    "elevation": 240,
+    "latitude": 18.452222,
+    "longitude": -68.911111,
+    "elevation": 213,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/Santo_Domingo"

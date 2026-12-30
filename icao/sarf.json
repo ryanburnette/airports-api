@@ -1,13 +1,13 @@
 {
     "_csv_row": "2470",
-    "airport_name": "Formosa",
+    "airport_name": "Formosa National Airport",
     "city": "Formosa",
     "country": "Argentina",
     "iata": "FMA",
     "icao": "SARF",
-    "latitude": -26.212722,
-    "longitude": -58.228111,
-    "elevation": 194,
+    "latitude": -26.2127,
+    "longitude": -58.2281,
+    "elevation": 193,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

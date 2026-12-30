@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "RBY",
     "icao": "PARY",
-    "latitude": 64.7272,
-    "longitude": -155.47,
-    "elevation": 653,
+    "latitude": 64.727203,
+    "longitude": -155.470001,
+    "elevation": 658,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

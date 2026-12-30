@@ -1,13 +1,13 @@
 {
     "_csv_row": "3155",
-    "airport_name": "Paro",
+    "airport_name": "Paro International Airport",
     "city": "Thimphu",
     "country": "Bhutan",
     "iata": "PBH",
     "icao": "VQPR",
-    "latitude": 27.403192,
-    "longitude": 89.424606,
-    "elevation": 7332,
+    "latitude": 27.4032,
+    "longitude": 89.424599,
+    "elevation": 7364,
     "utc_offset": 6,
     "_class": "N",
     "timezone": "Asia/Thimphu"

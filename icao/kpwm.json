@@ -1,13 +1,13 @@
 {
     "_csv_row": "3862",
-    "airport_name": "Portland Intl Jetport",
+    "airport_name": "Portland International Jetport",
     "city": "Portland",
     "country": "United States",
     "iata": "PWM",
     "icao": "KPWM",
-    "latitude": 43.646161,
-    "longitude": -70.309281,
-    "elevation": 77,
+    "latitude": 43.646198,
+    "longitude": -70.309303,
+    "elevation": 76,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

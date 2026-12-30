@@ -1,13 +1,13 @@
 {
     "_csv_row": "4307",
-    "airport_name": "Kaieteur",
+    "airport_name": "Kaieteur Airport",
     "city": "Kaieteur",
     "country": "Guyana",
     "iata": "KAI",
     "icao": "SYKA",
-    "latitude": 5.167,
-    "longitude": -59.483,
-    "elevation": 750,
+    "latitude": 5.177349,
+    "longitude": -59.48898,
+    "elevation": 1520,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/Guyana"

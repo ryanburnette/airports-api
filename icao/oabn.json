@@ -5,9 +5,9 @@
     "country": "Afghanistan",
     "iata": "BIN",
     "icao": "OABN",
-    "latitude": 34.816667,
-    "longitude": 67.816667,
-    "elevation": 2550,
+    "latitude": 34.808916,
+    "longitude": 67.816629,
+    "elevation": 8367,
     "utc_offset": 4.5,
     "_class": "N",
     "timezone": "Asia/Kabul"

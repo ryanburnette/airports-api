@@ -1,13 +1,13 @@
 {
     "_csv_row": "1667",
-    "airport_name": "Sion",
+    "airport_name": "Sion Airport",
     "city": "Sion",
     "country": "Switzerland",
     "iata": "SIR",
     "icao": "LSGS",
-    "latitude": 46.219592,
-    "longitude": 7.326764,
-    "elevation": 1585,
+    "latitude": 46.219166,
+    "longitude": 7.326944,
+    "elevation": 1582,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Zurich"

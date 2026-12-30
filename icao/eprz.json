@@ -1,13 +1,13 @@
 {
     "_csv_row": "675",
-    "airport_name": "Jasionka",
+    "airport_name": "Rzeszów-Jasionka Airport",
     "city": "Rzeszow",
     "country": "Poland",
     "iata": "RZE",
     "icao": "EPRZ",
-    "latitude": 50.109958,
-    "longitude": 22.019,
-    "elevation": 675,
+    "latitude": 50.109791,
+    "longitude": 22.024155,
+    "elevation": 693,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Warsaw"

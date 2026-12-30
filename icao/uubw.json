@@ -1,13 +1,13 @@
 {
     "_csv_row": "6934",
-    "airport_name": "Zhukovski",
+    "airport_name": "Zhukovsky International Airport",
     "city": "Ramenskoe",
     "country": "Russia",
-    "iata": "",
+    "iata": "ZIA",
     "icao": "UUBW",
-    "latitude": 55.589,
-    "longitude": 38.154,
-    "elevation": 335,
+    "latitude": 55.553299,
+    "longitude": 38.150002,
+    "elevation": 377,
     "utc_offset": 4,
     "_class": "N",
     "timezone": "Europe/Moscow"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "7465",
-    "airport_name": "Gjogur Airport",
+    "airport_name": "Gjögur Airport",
     "city": "Gjogur",
     "country": "Iceland",
     "iata": "GJR",
     "icao": "BIGJ",
-    "latitude": 65.995278,
-    "longitude": -21.326944,
-    "elevation": 98,
+    "latitude": 65.9953,
+    "longitude": -21.3269,
+    "elevation": 83,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Atlantic/Reykjavik"

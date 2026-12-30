@@ -1,13 +1,13 @@
 {
     "_csv_row": "2482",
-    "airport_name": "Goya",
+    "airport_name": "Goya Airport",
     "city": "Goya",
     "country": "Argentina",
-    "iata": "",
+    "iata": "OYA",
     "icao": "SATG",
-    "latitude": -29.099472,
-    "longitude": -59.250583,
-    "elevation": 125,
+    "latitude": -29.1058,
+    "longitude": -59.2189,
+    "elevation": 128,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

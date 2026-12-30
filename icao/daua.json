@@ -1,11 +1,11 @@
 {
     "_csv_row": "234",
-    "airport_name": "Touat Cheikh Sidi Mohamed Belkebir",
+    "airport_name": "Touat-Cheikh Sidi Mohamed Belkebir Airport",
     "city": "Adrar",
     "country": "Algeria",
     "iata": "AZR",
     "icao": "DAUA",
-    "latitude": 27.837589,
+    "latitude": 27.837601,
     "longitude": -0.186414,
     "elevation": 919,
     "utc_offset": 1,

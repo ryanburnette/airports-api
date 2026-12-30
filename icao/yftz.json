@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "FIZ",
     "icao": "YFTZ",
-    "latitude": -18.178,
-    "longitude": 125.591,
-    "elevation": 374,
+    "latitude": -18.183596,
+    "longitude": 125.559783,
+    "elevation": 368,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Australia/Perth"

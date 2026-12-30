@@ -1,13 +1,13 @@
 {
     "_csv_row": "2497",
-    "airport_name": "Ushuaia Malvinas Argentinas",
+    "airport_name": "Ushuaia - Malvinas Argentinas International Airport",
     "city": "Ushuaia",
     "country": "Argentina",
     "iata": "USH",
     "icao": "SAWH",
-    "latitude": -54.843278,
-    "longitude": -68.29575,
-    "elevation": 71,
+    "latitude": -54.8433,
+    "longitude": -68.2958,
+    "elevation": 102,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

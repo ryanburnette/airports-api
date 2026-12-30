@@ -1,13 +1,13 @@
 {
     "_csv_row": "3998",
-    "airport_name": "Son Sant Joan",
+    "airport_name": "Palma de Mallorca Airport",
     "city": "Palma de Mallorca",
     "country": "Spain",
     "iata": "PMI",
     "icao": "LEPA",
-    "latitude": 39.55361,
-    "longitude": 2.727778,
-    "elevation": 24,
+    "latitude": 39.551701,
+    "longitude": 2.73881,
+    "elevation": 27,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

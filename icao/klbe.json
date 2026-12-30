@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "LBE",
     "icao": "KLBE",
-    "latitude": 40.2759,
+    "latitude": 40.275902,
     "longitude": -79.4048,
-    "elevation": 1185,
+    "elevation": 1199,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

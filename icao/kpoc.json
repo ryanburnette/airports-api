@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "POC",
     "icao": "KPOC",
-    "latitude": 34.0916667,
-    "longitude": -117.7817778,
-    "elevation": 1014,
+    "latitude": 34.091598510742,
+    "longitude": -117.78199768066,
+    "elevation": 1011,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

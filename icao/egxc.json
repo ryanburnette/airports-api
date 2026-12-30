@@ -1,11 +1,11 @@
 {
     "_csv_row": "565",
-    "airport_name": "Coningsby",
+    "airport_name": "RAF Coningsby",
     "city": "Coningsby",
     "country": "United Kingdom",
     "iata": "QCY",
     "icao": "EGXC",
-    "latitude": 53.093014,
+    "latitude": 53.092999,
     "longitude": -0.166014,
     "elevation": 25,
     "utc_offset": 0,

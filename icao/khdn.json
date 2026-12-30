@@ -1,13 +1,13 @@
 {
     "_csv_row": "4339",
-    "airport_name": "Yampa Valley",
+    "airport_name": "Yampa Valley Airport",
     "city": "Hayden",
     "country": "United States",
     "iata": "HDN",
     "icao": "KHDN",
-    "latitude": 40.481181,
-    "longitude": -107.21766,
-    "elevation": 6602,
+    "latitude": 40.481201,
+    "longitude": -107.218002,
+    "elevation": 6606,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

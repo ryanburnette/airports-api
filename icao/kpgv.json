@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "PGV",
     "icao": "KPGV",
-    "latitude": 35.635278,
-    "longitude": -77.385278,
-    "elevation": 27,
+    "latitude": 35.635535,
+    "longitude": -77.384262,
+    "elevation": 26,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

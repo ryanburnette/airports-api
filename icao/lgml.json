@@ -1,13 +1,13 @@
 {
     "_csv_row": "4193",
-    "airport_name": "Milos",
+    "airport_name": "Milos Airport",
     "city": "Milos",
     "country": "Greece",
     "iata": "MLO",
     "icao": "LGML",
-    "latitude": 36.696111,
-    "longitude": 24.4775,
-    "elevation": 12,
+    "latitude": 36.696899,
+    "longitude": 24.4769,
+    "elevation": 10,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Athens"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "9232",
-    "airport_name": "Neumuenster",
+    "airport_name": "Neumünster Airport",
     "city": "Neumuenster",
     "country": "Germany",
     "iata": "EUM",
     "icao": "EDHN",
-    "latitude": 54.079069,
-    "longitude": 9.941719,
-    "elevation": 69,
+    "latitude": 54.079445,
+    "longitude": 9.941389,
+    "elevation": 72,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "GGE",
     "icao": "KGGE",
-    "latitude": 33.3114018,
-    "longitude": -79.3203139,
-    "elevation": 40,
+    "latitude": 33.3116989136,
+    "longitude": -79.3196029663,
+    "elevation": 39,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

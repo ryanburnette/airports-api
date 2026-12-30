@@ -1,13 +1,13 @@
 {
     "_csv_row": "1111",
-    "airport_name": "Bahir Dar",
+    "airport_name": "Bahir Dar Airport",
     "city": "Bahar Dar",
     "country": "Ethiopia",
     "iata": "BJR",
     "icao": "HABD",
-    "latitude": 11.608075,
-    "longitude": 37.321644,
-    "elevation": 5976,
+    "latitude": 11.6081,
+    "longitude": 37.321602,
+    "elevation": 5978,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

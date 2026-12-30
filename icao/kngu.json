@@ -1,13 +1,13 @@
 {
     "_csv_row": "3827",
-    "airport_name": "Norfolk Ns",
+    "airport_name": "Norfolk Naval Station (Chambers Field)",
     "city": "Norfolk",
     "country": "United States",
     "iata": "NGU",
     "icao": "KNGU",
-    "latitude": 36.937644,
-    "longitude": -76.289289,
-    "elevation": 15,
+    "latitude": 36.937599,
+    "longitude": -76.289299,
+    "elevation": 17,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

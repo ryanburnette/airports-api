@@ -1,13 +1,13 @@
 {
     "_csv_row": "3808",
-    "airport_name": "Ketchikan Intl",
+    "airport_name": "Ketchikan International Airport",
     "city": "Ketchikan",
     "country": "United States",
     "iata": "KTN",
     "icao": "PAKT",
-    "latitude": 55.355556,
-    "longitude": -131.71375,
-    "elevation": 88,
+    "latitude": 55.35559845,
+    "longitude": -131.7140045,
+    "elevation": 89,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

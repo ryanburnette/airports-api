@@ -1,13 +1,13 @@
 {
     "_csv_row": "1167",
-    "airport_name": "Dongola",
+    "airport_name": "Dongola Airport",
     "city": "Dongola",
     "country": "Sudan",
     "iata": "DOG",
     "icao": "HSDN",
-    "latitude": 19.153867,
-    "longitude": 30.430094,
-    "elevation": 773,
+    "latitude": 19.153666,
+    "longitude": 30.430069,
+    "elevation": 772,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Khartoum"

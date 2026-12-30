@@ -1,13 +1,13 @@
 {
     "_csv_row": "768",
-    "airport_name": "Diepholz",
+    "airport_name": "Diepholz Air Base",
     "city": "Diepholz",
     "country": "Germany",
     "iata": "",
     "icao": "ETND",
-    "latitude": 52.585514,
-    "longitude": 8.341014,
-    "elevation": 127,
+    "latitude": 52.585556,
+    "longitude": 8.342222,
+    "elevation": 128,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

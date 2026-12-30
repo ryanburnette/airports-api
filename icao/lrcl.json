@@ -1,13 +1,13 @@
 {
     "_csv_row": "1652",
-    "airport_name": "Cluj Napoca",
+    "airport_name": "Avram Iancu Cluj International Airport",
     "city": "Cluj-napoca",
     "country": "Romania",
     "iata": "CLJ",
     "icao": "LRCL",
-    "latitude": 46.785167,
-    "longitude": 23.686167,
-    "elevation": 1036,
+    "latitude": 46.786042,
+    "longitude": 23.685733,
+    "elevation": 1039,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Bucharest"

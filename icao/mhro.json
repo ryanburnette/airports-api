@@ -1,13 +1,13 @@
 {
     "_csv_row": "1774",
-    "airport_name": "Juan Manuel Galvez Intl",
+    "airport_name": "Juan Manuel Gálvez International Airport",
     "city": "Roatan",
     "country": "Honduras",
     "iata": "RTB",
     "icao": "MHRO",
-    "latitude": 16.316814,
-    "longitude": -86.522961,
-    "elevation": 18,
+    "latitude": 16.316799,
+    "longitude": -86.523003,
+    "elevation": 39,
     "utc_offset": -6,
     "_class": "U",
     "timezone": "America/Tegucigalpa"

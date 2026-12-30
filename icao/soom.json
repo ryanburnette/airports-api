@@ -5,9 +5,9 @@
     "country": "French Guiana",
     "iata": "LDX",
     "icao": "SOOM",
-    "latitude": 5.483056,
-    "longitude": -54.034444,
-    "elevation": 17,
+    "latitude": 5.481891,
+    "longitude": -54.034964,
+    "elevation": 16,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Cayenne"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2997",
-    "airport_name": "Chhatrapati Shivaji Intl",
+    "airport_name": "Chhatrapati Shivaji Maharaj International Airport",
     "city": "Mumbai",
     "country": "India",
     "iata": "BOM",
     "icao": "VABB",
-    "latitude": 19.088686,
-    "longitude": 72.867919,
-    "elevation": 37,
+    "latitude": 19.088699,
+    "longitude": 72.867897,
+    "elevation": 39,
     "utc_offset": 5.5,
     "_class": "N",
     "timezone": "Asia/Calcutta"

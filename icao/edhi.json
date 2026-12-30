@@ -1,13 +1,13 @@
 {
     "_csv_row": "362",
-    "airport_name": "Hamburg Finkenwerder",
+    "airport_name": "Hamburg-Finkenwerder Airport",
     "city": "Hamburg",
     "country": "Germany",
     "iata": "XFW",
     "icao": "EDHI",
-    "latitude": 53.535886,
-    "longitude": 9.837025,
-    "elevation": 22,
+    "latitude": 53.535278,
+    "longitude": 9.835556,
+    "elevation": 23,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "391",
-    "airport_name": "Trier Fohren",
+    "airport_name": "Trier-Föhren Airfield",
     "city": "Trier",
     "country": "Germany",
     "iata": "ZQF",
     "icao": "EDRT",
-    "latitude": 49.8635,
-    "longitude": 6.788167,
-    "elevation": 665,
+    "latitude": 49.863888,
+    "longitude": 6.7875,
+    "elevation": 666,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

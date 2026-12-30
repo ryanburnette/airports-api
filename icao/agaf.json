@@ -1,13 +1,13 @@
 {
     "_csv_row": "7615",
-    "airport_name": "Afutara Airport",
+    "airport_name": "Afutara Aerodrome",
     "city": "Afutara",
     "country": "Solomon Islands",
     "iata": "AFT",
     "icao": "AGAF",
-    "latitude": -9.183056,
-    "longitude": 160.949722,
-    "elevation": 5,
+    "latitude": -9.191389,
+    "longitude": 160.948611,
+    "elevation": 23,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Guadalcanal"

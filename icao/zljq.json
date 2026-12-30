@@ -1,13 +1,13 @@
 {
     "_csv_row": "6432",
-    "airport_name": "Jiayuguan Airport",
+    "airport_name": "Jiayuguan International Airport",
     "city": "Jiayuguan",
     "country": "China",
     "iata": "JGN",
     "icao": "ZLJQ",
-    "latitude": 39.8569,
-    "longitude": 98.3414,
-    "elevation": 0,
+    "latitude": 39.859052,
+    "longitude": 98.339344,
+    "elevation": 5112,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Chongqing"

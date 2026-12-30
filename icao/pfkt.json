@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "KTS",
     "icao": "PFKT",
-    "latitude": 65.331389,
-    "longitude": -166.465833,
-    "elevation": 35,
+    "latitude": 65.331826,
+    "longitude": -166.467848,
+    "elevation": 38,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

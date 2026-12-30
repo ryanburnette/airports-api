@@ -1,13 +1,13 @@
 {
     "_csv_row": "3487",
-    "airport_name": "Dover Afb",
+    "airport_name": "Dover Civil Air Terminal/Dover Air Force Base",
     "city": "Dover",
     "country": "United States",
     "iata": "DOV",
     "icao": "KDOV",
-    "latitude": 39.129539,
-    "longitude": -75.465958,
-    "elevation": 28,
+    "latitude": 39.129501,
+    "longitude": -75.466003,
+    "elevation": 24,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

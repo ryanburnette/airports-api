@@ -1,13 +1,13 @@
 {
     "_csv_row": "2624",
-    "airport_name": "Tefe",
+    "airport_name": "Tefé Airport",
     "city": "Tefe",
     "country": "Brazil",
     "iata": "TFF",
     "icao": "SBTF",
-    "latitude": -3.382944,
-    "longitude": -64.724056,
-    "elevation": 184,
+    "latitude": -3.38294,
+    "longitude": -64.724098,
+    "elevation": 186,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2855",
-    "airport_name": "Paramillo",
+    "airport_name": "Paramillo Airport",
     "city": "San Cristobal",
     "country": "Venezuela",
-    "iata": "",
+    "iata": "SCI",
     "icao": "SVPM",
-    "latitude": 7.801317,
-    "longitude": -72.202847,
-    "elevation": 3314,
+    "latitude": 7.801389,
+    "longitude": -72.202778,
+    "elevation": 3313,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

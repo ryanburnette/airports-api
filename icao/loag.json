@@ -1,13 +1,13 @@
 {
     "_csv_row": "6799",
-    "airport_name": "Krems Langenlois",
+    "airport_name": "Krems/Langenlois Airfield",
     "city": "Krems",
     "country": "Austria",
     "iata": "",
     "icao": "LOAG",
-    "latitude": 48.446075,
-    "longitude": 15.631243,
-    "elevation": 1022,
+    "latitude": 48.446155,
+    "longitude": 15.635011,
+    "elevation": 1017,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

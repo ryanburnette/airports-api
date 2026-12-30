@@ -1,11 +1,11 @@
 {
     "_csv_row": "685",
-    "airport_name": "Ronneby",
+    "airport_name": "Ronneby Airport",
     "city": "Ronneby",
     "country": "Sweden",
     "iata": "RNB",
     "icao": "ESDF",
-    "latitude": 56.266667,
+    "latitude": 56.266701,
     "longitude": 15.265,
     "elevation": 191,
     "utc_offset": 1,

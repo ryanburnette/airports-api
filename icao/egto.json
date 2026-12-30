@@ -5,9 +5,9 @@
     "country": "United Kingdom",
     "iata": "RCS",
     "icao": "EGTO",
-    "latitude": 51.351944,
-    "longitude": 0.502778,
-    "elevation": 426,
+    "latitude": 51.351898,
+    "longitude": 0.503333,
+    "elevation": 436,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Europe/London"

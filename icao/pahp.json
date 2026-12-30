@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "HPB",
     "icao": "PAHP",
-    "latitude": 61.5239,
-    "longitude": -166.147,
-    "elevation": 7,
+    "latitude": 61.523899,
+    "longitude": -166.147003,
+    "elevation": 13,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

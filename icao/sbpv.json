@@ -1,13 +1,13 @@
 {
     "_csv_row": "2607",
-    "airport_name": "Governador Jorge Teixeira De Oliveira",
+    "airport_name": "Governador Jorge Teixeira de Oliveira International Airport",
     "city": "Porto Velho",
     "country": "Brazil",
     "iata": "PVH",
     "icao": "SBPV",
-    "latitude": -8.709294,
-    "longitude": -63.902281,
-    "elevation": 294,
+    "latitude": -8.708491,
+    "longitude": -63.902338,
+    "elevation": 295,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

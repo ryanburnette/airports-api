@@ -1,13 +1,13 @@
 {
     "_csv_row": "4208",
-    "airport_name": "Verkehrslandeplatz Juist",
+    "airport_name": "Juist Airport",
     "city": "Juist",
     "country": "Germany",
     "iata": "JUI",
     "icao": "EDWJ",
-    "latitude": 53.681572,
-    "longitude": 7.055731,
-    "elevation": 6,
+    "latitude": 53.681421,
+    "longitude": 7.056398,
+    "elevation": 7,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

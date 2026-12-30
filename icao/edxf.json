@@ -1,13 +1,13 @@
 {
     "_csv_row": "408",
-    "airport_name": "Flensburg Schaferhaus",
+    "airport_name": "Flensburg-Schäferhaus Airport",
     "city": "Flensburg",
     "country": "Germany",
     "iata": "FLF",
     "icao": "EDXF",
-    "latitude": 54.771772,
-    "longitude": 9.378214,
-    "elevation": 130,
+    "latitude": 54.773335,
+    "longitude": 9.378889,
+    "elevation": 131,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

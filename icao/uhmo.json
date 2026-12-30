@@ -5,9 +5,9 @@
     "country": "Russia",
     "iata": "KVM",
     "icao": "UHMO",
-    "latitude": 64.665278,
-    "longitude": 170.414167,
-    "elevation": 89,
+    "latitude": 64.665446,
+    "longitude": 170.417626,
+    "elevation": 75,
     "utc_offset": 12,
     "_class": "E",
     "timezone": "Asia/Magadan"

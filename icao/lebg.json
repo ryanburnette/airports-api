@@ -5,9 +5,9 @@
     "country": "Spain",
     "iata": "RGS",
     "icao": "LEBG",
-    "latitude": 42.357628,
-    "longitude": -3.620764,
-    "elevation": 2945,
+    "latitude": 42.357601,
+    "longitude": -3.62076,
+    "elevation": 2962,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

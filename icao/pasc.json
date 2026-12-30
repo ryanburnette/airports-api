@@ -1,13 +1,13 @@
 {
     "_csv_row": "3620",
-    "airport_name": "Deadhorse",
+    "airport_name": "Deadhorse Airport",
     "city": "Deadhorse",
     "country": "United States",
     "iata": "SCC",
     "icao": "PASC",
-    "latitude": 70.19475,
-    "longitude": -148.465167,
-    "elevation": 64,
+    "latitude": 70.19470215,
+    "longitude": -148.4649963,
+    "elevation": 65,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

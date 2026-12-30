@@ -1,13 +1,13 @@
 {
     "_csv_row": "4040",
-    "airport_name": "Toledo",
+    "airport_name": "Eugene F. Kranz Toledo Express Airport",
     "city": "Toledo",
     "country": "United States",
     "iata": "TOL",
     "icao": "KTOL",
-    "latitude": 41.586806,
-    "longitude": -83.807833,
-    "elevation": 684,
+    "latitude": 41.5868,
+    "longitude": -83.8078,
+    "elevation": 683,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

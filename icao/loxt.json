@@ -1,13 +1,13 @@
 {
     "_csv_row": "7714",
-    "airport_name": "Tulln ",
+    "airport_name": "Brumowski  Air Base",
     "city": "Tulln",
     "country": "Austria",
     "iata": "",
     "icao": "LOXT",
-    "latitude": 48.318961,
-    "longitude": 16.114275,
-    "elevation": 575,
+    "latitude": 48.320278,
+    "longitude": 16.113333,
+    "elevation": 576,
     "utc_offset": 1,
     "_class": "U",
     "timezone": "Europe/Vienna"

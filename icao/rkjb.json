@@ -1,13 +1,13 @@
 {
     "_csv_row": "4189",
-    "airport_name": "Muan",
+    "airport_name": "Muan International Airport",
     "city": "Muan",
     "country": "South Korea",
     "iata": "MWX",
     "icao": "RKJB",
-    "latitude": 34.991389,
-    "longitude": 126.382778,
-    "elevation": 51,
+    "latitude": 34.991406,
+    "longitude": 126.382814,
+    "elevation": 35,
     "utc_offset": 9,
     "_class": "U",
     "timezone": "Asia/Seoul"

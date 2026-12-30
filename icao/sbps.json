@@ -1,13 +1,13 @@
 {
     "_csv_row": "4209",
-    "airport_name": "Aeroporto de Porto Seguro",
+    "airport_name": "Porto Seguro International Airport",
     "city": "Porto Seguro",
     "country": "Brazil",
     "iata": "BPS",
     "icao": "SBPS",
-    "latitude": -16.438611,
-    "longitude": -39.080833,
-    "elevation": 167,
+    "latitude": -16.438426,
+    "longitude": -39.080584,
+    "elevation": 169,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

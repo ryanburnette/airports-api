@@ -1,13 +1,13 @@
 {
     "_csv_row": "8240",
-    "airport_name": "Redencao Airport",
+    "airport_name": "Redenção Airport",
     "city": "Redencao",
     "country": "Brazil",
     "iata": "RDC",
     "icao": "SNDC",
-    "latitude": -8.033333,
-    "longitude": -49.98,
-    "elevation": 669,
+    "latitude": -8.031188,
+    "longitude": -49.979687,
+    "elevation": 679,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

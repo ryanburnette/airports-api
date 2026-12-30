@@ -5,9 +5,9 @@
     "country": "Malta",
     "iata": "GZM",
     "icao": "LMMG",
-    "latitude": 36.027222,
-    "longitude": 14.272778,
-    "elevation": 300,
+    "latitude": 36.027199,
+    "longitude": 14.2728,
+    "elevation": 322,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Malta"

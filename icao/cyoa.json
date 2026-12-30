@@ -1,13 +1,13 @@
 {
     "_csv_row": "4094",
-    "airport_name": "Ekati",
+    "airport_name": "Ekati Airport",
     "city": "Ekati",
     "country": "Canada",
     "iata": "YOA",
     "icao": "CYOA",
-    "latitude": 64.698889,
-    "longitude": -110.614722,
-    "elevation": 1540,
+    "latitude": 64.6988983154,
+    "longitude": -110.614997864,
+    "elevation": 1536,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Edmonton"

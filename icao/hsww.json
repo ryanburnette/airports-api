@@ -5,9 +5,9 @@
     "country": "Sudan",
     "iata": "WUU",
     "icao": "HSWW",
-    "latitude": 7.725,
-    "longitude": 27.98,
-    "elevation": 1420,
+    "latitude": 7.72583,
+    "longitude": 27.975,
+    "elevation": 1529,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Juba"

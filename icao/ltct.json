@@ -1,13 +1,13 @@
 {
     "_csv_row": "9043",
-    "airport_name": "Igdir",
+    "airport_name": "Iğdır Airport",
     "city": "Igdir",
     "country": "Turkey",
     "iata": "IGD",
     "icao": "LTCT",
-    "latitude": 39.983056,
-    "longitude": 43.866389,
-    "elevation": 3100,
+    "latitude": 39.976627,
+    "longitude": 43.876648,
+    "elevation": 3101,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

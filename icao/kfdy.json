@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "FDY",
     "icao": "KFDY",
-    "latitude": 41.0120278,
-    "longitude": -83.6686111,
-    "elevation": 819,
+    "latitude": 41.013500213600004,
+    "longitude": -83.66870117190001,
+    "elevation": 813,
     "utc_offset": -5,
     "_class": "U",
     "timezone": "America/New_York"

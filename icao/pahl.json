@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "HSL",
     "icao": "PAHL",
-    "latitude": 65.697778,
-    "longitude": -156.351389,
-    "elevation": 213,
+    "latitude": 65.697899,
+    "longitude": -156.350998,
+    "elevation": 220,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

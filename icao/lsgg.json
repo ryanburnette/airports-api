@@ -1,11 +1,11 @@
 {
     "_csv_row": "1665",
-    "airport_name": "Geneve Cointrin",
+    "airport_name": "Geneva International Airport",
     "city": "Geneva",
     "country": "Switzerland",
     "iata": "GVA",
     "icao": "LSGG",
-    "latitude": 46.238064,
+    "latitude": 46.238098,
     "longitude": 6.10895,
     "elevation": 1411,
     "utc_offset": 1,

@@ -1,11 +1,11 @@
 {
     "_csv_row": "788",
-    "airport_name": "Neuburg",
+    "airport_name": "Neuburg Air Base",
     "city": "Neuburg",
     "country": "Germany",
     "iata": "",
     "icao": "ETSN",
-    "latitude": 48.711,
+    "latitude": 48.710999,
     "longitude": 11.2115,
     "elevation": 1249,
     "utc_offset": 1,

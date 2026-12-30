@@ -1,13 +1,13 @@
 {
     "_csv_row": "3174",
-    "airport_name": "Krabi",
+    "airport_name": "Krabi International Airport",
     "city": "Krabi",
     "country": "Thailand",
     "iata": "KBV",
     "icao": "VTSG",
-    "latitude": 8.095969,
-    "longitude": 98.988764,
-    "elevation": 93,
+    "latitude": 8.095591,
+    "longitude": 98.988955,
+    "elevation": 82,
     "utc_offset": 7,
     "_class": "U",
     "timezone": "Asia/Bangkok"

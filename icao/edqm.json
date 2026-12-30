@@ -1,13 +1,13 @@
 {
     "_csv_row": "388",
-    "airport_name": "Hof Plauen",
+    "airport_name": "Hof-Plauen Airport",
     "city": "Hof",
     "country": "Germany",
     "iata": "HOQ",
     "icao": "EDQM",
-    "latitude": 50.288836,
-    "longitude": 11.854919,
-    "elevation": 1960,
+    "latitude": 50.288544,
+    "longitude": 11.852876,
+    "elevation": 1959,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

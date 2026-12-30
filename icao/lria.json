@@ -1,13 +1,13 @@
 {
     "_csv_row": "1655",
-    "airport_name": "Iasi",
+    "airport_name": "Iaşi International Airport",
     "city": "Iasi",
     "country": "Romania",
     "iata": "IAS",
     "icao": "LRIA",
-    "latitude": 47.178492,
-    "longitude": 27.620631,
-    "elevation": 397,
+    "latitude": 47.179633,
+    "longitude": 27.621431,
+    "elevation": 411,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Bucharest"

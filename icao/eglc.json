@@ -1,11 +1,11 @@
 {
     "_csv_row": "503",
-    "airport_name": "City",
+    "airport_name": "London City Airport",
     "city": "London",
     "country": "United Kingdom",
     "iata": "LCY",
     "icao": "EGLC",
-    "latitude": 51.505278,
+    "latitude": 51.505299,
     "longitude": 0.055278,
     "elevation": 19,
     "utc_offset": 0,

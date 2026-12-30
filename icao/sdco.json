@@ -5,9 +5,9 @@
     "country": "Brazil",
     "iata": "SOD",
     "icao": "SDCO",
-    "latitude": -23.478,
-    "longitude": -47.49,
-    "elevation": 2077,
+    "latitude": -23.478001,
+    "longitude": -47.490002,
+    "elevation": 2083,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

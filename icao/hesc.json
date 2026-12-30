@@ -1,13 +1,13 @@
 {
     "_csv_row": "1135",
-    "airport_name": "St Catherine Intl",
+    "airport_name": "Saint Catherine International Airport",
     "city": "St. Catherine",
     "country": "Egypt",
     "iata": "SKV",
     "icao": "HESC",
-    "latitude": 28.685278,
-    "longitude": 34.0625,
-    "elevation": 4368,
+    "latitude": 28.684292,
+    "longitude": 34.064409,
+    "elevation": 4402,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

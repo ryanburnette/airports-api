@@ -1,13 +1,13 @@
 {
     "_csv_row": "9272",
-    "airport_name": "Bingol",
+    "airport_name": "Bingöl Airport",
     "city": "Bingol",
     "country": "Turkey",
     "iata": "BGG",
     "icao": "LTCU",
-    "latitude": 38.86111,
-    "longitude": 40.5925,
-    "elevation": 3490,
+    "latitude": 38.860131,
+    "longitude": 40.594489,
+    "elevation": 3506,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

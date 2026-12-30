@@ -1,13 +1,13 @@
 {
     "_csv_row": "8689",
-    "airport_name": "Segeletz Airport",
+    "airport_name": "Sonderlandeplatz Segeletz",
     "city": "Segeletz",
     "country": "Germany",
     "iata": "",
     "icao": "EDAI",
-    "latitude": 52.826667,
+    "latitude": 52.826668,
     "longitude": 12.541944,
-    "elevation": 141,
+    "elevation": 140,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

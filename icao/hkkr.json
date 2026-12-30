@@ -1,13 +1,13 @@
 {
     "_csv_row": "8717",
-    "airport_name": "Kericho",
+    "airport_name": "Kericho Airport",
     "city": "Kericho",
     "country": "Kenya",
     "iata": "KEY",
     "icao": "HKKR",
-    "latitude": -0.385,
-    "longitude": 35.245,
-    "elevation": 6453,
+    "latitude": -0.3899,
+    "longitude": 35.242093,
+    "elevation": 6446,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1846",
-    "airport_name": "Angel Albino Corzo",
+    "airport_name": "Angel Albino Corzo International Airport",
     "city": "Tuxtla Gutierrez",
     "country": "Mexico",
     "iata": "TGZ",
     "icao": "MMTG",
-    "latitude": 16.561822,
-    "longitude": -93.026081,
-    "elevation": 1491,
+    "latitude": 16.561611,
+    "longitude": -93.025731,
+    "elevation": 1499,
     "utc_offset": -6,
     "_class": "S",
     "timezone": "America/Mexico_City"

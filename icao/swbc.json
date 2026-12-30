@@ -5,9 +5,9 @@
     "country": "Brazil",
     "iata": "BAZ",
     "icao": "SWBC",
-    "latitude": -0.975,
-    "longitude": -62.923889,
-    "elevation": 500,
+    "latitude": -0.981191,
+    "longitude": -62.918603,
+    "elevation": 112,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

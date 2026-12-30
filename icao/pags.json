@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "GST",
     "icao": "PAGS",
-    "latitude": 58.4253,
-    "longitude": -135.707,
-    "elevation": 34,
+    "latitude": 58.4253006,
+    "longitude": -135.7070007,
+    "elevation": 35,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

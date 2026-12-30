@@ -1,13 +1,13 @@
 {
     "_csv_row": "2097",
-    "airport_name": "Abadan",
+    "airport_name": "Abadan Ayatollah Jami International Airport",
     "city": "Abadan",
     "country": "Iran",
     "iata": "ABD",
     "icao": "OIAA",
-    "latitude": 30.371111,
-    "longitude": 48.228333,
-    "elevation": 19,
+    "latitude": 30.367887,
+    "longitude": 48.230075,
+    "elevation": 10,
     "utc_offset": 3.5,
     "_class": "E",
     "timezone": "Asia/Tehran"

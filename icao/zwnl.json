@@ -1,13 +1,13 @@
 {
     "_csv_row": "9386",
-    "airport_name": "Nalati",
+    "airport_name": "Xinyuan Nalati Airport",
     "city": "Xinyuan",
     "country": "China",
     "iata": "NLT",
     "icao": "ZWNL",
-    "latitude": 43.433056,
-    "longitude": 83.380278,
-    "elevation": 0,
+    "latitude": 43.4318,
+    "longitude": 83.3786,
+    "elevation": 3050,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

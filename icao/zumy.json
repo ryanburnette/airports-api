@@ -1,13 +1,13 @@
 {
     "_csv_row": "6400",
-    "airport_name": "Mianyang Airport",
+    "airport_name": "Mianyang Nanjiao Airport",
     "city": "Mianyang",
     "country": "China",
     "iata": "MIG",
     "icao": "ZUMY",
-    "latitude": 31.4281,
-    "longitude": 104.741,
-    "elevation": 0,
+    "latitude": 31.428101,
+    "longitude": 104.740997,
+    "elevation": 7874,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

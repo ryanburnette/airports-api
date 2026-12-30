@@ -1,11 +1,11 @@
 {
     "_csv_row": "3125",
-    "airport_name": "Tribhuvan Intl",
+    "airport_name": "Tribhuvan International Airport",
     "city": "Kathmandu",
     "country": "Nepal",
     "iata": "KTM",
     "icao": "VNKT",
-    "latitude": 27.696583,
+    "latitude": 27.6966,
     "longitude": 85.3591,
     "elevation": 4390,
     "utc_offset": 5.75,

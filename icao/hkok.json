@@ -1,13 +1,13 @@
 {
     "_csv_row": "9057",
-    "airport_name": "Olkiombo Airstrip",
+    "airport_name": "Mara-Olkiombo Airport",
     "city": "Masai Mara",
     "country": "Kenya",
-    "iata": "",
+    "iata": "OLX",
     "icao": "HKOK",
-    "latitude": -1.409569,
-    "longitude": 35.110788,
-    "elevation": 4997,
+    "latitude": -1.408586,
+    "longitude": 35.110689,
+    "elevation": 5011,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

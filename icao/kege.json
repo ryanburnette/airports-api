@@ -1,13 +1,13 @@
 {
     "_csv_row": "4250",
-    "airport_name": "Eagle Co Rgnl",
+    "airport_name": "Eagle County Regional Airport",
     "city": "Vail",
     "country": "United States",
     "iata": "EGE",
     "icao": "KEGE",
-    "latitude": 39.642556,
-    "longitude": -106.917694,
-    "elevation": 6540,
+    "latitude": 39.64260101,
+    "longitude": -106.9179993,
+    "elevation": 6548,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "7948",
-    "airport_name": "Keekorok",
+    "airport_name": "Keekorok Airport",
     "city": "Keekorok",
     "country": "Kenya",
-    "iata": "",
+    "iata": "KEU",
     "icao": "HKKE",
-    "latitude": -1.586418,
-    "longitude": 35.259036,
-    "elevation": 5536,
+    "latitude": -1.586345,
+    "longitude": 35.257455,
+    "elevation": 5800,
     "utc_offset": 3,
     "_class": "N",
     "timezone": "Africa/Nairobi"

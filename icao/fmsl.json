@@ -1,13 +1,13 @@
 {
     "_csv_row": "8722",
-    "airport_name": "Bekily",
+    "airport_name": "Bekily Airport",
     "city": "Bekily",
     "country": "Madagascar",
     "iata": "OVA",
     "icao": "FMSL",
-    "latitude": -24.236111,
-    "longitude": 45.305,
-    "elevation": 1259,
+    "latitude": -24.235694754699995,
+    "longitude": 45.3045272827,
+    "elevation": 1270,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Indian/Antananarivo"

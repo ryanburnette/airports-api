@@ -1,13 +1,13 @@
 {
     "_csv_row": "1681",
-    "airport_name": "Guvercinlik",
+    "airport_name": "Güvercinlik Airport",
     "city": "Ankara",
     "country": "Turkey",
     "iata": "",
     "icao": "LTAB",
-    "latitude": 39.93495,
-    "longitude": 32.740775,
-    "elevation": 2694,
+    "latitude": 39.935001,
+    "longitude": 32.740799,
+    "elevation": 2687,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

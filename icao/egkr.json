@@ -5,9 +5,9 @@
     "country": "United Kingdom",
     "iata": "KRH",
     "icao": "EGKR",
-    "latitude": 51.213612,
-    "longitude": -0.13861,
-    "elevation": 221,
+    "latitude": 51.2136,
+    "longitude": -0.138611,
+    "elevation": 222,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Europe/London"

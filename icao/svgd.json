@@ -1,13 +1,13 @@
 {
     "_csv_row": "2839",
-    "airport_name": "Guasdualito",
+    "airport_name": "Guasdualito Airport",
     "city": "Guasdualito",
     "country": "Venezuela",
-    "iata": "",
+    "iata": "GDO",
     "icao": "SVGD",
-    "latitude": 7.211081,
-    "longitude": -70.75645,
-    "elevation": 426,
+    "latitude": 7.210834,
+    "longitude": -70.756386,
+    "elevation": 427,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

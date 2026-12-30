@@ -1,13 +1,13 @@
 {
     "_csv_row": "8980",
-    "airport_name": "Chinchilla",
+    "airport_name": "Chinchilla Airport",
     "city": "Chinchilla",
     "country": "Australia",
     "iata": "CCL",
     "icao": "YCCA",
-    "latitude": -26.769444,
-    "longitude": 150.616667,
-    "elevation": 1030,
+    "latitude": -26.771947,
+    "longitude": 150.617571,
+    "elevation": 1028,
     "utc_offset": 10,
     "_class": "O",
     "timezone": "Australia/Brisbane"

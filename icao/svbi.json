@@ -1,13 +1,13 @@
 {
     "_csv_row": "2822",
-    "airport_name": "Barinas",
+    "airport_name": "Barinas Airport",
     "city": "Barinas",
     "country": "Venezuela",
     "iata": "BNS",
     "icao": "SVBI",
-    "latitude": 8.619575,
-    "longitude": -70.220825,
-    "elevation": 666,
+    "latitude": 8.615,
+    "longitude": -70.214167,
+    "elevation": 615,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

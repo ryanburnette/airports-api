@@ -1,13 +1,13 @@
 {
     "_csv_row": "7868",
-    "airport_name": "Camp Bastion ",
+    "airport_name": "Camp Shorabak Airfield",
     "city": "Camp Bastion",
     "country": "Afghanistan",
-    "iata": "",
+    "iata": "OAZ",
     "icao": "OAZI",
-    "latitude": 31.865556,
-    "longitude": 64.195278,
-    "elevation": 2808,
+    "latitude": 31.848735,
+    "longitude": 64.223175,
+    "elevation": 2943,
     "utc_offset": 4.5,
     "_class": "N",
     "timezone": "Asia/Kabul"

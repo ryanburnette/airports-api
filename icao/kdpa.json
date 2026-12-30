@@ -1,13 +1,13 @@
 {
     "_csv_row": "3699",
-    "airport_name": "Dupage",
+    "airport_name": "Dupage Airport",
     "city": "West Chicago",
     "country": "United States",
     "iata": "DPA",
     "icao": "KDPA",
-    "latitude": 41.907778,
-    "longitude": -88.248611,
-    "elevation": 758,
+    "latitude": 41.90779877,
+    "longitude": -88.24859619,
+    "elevation": 759,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

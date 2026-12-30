@@ -1,13 +1,13 @@
 {
     "_csv_row": "8116",
-    "airport_name": "Burg Airport",
+    "airport_name": "Burg Airfield",
     "city": "Burg",
     "country": "Germany",
     "iata": "",
     "icao": "EDBG",
-    "latitude": 52.2417,
-    "longitude": 11.8561,
-    "elevation": 174,
+    "latitude": 52.241772,
+    "longitude": 11.85619,
+    "elevation": 173,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

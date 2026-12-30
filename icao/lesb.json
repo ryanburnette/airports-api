@@ -1,13 +1,13 @@
 {
     "_csv_row": "1239",
-    "airport_name": "Son Bonet",
+    "airport_name": "Son Bonet Airfield",
     "city": "Son Bonet",
     "country": "Spain",
     "iata": "",
     "icao": "LESB",
-    "latitude": 39.598889,
-    "longitude": 2.702778,
-    "elevation": 135,
+    "latitude": 39.5989,
+    "longitude": 2.70278,
+    "elevation": 153,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

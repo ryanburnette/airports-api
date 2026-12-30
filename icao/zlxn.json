@@ -1,13 +1,13 @@
 {
     "_csv_row": "6366",
-    "airport_name": "Xining Caojiabu Airport",
+    "airport_name": "Xining Caojiabao International Airport",
     "city": "Xining",
     "country": "China",
     "iata": "XNN",
     "icao": "ZLXN",
-    "latitude": 36.5275,
-    "longitude": 102.043,
-    "elevation": 0,
+    "latitude": 36.52775,
+    "longitude": 102.040215,
+    "elevation": 7119,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

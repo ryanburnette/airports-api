@@ -1,11 +1,11 @@
 {
     "_csv_row": "1656",
-    "airport_name": "Oradea",
+    "airport_name": "Oradea International Airport",
     "city": "Oradea",
     "country": "Romania",
     "iata": "OMR",
     "icao": "LROD",
-    "latitude": 47.025278,
+    "latitude": 47.025299,
     "longitude": 21.9025,
     "elevation": 465,
     "utc_offset": 2,

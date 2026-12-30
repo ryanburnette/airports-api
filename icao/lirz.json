@@ -1,13 +1,13 @@
 {
     "_csv_row": "1567",
-    "airport_name": "Perugia",
+    "airport_name": "Perugia San Francesco d'Assisi – Umbria International Airport",
     "city": "Perugia",
     "country": "Italy",
     "iata": "PEG",
     "icao": "LIRZ",
-    "latitude": 43.095906,
-    "longitude": 12.513222,
-    "elevation": 693,
+    "latitude": 43.095901,
+    "longitude": 12.5132,
+    "elevation": 697,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

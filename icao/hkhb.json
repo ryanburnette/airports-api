@@ -1,13 +1,13 @@
 {
     "_csv_row": "8714",
-    "airport_name": "Homa Bay",
+    "airport_name": "Homa Bay Airport",
     "city": "Homa Bay",
     "country": "Kenya",
     "iata": "",
     "icao": "HKHB",
-    "latitude": -0.591668,
-    "longitude": 34.48,
-    "elevation": 4231,
+    "latitude": -0.587322,
+    "longitude": 34.476467,
+    "elevation": 4280,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

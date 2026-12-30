@@ -5,9 +5,9 @@
     "country": "Brazil",
     "iata": "GNM",
     "icao": "SNGI",
-    "latitude": -14.216667,
-    "longitude": -42.783333,
-    "elevation": 500,
+    "latitude": -14.2082,
+    "longitude": -42.746101,
+    "elevation": 1815,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

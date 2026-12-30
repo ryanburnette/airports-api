@@ -1,11 +1,11 @@
 {
     "_csv_row": "2440",
-    "airport_name": "Rosario",
+    "airport_name": "Rosario Islas Malvinas International Airport",
     "city": "Rosario",
     "country": "Argentina",
     "iata": "ROS",
     "icao": "SAAR",
-    "latitude": -32.903611,
+    "latitude": -32.9036,
     "longitude": -60.785,
     "elevation": 85,
     "utc_offset": -3,

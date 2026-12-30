@@ -1,13 +1,13 @@
 {
     "_csv_row": "3757",
-    "airport_name": "Randolph Afb",
+    "airport_name": "Randolph Air Force Base",
     "city": "San Antonio",
     "country": "United States",
     "iata": "RND",
     "icao": "KRND",
-    "latitude": 29.529675,
+    "latitude": 29.529699,
     "longitude": -98.2789,
-    "elevation": 762,
+    "elevation": 761,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "9008",
-    "airport_name": "Reichenbach",
+    "airport_name": "Reichenbach Air Base",
     "city": "Reichenbach im Kandertal",
     "country": "Switzerland",
     "iata": "",
     "icao": "LSGR",
-    "latitude": 46.61298,
-    "longitude": 7.67773,
-    "elevation": 2300,
+    "latitude": 46.613602,
+    "longitude": 7.67778,
+    "elevation": 2385,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Zurich"

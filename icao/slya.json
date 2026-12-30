@@ -1,13 +1,13 @@
 {
     "_csv_row": "2772",
-    "airport_name": "Yacuiba",
+    "airport_name": "Yacuiba Airport",
     "city": "Yacuiba",
     "country": "Bolivia",
     "iata": "BYC",
     "icao": "SLYA",
-    "latitude": -21.960925,
-    "longitude": -63.651669,
-    "elevation": 2116,
+    "latitude": -21.960899353027344,
+    "longitude": -63.65169906616211,
+    "elevation": 2112,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/La_Paz"

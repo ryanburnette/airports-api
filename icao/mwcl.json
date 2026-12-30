@@ -1,13 +1,13 @@
 {
     "_csv_row": "4314",
-    "airport_name": "Edward Bodden Airfield",
+    "airport_name": "Edward Bodden Little Cayman Airfield",
     "city": "Little Cayman",
     "country": "Cayman Islands",
     "iata": "LYB",
     "icao": "MWCL",
-    "latitude": 19.6591666667,
-    "longitude": -80.09083333,
-    "elevation": 1,
+    "latitude": 19.660161,
+    "longitude": -80.088826,
+    "elevation": 3,
     "utc_offset": -5,
     "_class": "U",
     "timezone": "America/Cayman"

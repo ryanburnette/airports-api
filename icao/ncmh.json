@@ -5,9 +5,9 @@
     "country": "Cook Islands",
     "iata": "MHX",
     "icao": "NCMH",
-    "latitude": -10.3767,
-    "longitude": -161.002,
-    "elevation": 0,
+    "latitude": -10.38091,
+    "longitude": -160.999424,
+    "elevation": 11,
     "utc_offset": -10,
     "_class": "U",
     "timezone": "Pacific/Rarotonga"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4315",
-    "airport_name": "Bodrum - Milas",
+    "airport_name": "Milas Bodrum International Airport",
     "city": "Bodrum",
     "country": "Turkey",
     "iata": "BJV",
     "icao": "LTFE",
-    "latitude": 37.249,
-    "longitude": 27.667,
-    "elevation": 19,
+    "latitude": 37.249314,
+    "longitude": 27.66401,
+    "elevation": 21,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

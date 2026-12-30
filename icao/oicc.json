@@ -1,13 +1,13 @@
 {
     "_csv_row": "2114",
-    "airport_name": "Shahid Ashrafi Esfahani",
+    "airport_name": "Shahid Ashrafi Esfahani Airport",
     "city": "Bakhtaran",
     "country": "Iran",
     "iata": "KSH",
     "icao": "OICC",
-    "latitude": 34.345853,
-    "longitude": 47.158128,
-    "elevation": 4301,
+    "latitude": 34.3459014893,
+    "longitude": 47.1581001282,
+    "elevation": 4307,
     "utc_offset": 3.5,
     "_class": "E",
     "timezone": "Asia/Tehran"

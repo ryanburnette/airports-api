@@ -1,13 +1,13 @@
 {
     "_csv_row": "8619",
-    "airport_name": "Notsch Im Gailtal Airport",
+    "airport_name": "Nötsch im Gailtal Airfield",
     "city": "Notsch Im Gailtal",
     "country": "Austria",
     "iata": "",
     "icao": "LOKN",
-    "latitude": 46.580833,
-    "longitude": 13.629167,
-    "elevation": 1810,
+    "latitude": 46.5811,
+    "longitude": 13.6292,
+    "elevation": 1801,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

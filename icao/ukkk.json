@@ -1,13 +1,13 @@
 {
     "_csv_row": "2944",
-    "airport_name": "Zhuliany Intl",
+    "airport_name": "Igor Sikorsky Kyiv International Airport (Zhuliany)",
     "city": "Kiev",
     "country": "Ukraine",
     "iata": "IEV",
     "icao": "UKKK",
-    "latitude": 50.401694,
-    "longitude": 30.449697,
-    "elevation": 586,
+    "latitude": 50.40194,
+    "longitude": 30.45194,
+    "elevation": 587,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Kiev"

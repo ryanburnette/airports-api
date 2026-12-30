@@ -1,11 +1,11 @@
 {
     "_csv_row": "548",
-    "airport_name": "Stansted",
+    "airport_name": "London Stansted Airport",
     "city": "London",
     "country": "United Kingdom",
     "iata": "STN",
     "icao": "EGSS",
-    "latitude": 51.885,
+    "latitude": 51.884998,
     "longitude": 0.235,
     "elevation": 348,
     "utc_offset": 0,

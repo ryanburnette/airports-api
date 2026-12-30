@@ -1,13 +1,13 @@
 {
     "_csv_row": "2636",
-    "airport_name": "Major Brigadeiro Trompowsky",
+    "airport_name": "Major Brigadeiro Trompowsky Airport",
     "city": "Varginha",
     "country": "Brazil",
     "iata": "VAG",
     "icao": "SBVG",
-    "latitude": -21.590067,
-    "longitude": -45.473342,
-    "elevation": 3028,
+    "latitude": -21.591375,
+    "longitude": -45.474116,
+    "elevation": 3025,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

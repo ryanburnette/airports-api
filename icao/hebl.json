@@ -1,13 +1,13 @@
 {
     "_csv_row": "1127",
-    "airport_name": "Abu Simbel",
+    "airport_name": "Abu Simbel Airport",
     "city": "Abu Simbel",
     "country": "Egypt",
     "iata": "ABS",
     "icao": "HEBL",
-    "latitude": 22.375953,
-    "longitude": 31.611722,
-    "elevation": 616,
+    "latitude": 22.375924,
+    "longitude": 31.611734,
+    "elevation": 614,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4197",
-    "airport_name": "Marsa Alam Intl",
+    "airport_name": "Marsa Alam International Airport",
     "city": "Marsa Alam",
     "country": "Egypt",
     "iata": "RMF",
     "icao": "HEMA",
-    "latitude": 25.557111,
-    "longitude": 34.583711,
-    "elevation": 251,
+    "latitude": 25.555548,
+    "longitude": 34.59245,
+    "elevation": 213,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

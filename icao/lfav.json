@@ -1,13 +1,13 @@
 {
     "_csv_row": "1260",
-    "airport_name": "Denain",
+    "airport_name": "Valenciennes-Denain Airfield",
     "city": "Valenciennes",
     "country": "France",
     "iata": "",
     "icao": "LFAV",
-    "latitude": 50.325808,
-    "longitude": 3.461264,
-    "elevation": 177,
+    "latitude": 50.327823,
+    "longitude": 3.461061,
+    "elevation": 165,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Paris"

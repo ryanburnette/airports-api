@@ -1,13 +1,13 @@
 {
     "_csv_row": "3440",
-    "airport_name": "Ponca City Rgnl",
+    "airport_name": "Ponca City Regional Airport",
     "city": "Ponca City",
     "country": "United States",
     "iata": "PNC",
     "icao": "KPNC",
-    "latitude": 36.731958,
-    "longitude": -97.099781,
-    "elevation": 1007,
+    "latitude": 36.73199844,
+    "longitude": -97.09980011,
+    "elevation": 1008,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

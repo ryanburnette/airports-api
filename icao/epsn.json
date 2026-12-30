@@ -1,13 +1,13 @@
 {
     "_csv_row": "678",
-    "airport_name": "Swidwin",
+    "airport_name": "Swidwin Military Air Base",
     "city": "Shapaja",
     "country": "Poland",
     "iata": "",
     "icao": "EPSN",
-    "latitude": 53.790639,
-    "longitude": 15.82625,
-    "elevation": 385,
+    "latitude": 53.7906,
+    "longitude": 15.8263,
+    "elevation": 394,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Warsaw"

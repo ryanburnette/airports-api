@@ -5,9 +5,9 @@
     "country": "Norway",
     "iata": "HFT",
     "icao": "ENHF",
-    "latitude": 70.679722,
-    "longitude": 23.668889,
-    "elevation": 799,
+    "latitude": 70.679703,
+    "longitude": 23.6686,
+    "elevation": 266,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Oslo"

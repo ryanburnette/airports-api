@@ -1,13 +1,13 @@
 {
     "_csv_row": "7325",
-    "airport_name": "Albina Airstrip",
+    "airport_name": "Albina Airport",
     "city": "Albina",
     "country": "Suriname",
     "iata": "ABN",
     "icao": "SMBN",
-    "latitude": 5.516667,
-    "longitude": -54.05,
-    "elevation": 10,
+    "latitude": 5.51272,
+    "longitude": -54.050098,
+    "elevation": 19,
     "utc_offset": -3,
     "_class": "U",
     "timezone": "America/Paramaribo"

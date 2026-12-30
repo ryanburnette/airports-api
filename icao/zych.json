@@ -1,13 +1,13 @@
 {
     "_csv_row": "8974",
-    "airport_name": "Changhai",
+    "airport_name": "Changhai Dachangshandao Airport",
     "city": "Changhai",
     "country": "China",
     "iata": "CNI",
     "icao": "ZYCH",
-    "latitude": 39.266389,
-    "longitude": 122.666944,
-    "elevation": 1,
+    "latitude": 39.266441,
+    "longitude": 122.66696,
+    "elevation": 80,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Chongqing"

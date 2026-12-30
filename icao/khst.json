@@ -1,13 +1,13 @@
 {
     "_csv_row": "3798",
-    "airport_name": "Homestead Arb",
+    "airport_name": "Homestead Air Reserve Base",
     "city": "Homestead",
     "country": "United States",
     "iata": "HST",
     "icao": "KHST",
-    "latitude": 25.48855,
-    "longitude": -80.383567,
-    "elevation": 6,
+    "latitude": 25.4886,
+    "longitude": -80.383598,
+    "elevation": 5,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

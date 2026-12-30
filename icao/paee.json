@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "EEK",
     "icao": "PAEE",
-    "latitude": 60.213611,
-    "longitude": -162.043889,
-    "elevation": 15,
+    "latitude": 60.213173,
+    "longitude": -162.044048,
+    "elevation": 12,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

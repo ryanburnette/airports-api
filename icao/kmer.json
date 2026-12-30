@@ -1,13 +1,13 @@
 {
     "_csv_row": "3683",
-    "airport_name": "Castle",
+    "airport_name": "Castle Airport",
     "city": "Merced",
     "country": "United States",
     "iata": "MER",
     "icao": "KMER",
-    "latitude": 37.380481,
-    "longitude": -120.568189,
-    "elevation": 189,
+    "latitude": 37.38050079,
+    "longitude": -120.5680008,
+    "elevation": 191,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "6967",
-    "airport_name": "Niau",
+    "airport_name": "Naiu Airport",
     "city": "Niau",
     "country": "French Polynesia",
     "iata": "NIU",
     "icao": "NTKN",
-    "latitude": -16.119037,
-    "longitude": -146.368406,
-    "elevation": 49,
+    "latitude": -16.119296,
+    "longitude": -146.368768,
+    "elevation": 50,
     "utc_offset": -10,
     "_class": "U",
     "timezone": "Pacific/Tahiti"

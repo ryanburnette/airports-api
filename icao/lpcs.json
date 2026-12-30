@@ -1,13 +1,13 @@
 {
     "_csv_row": "1622",
-    "airport_name": "Cascais",
+    "airport_name": "Cascais Airport",
     "city": "Cascais",
     "country": "Portugal",
-    "iata": "",
+    "iata": "CAT",
     "icao": "LPCS",
-    "latitude": 38.725025,
-    "longitude": -9.355231,
-    "elevation": 326,
+    "latitude": 38.724998,
+    "longitude": -9.35523,
+    "elevation": 325,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Europe/Lisbon"

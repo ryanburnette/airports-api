@@ -1,13 +1,13 @@
 {
     "_csv_row": "2864",
-    "airport_name": "San Tome",
+    "airport_name": "San Tomé Airport",
     "city": "San Tome",
     "country": "Venezuela",
     "iata": "SOM",
     "icao": "SVST",
-    "latitude": 8.945147,
-    "longitude": -64.151083,
-    "elevation": 837,
+    "latitude": 8.9451465606689,
+    "longitude": -64.151084899902,
+    "elevation": 861,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

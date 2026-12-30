@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "PIR",
     "icao": "KPIR",
-    "latitude": 44.3827,
-    "longitude": -100.286,
-    "elevation": 1742,
+    "latitude": 44.38270187,
+    "longitude": -100.2860031,
+    "elevation": 1744,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

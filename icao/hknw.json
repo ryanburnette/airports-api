@@ -1,13 +1,13 @@
 {
     "_csv_row": "1147",
-    "airport_name": "Nairobi Wilson",
+    "airport_name": "Nairobi Wilson Airport",
     "city": "Nairobi",
     "country": "Kenya",
     "iata": "WIL",
     "icao": "HKNW",
-    "latitude": -1.321719,
-    "longitude": 36.814833,
-    "elevation": 5546,
+    "latitude": -1.32172,
+    "longitude": 36.8148,
+    "elevation": 5536,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

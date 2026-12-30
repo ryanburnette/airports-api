@@ -5,9 +5,9 @@
     "country": "Canada",
     "iata": "YBY",
     "icao": "CYBF",
-    "latitude": 54.304722,
-    "longitude": -110.741111,
-    "elevation": 1839,
+    "latitude": 54.304199,
+    "longitude": -110.744003,
+    "elevation": 1836,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Edmonton"

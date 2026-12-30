@@ -1,13 +1,13 @@
 {
     "_csv_row": "874",
-    "airport_name": "Welkom",
+    "airport_name": "Welkom Airport",
     "city": "Welkom",
     "country": "South Africa",
     "iata": "WEL",
     "icao": "FAWM",
-    "latitude": -27.998,
-    "longitude": 26.669586,
-    "elevation": 4399,
+    "latitude": -27.996825,
+    "longitude": 26.663334,
+    "elevation": 4421,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Johannesburg"

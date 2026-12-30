@@ -1,13 +1,13 @@
 {
     "_csv_row": "1501",
-    "airport_name": "Bari",
+    "airport_name": "Bari Karol Wojtyła International Airport",
     "city": "Bari",
     "country": "Italy",
     "iata": "BRI",
     "icao": "LIBD",
-    "latitude": 41.138856,
-    "longitude": 16.760594,
-    "elevation": 177,
+    "latitude": 41.138901,
+    "longitude": 16.760599,
+    "elevation": 193,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

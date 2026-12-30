@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "AKP",
     "icao": "PAKP",
-    "latitude": 68.1336,
-    "longitude": -151.743,
-    "elevation": 2103,
+    "latitude": 68.133598,
+    "longitude": -151.742996,
+    "elevation": 2102,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

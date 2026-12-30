@@ -1,11 +1,11 @@
 {
     "_csv_row": "1659",
-    "airport_name": "Satu Mare",
+    "airport_name": "Satu Mare International Airport",
     "city": "Satu Mare",
     "country": "Romania",
     "iata": "SUJ",
     "icao": "LRSM",
-    "latitude": 47.703275,
+    "latitude": 47.7033,
     "longitude": 22.8857,
     "elevation": 405,
     "utc_offset": 2,

@@ -1,11 +1,11 @@
 {
     "_csv_row": "406",
-    "airport_name": "Borkum",
+    "airport_name": "Borkum Airport",
     "city": "Borkum",
     "country": "Germany",
     "iata": "BMK",
     "icao": "EDWR",
-    "latitude": 53.5955,
+    "latitude": 53.59639,
     "longitude": 6.709167,
     "elevation": 3,
     "utc_offset": 1,

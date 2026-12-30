@@ -1,13 +1,13 @@
 {
     "_csv_row": "1250",
-    "airport_name": "Vigo",
+    "airport_name": "Vigo Airport",
     "city": "Vigo",
     "country": "Spain",
     "iata": "VGO",
     "icao": "LEVX",
     "latitude": 42.2318,
-    "longitude": -8.626775,
-    "elevation": 855,
+    "longitude": -8.62677,
+    "elevation": 856,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

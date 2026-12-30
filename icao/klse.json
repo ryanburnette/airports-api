@@ -1,13 +1,13 @@
 {
     "_csv_row": "4044",
-    "airport_name": "La Crosse Municipal",
+    "airport_name": "La Crosse Regional Airport",
     "city": "La Crosse",
     "country": "United States",
     "iata": "LSE",
     "icao": "KLSE",
-    "latitude": 43.878986,
-    "longitude": -91.256711,
-    "elevation": 654,
+    "latitude": 43.879002,
+    "longitude": -91.256699,
+    "elevation": 655,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

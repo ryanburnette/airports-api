@@ -1,11 +1,11 @@
 {
     "_csv_row": "1212",
-    "airport_name": "Alicante",
+    "airport_name": "Alicante-Elche Miguel Hernández Airport",
     "city": "Alicante",
     "country": "Spain",
     "iata": "ALC",
     "icao": "LEAL",
-    "latitude": 38.282169,
+    "latitude": 38.2822,
     "longitude": -0.558156,
     "elevation": 142,
     "utc_offset": 1,

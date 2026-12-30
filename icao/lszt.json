@@ -1,11 +1,11 @@
 {
     "_csv_row": "6824",
-    "airport_name": "Lommis Airport",
+    "airport_name": "Lommis Airfield",
     "city": "Lommis",
     "country": "Switzerland",
     "iata": "",
     "icao": "LSZT",
-    "latitude": 47.5244,
+    "latitude": 47.524399,
     "longitude": 9.00306,
     "elevation": 1539,
     "utc_offset": 1,

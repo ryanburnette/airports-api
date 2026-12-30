@@ -1,13 +1,13 @@
 {
     "_csv_row": "4165",
-    "airport_name": "Flugplatz Merzbrueck",
+    "airport_name": "Aachen-Merzbrück Airport",
     "city": "Aachen",
     "country": "Germany",
     "iata": "AAH",
     "icao": "EDKA",
-    "latitude": 50.823194,
+    "latitude": 50.823055,
     "longitude": 6.186389,
-    "elevation": 570,
+    "elevation": 623,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

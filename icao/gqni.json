@@ -1,13 +1,13 @@
 {
     "_csv_row": "1092",
-    "airport_name": "Nema",
+    "airport_name": "Néma Airport",
     "city": "Nema",
     "country": "Mauritania",
     "iata": "EMN",
     "icao": "GQNI",
     "latitude": 16.622,
-    "longitude": -7.316567,
-    "elevation": 758,
+    "longitude": -7.3166,
+    "elevation": 745,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Africa/Nouakchott"

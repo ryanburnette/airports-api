@@ -1,13 +1,13 @@
 {
     "_csv_row": "1566",
-    "airport_name": "Viterbo",
+    "airport_name": "Viterbo Airport",
     "city": "Viterbo",
     "country": "Italy",
     "iata": "",
     "icao": "LIRV",
-    "latitude": 42.430183,
-    "longitude": 12.064156,
-    "elevation": 990,
+    "latitude": 42.435297,
+    "longitude": 12.061362,
+    "elevation": 992,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

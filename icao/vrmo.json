@@ -1,13 +1,13 @@
 {
     "_csv_row": "8892",
-    "airport_name": "Kooddoo",
+    "airport_name": "Kooddoo Airport",
     "city": "Kooddoo",
     "country": "Maldives",
     "iata": "GKK",
     "icao": "VRMO",
-    "latitude": 0.7308,
-    "longitude": 73.433,
-    "elevation": 10,
+    "latitude": 0.7324,
+    "longitude": 73.4336,
+    "elevation": 29,
     "utc_offset": 5,
     "_class": "U",
     "timezone": "Indian/Maldives"

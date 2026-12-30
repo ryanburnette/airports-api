@@ -1,13 +1,13 @@
 {
     "_csv_row": "6926",
-    "airport_name": "Rimatara",
+    "airport_name": "Rimatara Airport",
     "city": "Rimatara",
     "country": "French Polynesia",
     "iata": "RMT",
     "icao": "NTAM",
-    "latitude": -22.637253,
-    "longitude": -152.805192,
-    "elevation": 56,
+    "latitude": -22.63725,
+    "longitude": -152.8059,
+    "elevation": 60,
     "utc_offset": -10,
     "_class": "U",
     "timezone": ""

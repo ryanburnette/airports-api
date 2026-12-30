@@ -1,13 +1,13 @@
 {
     "_csv_row": "308",
-    "airport_name": "Wevelgem",
+    "airport_name": "Kortrijk-Wevelgem International Airport",
     "city": "Kortrijk-vevelgem",
     "country": "Belgium",
-    "iata": "QKT",
+    "iata": "KJK",
     "icao": "EBKT",
-    "latitude": 50.817222,
-    "longitude": 3.204722,
-    "elevation": 64,
+    "latitude": 50.818878,
+    "longitude": 3.209551,
+    "elevation": 55,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Brussels"

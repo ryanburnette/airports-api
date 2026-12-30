@@ -1,13 +1,13 @@
 {
     "_csv_row": "3052",
-    "airport_name": "Jamshedpur",
+    "airport_name": "Sonari Airport",
     "city": "Jamshedpur",
     "country": "India",
     "iata": "IXW",
     "icao": "VEJS",
-    "latitude": 22.813211,
-    "longitude": 86.168844,
-    "elevation": 505,
+    "latitude": 22.813706,
+    "longitude": 86.168981,
+    "elevation": 475,
     "utc_offset": 5.5,
     "_class": "N",
     "timezone": "Asia/Calcutta"

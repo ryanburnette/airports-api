@@ -1,11 +1,11 @@
 {
     "_csv_row": "5587",
-    "airport_name": "Svolvær Helle Airport",
+    "airport_name": "Svolvær Airport, Helle",
     "city": "Svolvær",
     "country": "Norway",
     "iata": "SVJ",
     "icao": "ENSH",
-    "latitude": 68.2433,
+    "latitude": 68.243301,
     "longitude": 14.6692,
     "elevation": 27,
     "utc_offset": 1,

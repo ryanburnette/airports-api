@@ -1,13 +1,13 @@
 {
     "_csv_row": "2444",
-    "airport_name": "Chamical",
+    "airport_name": "Chamical Airport",
     "city": "Gobernador Gordillo",
     "country": "Argentina",
     "iata": "",
     "icao": "SACT",
-    "latitude": -30.345278,
-    "longitude": -66.29361,
-    "elevation": 1503,
+    "latitude": -30.345303,
+    "longitude": -66.294072,
+    "elevation": 1502,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

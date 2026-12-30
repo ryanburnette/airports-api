@@ -5,9 +5,9 @@
     "country": "Portugal",
     "iata": "CVU",
     "icao": "LPCR",
-    "latitude": 39.6715,
+    "latitude": 39.671501,
     "longitude": -31.1136,
-    "elevation": 0,
+    "elevation": 62,
     "utc_offset": -1,
     "_class": "E",
     "timezone": "Atlantic/Azores"

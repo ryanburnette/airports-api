@@ -1,13 +1,13 @@
 {
     "_csv_row": "2575",
-    "airport_name": "Presidente Castro Pinto",
+    "airport_name": "Presidente Castro Pinto International Airport",
     "city": "Joao Pessoa",
     "country": "Brazil",
     "iata": "JPA",
     "icao": "SBJP",
-    "latitude": -7.148381,
-    "longitude": -34.950681,
-    "elevation": 215,
+    "latitude": -7.148691,
+    "longitude": -34.950554,
+    "elevation": 217,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

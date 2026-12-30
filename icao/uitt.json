@@ -1,13 +1,13 @@
 {
     "_csv_row": "6924",
-    "airport_name": "Ust-Kut",
+    "airport_name": "Ust-Kut Airport",
     "city": "Ust-Kut",
     "country": "Russia",
     "iata": "UKX",
     "icao": "UITT",
-    "latitude": 56.85,
-    "longitude": 105.7167,
-    "elevation": 2033,
+    "latitude": 56.856701,
+    "longitude": 105.730003,
+    "elevation": 2188,
     "utc_offset": 9,
     "_class": "N",
     "timezone": "Asia/Irkutsk"

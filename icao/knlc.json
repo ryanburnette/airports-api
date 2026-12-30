@@ -1,13 +1,13 @@
 {
     "_csv_row": "3516",
-    "airport_name": "Lemoore Nas",
+    "airport_name": "Lemoore Naval Air Station (Reeves Field) Airport",
     "city": "Lemoore",
     "country": "United States",
     "iata": "NLC",
     "icao": "KNLC",
-    "latitude": 36.333012,
-    "longitude": -119.95208,
-    "elevation": 234,
+    "latitude": 36.33300018,
+    "longitude": -119.9520035,
+    "elevation": 232,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

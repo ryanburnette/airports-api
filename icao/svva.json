@@ -1,13 +1,13 @@
 {
     "_csv_row": "2868",
-    "airport_name": "Arturo Michelena Intl",
+    "airport_name": "Arturo Michelena International Airport",
     "city": "Valencia",
     "country": "Venezuela",
     "iata": "VLN",
     "icao": "SVVA",
     "latitude": 10.149733,
-    "longitude": -67.9284,
-    "elevation": 1417,
+    "longitude": -67.928398,
+    "elevation": 1411,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

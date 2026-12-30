@@ -1,13 +1,13 @@
 {
     "_csv_row": "2157",
-    "airport_name": "Shiraz Shahid Dastghaib Intl",
+    "airport_name": "Shiraz Shahid Dastghaib International Airport",
     "city": "Shiraz",
     "country": "Iran",
     "iata": "SYZ",
     "icao": "OISS",
-    "latitude": 29.539242,
-    "longitude": 52.589786,
-    "elevation": 4920,
+    "latitude": 29.5392,
+    "longitude": 52.589802,
+    "elevation": 4927,
     "utc_offset": 3.5,
     "_class": "E",
     "timezone": "Asia/Tehran"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4104",
-    "airport_name": "Koromiko",
+    "airport_name": "Picton Aerodrome",
     "city": "Picton",
     "country": "New Zealand",
     "iata": "PCN",
     "icao": "NZPN",
-    "latitude": -41.348333,
-    "longitude": 173.955278,
-    "elevation": 60,
+    "latitude": -41.346099853516,
+    "longitude": 173.95599365234,
+    "elevation": 161,
     "utc_offset": 12,
     "_class": "Z",
     "timezone": "Pacific/Auckland"

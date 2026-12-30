@@ -1,13 +1,13 @@
 {
     "_csv_row": "4090",
-    "airport_name": "Francisco Bangoy International",
+    "airport_name": "Francisco Bangoy International Airport",
     "city": "Davao",
     "country": "Philippines",
     "iata": "DVO",
     "icao": "RPMD",
-    "latitude": 7.125522,
-    "longitude": 125.645778,
-    "elevation": 59,
+    "latitude": 7.12552,
+    "longitude": 125.646004,
+    "elevation": 96,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Manila"

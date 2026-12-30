@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "OSH",
     "icao": "KOSH",
-    "latitude": 44.024983,
-    "longitude": -88.551336,
-    "elevation": 790,
+    "latitude": 43.98440170288086,
+    "longitude": -88.55699920654297,
+    "elevation": 808,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

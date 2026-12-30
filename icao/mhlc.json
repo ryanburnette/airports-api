@@ -1,13 +1,13 @@
 {
     "_csv_row": "1771",
-    "airport_name": "Goloson Intl",
+    "airport_name": "Golosón International Airport",
     "city": "La Ceiba",
     "country": "Honduras",
     "iata": "LCE",
     "icao": "MHLC",
-    "latitude": 15.742481,
-    "longitude": -86.853036,
-    "elevation": 49,
+    "latitude": 15.7425,
+    "longitude": -86.852997,
+    "elevation": 39,
     "utc_offset": -6,
     "_class": "U",
     "timezone": "America/Tegucigalpa"

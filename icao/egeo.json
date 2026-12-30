@@ -5,9 +5,9 @@
     "country": "United Kingdom",
     "iata": "OBN",
     "icao": "EGEO",
-    "latitude": 56.464,
-    "longitude": -5.4,
-    "elevation": 23,
+    "latitude": 56.463501,
+    "longitude": -5.39967,
+    "elevation": 20,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Europe/London"

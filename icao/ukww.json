@@ -1,13 +1,13 @@
 {
     "_csv_row": "8209",
-    "airport_name": "Vinnitsa",
+    "airport_name": "Vinnytsia/Gavyryshivka International Airport",
     "city": "Vinnitsa",
     "country": "Ukraine",
     "iata": "VIN",
     "icao": "UKWW",
-    "latitude": 49.2433,
-    "longitude": 28.6063,
-    "elevation": 900,
+    "latitude": 49.242531,
+    "longitude": 28.613778,
+    "elevation": 961,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Kiev"

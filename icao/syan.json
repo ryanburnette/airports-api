@@ -5,9 +5,9 @@
     "country": "Guyana",
     "iata": "NAI",
     "icao": "SYAN",
-    "latitude": 3.95,
-    "longitude": -59.133333,
-    "elevation": 10,
+    "latitude": 3.95944,
+    "longitude": -59.124199,
+    "elevation": 301,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/Guyana"

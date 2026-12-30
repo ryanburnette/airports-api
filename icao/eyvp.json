@@ -1,13 +1,13 @@
 {
     "_csv_row": "8948",
-    "airport_name": "Paluknys",
+    "airport_name": "Paluknys Airfield",
     "city": "Paluknys",
     "country": "Lithuania",
     "iata": "",
     "icao": "EYVP",
-    "latitude": 54.483056,
-    "longitude": 24.989722,
-    "elevation": 0,
+    "latitude": 54.479745,
+    "longitude": 24.9898,
+    "elevation": 400,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Vilnius"

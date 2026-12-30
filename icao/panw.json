@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "KNW",
     "icao": "PANW",
-    "latitude": 59.4499,
-    "longitude": -157.328,
-    "elevation": 302,
+    "latitude": 59.451838,
+    "longitude": -157.373829,
+    "elevation": 364,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

@@ -1,11 +1,11 @@
 {
     "_csv_row": "7030",
-    "airport_name": "Inisheer",
+    "airport_name": "Inisheer Aerodrome",
     "city": "Inisheer",
     "country": "Ireland",
     "iata": "INQ",
     "icao": "EIIR",
-    "latitude": 53.0647,
+    "latitude": 53.064701,
     "longitude": -9.5109,
     "elevation": 40,
     "utc_offset": 0,

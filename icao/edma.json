@@ -1,13 +1,13 @@
 {
     "_csv_row": "374",
-    "airport_name": "Augsburg",
+    "airport_name": "Augsburg Airport",
     "city": "Augsburg",
     "country": "Germany",
     "iata": "AGB",
     "icao": "EDMA",
-    "latitude": 48.425158,
-    "longitude": 10.931764,
-    "elevation": 1515,
+    "latitude": 48.425278,
+    "longitude": 10.931667,
+    "elevation": 1516,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

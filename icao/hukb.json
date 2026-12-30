@@ -1,13 +1,13 @@
 {
     "_csv_row": "9475",
-    "airport_name": "Kabale",
+    "airport_name": "Kabale Airport",
     "city": "Kabale",
     "country": "Uganda",
     "iata": "",
     "icao": "HUKB",
-    "latitude": -1.223333,
-    "longitude": 29.96,
-    "elevation": 5850,
+    "latitude": -1.221689,
+    "longitude": 29.956973,
+    "elevation": 6000,
     "utc_offset": 3,
     "_class": "N",
     "timezone": "Africa/Kampala"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "7990",
-    "airport_name": "Caldwell Essex County Airport",
+    "airport_name": "Essex County Airport",
     "city": "Caldwell",
     "country": "United States",
     "iata": "CDW",
     "icao": "KCDW",
-    "latitude": 40.8752222,
-    "longitude": -74.2813611,
-    "elevation": 172,
+    "latitude": 40.875198364300005,
+    "longitude": -74.2814025879,
+    "elevation": 173,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

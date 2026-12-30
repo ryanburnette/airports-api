@@ -1,13 +1,13 @@
 {
     "_csv_row": "7984",
-    "airport_name": "McMinn Co",
+    "airport_name": "McMinn County Airport",
     "city": "Athens",
     "country": "United States",
     "iata": "MMI",
     "icao": "KMMI",
-    "latitude": 35.39919,
-    "longitude": -84.56177,
-    "elevation": 874,
+    "latitude": 35.39730072,
+    "longitude": -84.56259918,
+    "elevation": 875,
     "utc_offset": -5,
     "_class": "N",
     "timezone": "America/New_York"

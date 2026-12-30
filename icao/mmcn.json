@@ -1,13 +1,13 @@
 {
     "_csv_row": "1794",
-    "airport_name": "Ciudad Obregon Intl",
+    "airport_name": "Ciudad Obregón International Airport",
     "city": "Ciudad Obregon",
     "country": "Mexico",
     "iata": "CEN",
     "icao": "MMCN",
-    "latitude": 27.392639,
-    "longitude": -109.833111,
-    "elevation": 205,
+    "latitude": 27.39259910583496,
+    "longitude": -109.83300018310547,
+    "elevation": 243,
     "utc_offset": -7,
     "_class": "S",
     "timezone": "America/Hermosillo"

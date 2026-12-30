@@ -1,13 +1,13 @@
 {
     "_csv_row": "5678",
-    "airport_name": "Combolcha Airport",
+    "airport_name": "Kombolcha Airport",
     "city": "Dessie",
     "country": "Ethiopia",
     "iata": "DSE",
     "icao": "HADC",
-    "latitude": 11.0825,
-    "longitude": 39.7114,
-    "elevation": 6117,
+    "latitude": 11.10975,
+    "longitude": 39.725911,
+    "elevation": 6120,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

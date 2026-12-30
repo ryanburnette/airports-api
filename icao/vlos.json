@@ -1,13 +1,13 @@
 {
     "_csv_row": "4143",
-    "airport_name": "Oudomxay",
+    "airport_name": "Oudomsay Airport",
     "city": "Muang Xay",
     "country": "Laos",
     "iata": "ODY",
     "icao": "VLOS",
-    "latitude": 20.6827,
-    "longitude": 101.994,
-    "elevation": 1380,
+    "latitude": 20.68269920349121,
+    "longitude": 101.99400329589844,
+    "elevation": 1804,
     "utc_offset": 7,
     "_class": "N",
     "timezone": "Asia/Vientiane"

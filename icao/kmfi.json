@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "MFI",
     "icao": "KMFI",
-    "latitude": 44.6368797,
-    "longitude": -90.1893267,
-    "elevation": 1278,
+    "latitude": 44.6369018555,
+    "longitude": -90.18930053710001,
+    "elevation": 1277,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

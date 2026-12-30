@@ -1,13 +1,13 @@
 {
     "_csv_row": "8267",
-    "airport_name": "FOB Shank",
+    "airport_name": "Shank Air Base",
     "city": "Shank",
     "country": "Afghanistan",
-    "iata": "",
+    "iata": "OAA",
     "icao": "OASH",
-    "latitude": 33.921369,
-    "longitude": 69.07813,
-    "elevation": 6614,
+    "latitude": 33.922217,
+    "longitude": 69.07794,
+    "elevation": 6890,
     "utc_offset": 4.5,
     "_class": "N",
     "timezone": "Asia/Kabul"

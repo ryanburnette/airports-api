@@ -1,13 +1,13 @@
 {
     "_csv_row": "6392",
-    "airport_name": "Wenzhou Yongqiang Airport",
+    "airport_name": "Wenzhou Longwan International Airport",
     "city": "Wenzhou",
     "country": "China",
     "iata": "WNZ",
     "icao": "ZSWZ",
-    "latitude": 27.9122,
-    "longitude": 120.852,
-    "elevation": 0,
+    "latitude": 27.910572,
+    "longitude": 120.853465,
+    "elevation": 13,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

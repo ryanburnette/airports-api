@@ -1,13 +1,13 @@
 {
     "_csv_row": "3441",
-    "airport_name": "Hunter Aaf",
+    "airport_name": "Hunter Army Air Field",
     "city": "Hunter Aaf",
     "country": "United States",
     "iata": "SVN",
     "icao": "KSVN",
-    "latitude": 32.01,
-    "longitude": -81.145683,
-    "elevation": 42,
+    "latitude": 32.00999832,
+    "longitude": -81.14569855,
+    "elevation": 41,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

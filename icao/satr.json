@@ -1,13 +1,13 @@
 {
     "_csv_row": "2484",
-    "airport_name": "Reconquista",
+    "airport_name": "Reconquista Airport",
     "city": "Reconquista",
     "country": "Argentina",
-    "iata": "",
+    "iata": "RCQ",
     "icao": "SATR",
     "latitude": -29.210278,
-    "longitude": -59.68,
-    "elevation": 161,
+    "longitude": -59.683333,
+    "elevation": 160,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

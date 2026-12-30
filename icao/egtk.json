@@ -1,11 +1,11 @@
 {
     "_csv_row": "554",
-    "airport_name": "Kidlington",
+    "airport_name": "London Oxford Airport",
     "city": "Oxford",
     "country": "United Kingdom",
     "iata": "OXF",
     "icao": "EGTK",
-    "latitude": 51.836944,
+    "latitude": 51.836899,
     "longitude": -1.32,
     "elevation": 270,
     "utc_offset": 0,

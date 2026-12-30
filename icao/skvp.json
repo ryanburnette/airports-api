@@ -1,13 +1,13 @@
 {
     "_csv_row": "2755",
-    "airport_name": "Alfonso Lopez Pumarejo",
+    "airport_name": "Alfonso López Pumarejo Airport",
     "city": "Valledupar",
     "country": "Colombia",
     "iata": "VUP",
     "icao": "SKVP",
-    "latitude": 10.435042,
-    "longitude": -73.249506,
-    "elevation": 456,
+    "latitude": 10.435,
+    "longitude": -73.2495,
+    "elevation": 483,
     "utc_offset": -5,
     "_class": "U",
     "timezone": "America/Bogota"

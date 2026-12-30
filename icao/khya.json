@@ -1,13 +1,13 @@
 {
     "_csv_row": "4278",
-    "airport_name": "Barnstable Muni Boardman Polando Fld",
+    "airport_name": "Cape Cod Gateway Airport",
     "city": "Barnstable",
     "country": "United States",
     "iata": "HYA",
     "icao": "KHYA",
-    "latitude": 41.669336,
-    "longitude": -70.280356,
-    "elevation": 55,
+    "latitude": 41.6693,
+    "longitude": -70.280403,
+    "elevation": 54,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

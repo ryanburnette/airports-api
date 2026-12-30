@@ -1,13 +1,13 @@
 {
     "_csv_row": "3002",
-    "airport_name": "Bhopal",
+    "airport_name": "Raja Bhoj International Airport",
     "city": "Bhopal",
     "country": "India",
     "iata": "BHO",
     "icao": "VABP",
-    "latitude": 23.287467,
-    "longitude": 77.337375,
-    "elevation": 1719,
+    "latitude": 23.2875,
+    "longitude": 77.337402,
+    "elevation": 1711,
     "utc_offset": 5.5,
     "_class": "N",
     "timezone": "Asia/Calcutta"

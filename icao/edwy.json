@@ -1,13 +1,13 @@
 {
     "_csv_row": "407",
-    "airport_name": "Norderney",
+    "airport_name": "Norderney Airport",
     "city": "Norderney",
     "country": "Germany",
     "iata": "NRD",
     "icao": "EDWY",
-    "latitude": 53.706822,
-    "longitude": 7.230247,
-    "elevation": 6,
+    "latitude": 53.706944,
+    "longitude": 7.23,
+    "elevation": 7,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

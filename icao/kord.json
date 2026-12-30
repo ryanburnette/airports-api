@@ -1,13 +1,13 @@
 {
     "_csv_row": "3830",
-    "airport_name": "Chicago Ohare Intl",
+    "airport_name": "Chicago O'Hare International Airport",
     "city": "Chicago",
     "country": "United States",
     "iata": "ORD",
     "icao": "KORD",
-    "latitude": 41.978603,
-    "longitude": -87.904842,
-    "elevation": 668,
+    "latitude": 41.9786,
+    "longitude": -87.9048,
+    "elevation": 680,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

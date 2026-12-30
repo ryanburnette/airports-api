@@ -1,13 +1,13 @@
 {
     "_csv_row": "3865",
-    "airport_name": "Valdez Pioneer Fld",
+    "airport_name": "Valdez Pioneer Field",
     "city": "Valdez",
     "country": "United States",
     "iata": "VDZ",
     "icao": "PAVD",
-    "latitude": 61.133949,
-    "longitude": -146.248342,
-    "elevation": 118,
+    "latitude": 61.132712,
+    "longitude": -146.246567,
+    "elevation": 121,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

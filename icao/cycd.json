@@ -1,13 +1,13 @@
 {
     "_csv_row": "33",
-    "airport_name": "Nanaimo",
+    "airport_name": "Nanaimo Airport",
     "city": "Nanaimo",
     "country": "Canada",
     "iata": "YCD",
     "icao": "CYCD",
-    "latitude": 49.052333,
-    "longitude": -123.870167,
-    "elevation": 93,
+    "latitude": 49.05497,
+    "longitude": -123.869863,
+    "elevation": 92,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Vancouver"

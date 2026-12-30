@@ -5,9 +5,9 @@
     "country": "Egypt",
     "iata": "AAC",
     "icao": "HEAR",
-    "latitude": 31.073333,
-    "longitude": 33.835833,
-    "elevation": 121,
+    "latitude": 31.055324,
+    "longitude": 33.827964,
+    "elevation": 118,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

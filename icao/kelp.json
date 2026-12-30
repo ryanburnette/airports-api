@@ -1,13 +1,13 @@
 {
     "_csv_row": "3559",
-    "airport_name": "El Paso Intl",
+    "airport_name": "El Paso International Airport",
     "city": "El Paso",
     "country": "United States",
     "iata": "ELP",
     "icao": "KELP",
-    "latitude": 31.80725,
-    "longitude": -106.377583,
-    "elevation": 3958,
+    "latitude": 31.809908,
+    "longitude": -106.375607,
+    "elevation": 3959,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

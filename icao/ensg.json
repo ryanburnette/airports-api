@@ -1,13 +1,13 @@
 {
     "_csv_row": "5586",
-    "airport_name": "Sogndal Airport",
+    "airport_name": "Sogndal Airport, Haukåsen",
     "city": "Sogndal",
     "country": "Norway",
     "iata": "SOG",
     "icao": "ENSG",
-    "latitude": 61.1561,
+    "latitude": 61.156101,
     "longitude": 7.13778,
-    "elevation": 0,
+    "elevation": 1633,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Oslo"

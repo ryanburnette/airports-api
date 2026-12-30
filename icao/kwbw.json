@@ -1,13 +1,13 @@
 {
     "_csv_row": "8625",
-    "airport_name": "Wilkes-Barre Wyoming Valley Airport",
+    "airport_name": "Wilkes Barre Wyoming Valley Airport",
     "city": "Wilkes-Barre",
     "country": "United States",
     "iata": "WBW",
     "icao": "KWBW",
-    "latitude": 41.2973074,
-    "longitude": -75.8522405,
-    "elevation": 543,
+    "latitude": 41.2971992493,
+    "longitude": -75.8511962891,
+    "elevation": 545,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

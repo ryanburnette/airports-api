@@ -1,13 +1,13 @@
 {
     "_csv_row": "7723",
-    "airport_name": "San Nicolo Airport",
+    "airport_name": "Venice-Lido Giovanni Nicelli Airfield",
     "city": "Venice",
     "country": "Italy",
     "iata": "",
     "icao": "LIPV",
-    "latitude": 45.4283,
-    "longitude": 12.3881,
-    "elevation": 13,
+    "latitude": 45.428779,
+    "longitude": 12.388733,
+    "elevation": 15,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

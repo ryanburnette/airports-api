@@ -1,13 +1,13 @@
 {
     "_csv_row": "1852",
-    "airport_name": "Cancun Intl",
+    "airport_name": "Cancún International Airport",
     "city": "Cancun",
     "country": "Mexico",
     "iata": "CUN",
     "icao": "MMUN",
-    "latitude": 21.036528,
-    "longitude": -86.877083,
-    "elevation": 20,
+    "latitude": 21.040817,
+    "longitude": -86.87347,
+    "elevation": 22,
     "utc_offset": -6,
     "_class": "S",
     "timezone": "America/Mexico_City"

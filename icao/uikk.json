@@ -1,13 +1,13 @@
 {
     "_csv_row": "6922",
-    "airport_name": "Kirensk",
+    "airport_name": "Kirensk Airport",
     "city": "Kirensk",
     "country": "Russia",
-    "iata": "",
+    "iata": "KCK",
     "icao": "UIKK",
-    "latitude": 57.7667,
-    "longitude": 108.05,
-    "elevation": 780,
+    "latitude": 57.773,
+    "longitude": 108.064,
+    "elevation": 840,
     "utc_offset": 9,
     "_class": "N",
     "timezone": "Asia/Irkutsk"

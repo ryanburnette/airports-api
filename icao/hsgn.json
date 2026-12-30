@@ -5,9 +5,9 @@
     "country": "Sudan",
     "iata": "EGN",
     "icao": "HSGN",
-    "latitude": 13.4817,
-    "longitude": 22.4672,
-    "elevation": 2650,
+    "latitude": 13.481882,
+    "longitude": 22.467119,
+    "elevation": 2651,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Khartoum"

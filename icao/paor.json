@@ -1,13 +1,13 @@
 {
     "_csv_row": "3568",
-    "airport_name": "Northway",
+    "airport_name": "Northway Airport",
     "city": "Northway",
     "country": "United States",
     "iata": "ORT",
     "icao": "PAOR",
-    "latitude": 62.961334,
-    "longitude": -141.929136,
-    "elevation": 1716,
+    "latitude": 62.9613,
+    "longitude": -141.929001,
+    "elevation": 1715,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

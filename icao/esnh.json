@@ -1,13 +1,13 @@
 {
     "_csv_row": "716",
-    "airport_name": "Hudiksvall",
+    "airport_name": "Hudiksvall Airport",
     "city": "Hudiksvall",
     "country": "Sweden",
     "iata": "HUV",
     "icao": "ESNH",
-    "latitude": 61.768092,
-    "longitude": 17.080719,
-    "elevation": 95,
+    "latitude": 61.768087,
+    "longitude": 17.080715,
+    "elevation": 93,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Stockholm"

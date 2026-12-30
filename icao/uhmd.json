@@ -1,13 +1,13 @@
 {
     "_csv_row": "2929",
-    "airport_name": "Provideniya Bay",
+    "airport_name": "Provideniya Bay Airport",
     "city": "Provideniya Bay",
     "country": "Russia",
     "iata": "PVS",
     "icao": "UHMD",
-    "latitude": 64.378139,
-    "longitude": -173.243306,
-    "elevation": 71,
+    "latitude": 64.378098,
+    "longitude": -173.242996,
+    "elevation": 72,
     "utc_offset": 12,
     "_class": "N",
     "timezone": "Asia/Magadan"

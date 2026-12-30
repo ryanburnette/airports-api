@@ -1,13 +1,13 @@
 {
     "_csv_row": "195",
-    "airport_name": "Gore Bay Manitoulin",
+    "airport_name": "Gore Bay Manitoulin Airport",
     "city": "Gore Bay",
     "country": "Canada",
     "iata": "YZE",
     "icao": "CYZE",
-    "latitude": 45.885277,
-    "longitude": -82.567778,
-    "elevation": 635,
+    "latitude": 45.8853,
+    "longitude": -82.567802,
+    "elevation": 623,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/Toronto"

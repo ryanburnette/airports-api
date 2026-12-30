@@ -5,9 +5,9 @@
     "country": "Japan",
     "iata": "",
     "icao": "RJAN",
-    "latitude": 34.366944,
-    "longitude": 139.268611,
-    "elevation": 133,
+    "latitude": 34.3694,
+    "longitude": 139.268997,
+    "elevation": 92,
     "utc_offset": 9,
     "_class": "N",
     "timezone": "Asia/Tokyo"

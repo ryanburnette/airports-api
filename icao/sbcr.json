@@ -1,13 +1,13 @@
 {
     "_csv_row": "2544",
-    "airport_name": "Corumba Intl",
+    "airport_name": "Corumbá International Airport",
     "city": "Corumba",
     "country": "Brazil",
     "iata": "CMG",
     "icao": "SBCR",
-    "latitude": -19.011931,
-    "longitude": -57.673053,
-    "elevation": 461,
+    "latitude": -19.01193,
+    "longitude": -57.672772,
+    "elevation": 463,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Campo_Grande"

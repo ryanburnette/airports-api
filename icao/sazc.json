@@ -1,13 +1,13 @@
 {
     "_csv_row": "2502",
-    "airport_name": "Coronel Suarez",
+    "airport_name": "Brigadier D.H.E. Ruiz Airport",
     "city": "Colonel Suarez",
     "country": "Argentina",
-    "iata": "",
+    "iata": "CSZ",
     "icao": "SAZC",
-    "latitude": -37.446111,
-    "longitude": -61.889297,
-    "elevation": 768,
+    "latitude": -37.446098,
+    "longitude": -61.889301,
+    "elevation": 767,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

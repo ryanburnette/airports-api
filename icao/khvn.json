@@ -1,13 +1,13 @@
 {
     "_csv_row": "4006",
-    "airport_name": "Tweed-New Haven Airport",
+    "airport_name": "Tweed New Haven Airport",
     "city": "New Haven",
     "country": "United States",
     "iata": "HVN",
     "icao": "KHVN",
-    "latitude": 41.26375,
-    "longitude": -72.886806,
-    "elevation": 14,
+    "latitude": 41.262869,
+    "longitude": -72.887694,
+    "elevation": 12,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

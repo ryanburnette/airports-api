@@ -1,13 +1,13 @@
 {
     "_csv_row": "2453",
-    "airport_name": "Malargue",
+    "airport_name": "Comodoro D.R. Salomón Airport",
     "city": "Malargue",
     "country": "Argentina",
     "iata": "LGS",
     "icao": "SAMM",
-    "latitude": -35.493597,
-    "longitude": -69.574267,
-    "elevation": 4683,
+    "latitude": -35.493599,
+    "longitude": -69.574303,
+    "elevation": 4685,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

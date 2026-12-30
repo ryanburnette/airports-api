@@ -1,13 +1,13 @@
 {
     "_csv_row": "6955",
-    "airport_name": "Wuhai",
+    "airport_name": "Wuhai Airport",
     "city": "Wuhai",
     "country": "China",
     "iata": "WUA",
     "icao": "ZBUH",
-    "latitude": 39.794444,
-    "longitude": 106.799444,
-    "elevation": 0,
+    "latitude": 39.7934,
+    "longitude": 106.7993,
+    "elevation": 3650,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

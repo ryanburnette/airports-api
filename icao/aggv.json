@@ -6,8 +6,8 @@
     "iata": "VAO",
     "icao": "AGGV",
     "latitude": -7.58556,
-    "longitude": 158.731,
-    "elevation": 0,
+    "longitude": 158.731003,
+    "elevation": 20,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Guadalcanal"

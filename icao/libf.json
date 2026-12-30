@@ -1,13 +1,13 @@
 {
     "_csv_row": "1502",
-    "airport_name": "Gino Lisa",
+    "airport_name": "Foggia Gino Lisa Airport",
     "city": "Foggia",
     "country": "Italy",
     "iata": "FOG",
     "icao": "LIBF",
-    "latitude": 41.432917,
-    "longitude": 15.535028,
-    "elevation": 266,
+    "latitude": 41.433596,
+    "longitude": 15.534566,
+    "elevation": 265,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

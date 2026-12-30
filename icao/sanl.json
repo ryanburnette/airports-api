@@ -1,13 +1,13 @@
 {
     "_csv_row": "2458",
-    "airport_name": "La Rioja",
+    "airport_name": "Capitan V A Almonacid Airport",
     "city": "La Rioja",
     "country": "Argentina",
     "iata": "IRJ",
     "icao": "SANL",
-    "latitude": -29.381636,
-    "longitude": -66.795839,
-    "elevation": 1436,
+    "latitude": -29.381599,
+    "longitude": -66.795799,
+    "elevation": 1437,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

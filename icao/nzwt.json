@@ -5,9 +5,9 @@
     "country": "New Zealand",
     "iata": "WTZ",
     "icao": "NZWT",
-    "latitude": -36.835833,
-    "longitude": 175.700278,
-    "elevation": 500,
+    "latitude": -36.828731,
+    "longitude": 175.682802,
+    "elevation": 10,
     "utc_offset": 12,
     "_class": "U",
     "timezone": "Pacific/Auckland"

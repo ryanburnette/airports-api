@@ -1,13 +1,13 @@
 {
     "_csv_row": "1893",
-    "airport_name": "Ilopango Intl",
+    "airport_name": "Ilopango International Airport",
     "city": "San Salvador",
     "country": "El Salvador",
-    "iata": "",
+    "iata": "ILS",
     "icao": "MSSS",
-    "latitude": 13.699492,
-    "longitude": -89.119861,
-    "elevation": 2021,
+    "latitude": 13.6995,
+    "longitude": -89.119904,
+    "elevation": 2027,
     "utc_offset": -6,
     "_class": "U",
     "timezone": "America/El_Salvador"

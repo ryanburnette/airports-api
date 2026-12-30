@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "DRB",
     "icao": "YDBY",
-    "latitude": -17.39,
-    "longitude": 123.68,
-    "elevation": 26,
+    "latitude": -17.37193,
+    "longitude": 123.66221,
+    "elevation": 24,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Australia/Perth"

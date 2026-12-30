@@ -1,13 +1,13 @@
 {
     "_csv_row": "7003",
-    "airport_name": "Barataevka",
+    "airport_name": "Ulyanovsk Baratayevka Airport",
     "city": "Ulyanovsk",
     "country": "Russia",
     "iata": "ULV",
     "icao": "UWLL",
-    "latitude": 54.268299,
-    "longitude": 48.2267,
-    "elevation": 463,
+    "latitude": 54.27016,
+    "longitude": 48.225569,
+    "elevation": 449,
     "utc_offset": 4,
     "_class": "N",
     "timezone": "Europe/Moscow"

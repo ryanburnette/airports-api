@@ -1,13 +1,13 @@
 {
     "_csv_row": "3794",
-    "airport_name": "King Salmon",
+    "airport_name": "King Salmon Airport",
     "city": "King Salmon",
     "country": "United States",
     "iata": "AKN",
     "icao": "PAKN",
-    "latitude": 58.676778,
-    "longitude": -156.649278,
-    "elevation": 68,
+    "latitude": 58.677845,
+    "longitude": -156.651965,
+    "elevation": 73,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

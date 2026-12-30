@@ -1,13 +1,13 @@
 {
     "_csv_row": "2498",
-    "airport_name": "San Julian",
+    "airport_name": "Capitan D Daniel Vazquez Airport",
     "city": "San Julian",
     "country": "Argentina",
     "iata": "ULA",
     "icao": "SAWJ",
-    "latitude": -49.306775,
-    "longitude": -67.802589,
-    "elevation": 190,
+    "latitude": -49.306816,
+    "longitude": -67.802596,
+    "elevation": 203,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4352",
-    "airport_name": "Alykel",
+    "airport_name": "Alykel International Airport",
     "city": "Norilsk",
     "country": "Russia",
     "iata": "NSK",
     "icao": "UOOO",
-    "latitude": 69.311053,
-    "longitude": 87.332183,
-    "elevation": 595,
+    "latitude": 69.307951,
+    "longitude": 87.325906,
+    "elevation": 574,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Krasnoyarsk"

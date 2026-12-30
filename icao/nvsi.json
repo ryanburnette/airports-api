@@ -5,9 +5,9 @@
     "country": "Vanuatu",
     "iata": "PBJ",
     "icao": "NVSI",
-    "latitude": -16.439,
-    "longitude": 168.257,
-    "elevation": 0,
+    "latitude": -16.431955,
+    "longitude": 168.235511,
+    "elevation": 69,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Efate"

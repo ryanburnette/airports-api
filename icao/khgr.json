@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "HGR",
     "icao": "KHGR",
-    "latitude": 39.7079,
-    "longitude": -77.7295,
-    "elevation": 704,
+    "latitude": 39.708771,
+    "longitude": -77.728014,
+    "elevation": 703,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

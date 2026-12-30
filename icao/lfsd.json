@@ -1,11 +1,11 @@
 {
     "_csv_row": "1425",
-    "airport_name": "Longvic",
+    "airport_name": "Dijon Longvic airport",
     "city": "Dijon",
     "country": "France",
     "iata": "DIJ",
     "icao": "LFSD",
-    "latitude": 47.26889,
+    "latitude": 47.268902,
     "longitude": 5.09,
     "elevation": 726,
     "utc_offset": 1,

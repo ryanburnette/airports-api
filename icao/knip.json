@@ -1,13 +1,13 @@
 {
     "_csv_row": "3703",
-    "airport_name": "Jacksonville Nas",
+    "airport_name": "Jacksonville Naval Air Station (Towers Field)",
     "city": "Jacksonville",
     "country": "United States",
     "iata": "NIP",
     "icao": "KNIP",
-    "latitude": 30.235834,
-    "longitude": -81.680556,
-    "elevation": 22,
+    "latitude": 30.2358,
+    "longitude": -81.680603,
+    "elevation": 21,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

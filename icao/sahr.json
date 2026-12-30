@@ -1,13 +1,13 @@
 {
     "_csv_row": "2451",
-    "airport_name": "General Roca",
+    "airport_name": "Dr. Arturo H. Illia Airport",
     "city": "Fuerte Gral Roca",
     "country": "Argentina",
-    "iata": "",
+    "iata": "GNR",
     "icao": "SAHR",
-    "latitude": -39.000672,
-    "longitude": -67.620514,
-    "elevation": 853,
+    "latitude": -39.000702,
+    "longitude": -67.620499,
+    "elevation": 852,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3812",
-    "airport_name": "Lakehurst Naes",
+    "airport_name": "Lakehurst Maxfield Field Airport",
     "city": "Lakehurst",
     "country": "United States",
     "iata": "NEL",
     "icao": "KNEL",
-    "latitude": 40.033333,
-    "longitude": -74.353333,
-    "elevation": 103,
+    "latitude": 40.03329849,
+    "longitude": -74.353302,
+    "elevation": 101,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

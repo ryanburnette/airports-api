@@ -1,13 +1,13 @@
 {
     "_csv_row": "2866",
-    "airport_name": "Tucupita",
+    "airport_name": "Tucupita Airport",
     "city": "Tucupita",
     "country": "Venezuela",
     "iata": "TUV",
     "icao": "SVTC",
     "latitude": 9.088994,
-    "longitude": -62.094175,
-    "elevation": 105,
+    "longitude": -62.094173,
+    "elevation": 16,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "8715",
-    "airport_name": "Isiolo",
+    "airport_name": "Isiolo Airport",
     "city": "Isiolo",
     "country": "Kenya",
     "iata": "",
     "icao": "HKIS",
-    "latitude": 0.34361,
-    "longitude": 37.587778,
-    "elevation": 3688,
+    "latitude": 0.338171,
+    "longitude": 37.591694,
+    "elevation": 3495,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

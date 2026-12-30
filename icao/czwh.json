@@ -5,9 +5,9 @@
     "country": "Canada",
     "iata": "XLB",
     "icao": "CZWH",
-    "latitude": 58.614167,
-    "longitude": -101.468889,
-    "elevation": 1212,
+    "latitude": 58.614279,
+    "longitude": -101.468954,
+    "elevation": 1211,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Winnipeg"

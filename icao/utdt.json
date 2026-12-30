@@ -1,13 +1,13 @@
 {
     "_csv_row": "7472",
-    "airport_name": "Qurghonteppa International Airport",
+    "airport_name": "Bokhtar International Airport",
     "city": "Kurgan Tyube",
     "country": "Tajikistan",
-    "iata": "",
+    "iata": "KQT",
     "icao": "UTDT",
-    "latitude": 37.862222,
-    "longitude": 68.862778,
-    "elevation": 5000,
+    "latitude": 37.866315,
+    "longitude": 68.864475,
+    "elevation": 1473,
     "utc_offset": 5,
     "_class": "U",
     "timezone": "Asia/Dushanbe"

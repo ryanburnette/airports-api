@@ -1,13 +1,13 @@
 {
     "_csv_row": "324",
-    "airport_name": "Halle Oppin",
+    "airport_name": "Halle-Oppin Airfield",
     "city": "Halle",
     "country": "Germany",
     "iata": "",
     "icao": "EDAQ",
-    "latitude": 51.552,
-    "longitude": 12.052667,
-    "elevation": 347,
+    "latitude": 51.552223,
+    "longitude": 12.053889,
+    "elevation": 350,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

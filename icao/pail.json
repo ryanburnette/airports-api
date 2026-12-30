@@ -1,13 +1,13 @@
 {
     "_csv_row": "3429",
-    "airport_name": "Iliamna",
+    "airport_name": "Iliamna Airport",
     "city": "Iliamna",
     "country": "United States",
     "iata": "ILI",
     "icao": "PAIL",
-    "latitude": 59.754356,
-    "longitude": -154.910961,
-    "elevation": 186,
+    "latitude": 59.754398,
+    "longitude": -154.910996,
+    "elevation": 192,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "7194",
-    "airport_name": "Tin City LRRS Airport",
+    "airport_name": "Tin City Long Range Radar Station Airport",
     "city": "Tin City",
     "country": "United States",
     "iata": "TNC",
     "icao": "PATC",
-    "latitude": 65.563056,
-    "longitude": -167.921667,
-    "elevation": 269,
+    "latitude": 65.563103,
+    "longitude": -167.921997,
+    "elevation": 271,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

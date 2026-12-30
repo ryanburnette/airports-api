@@ -1,13 +1,13 @@
 {
     "_csv_row": "7419",
-    "airport_name": "Debre Marqos",
+    "airport_name": "Debre Markos Airport",
     "city": "Debre Marqos",
     "country": "Ethiopia",
     "iata": "DBM",
     "icao": "HADM",
-    "latitude": 10.316667,
-    "longitude": 37.733333,
-    "elevation": 7440,
+    "latitude": 10.321501,
+    "longitude": 37.741887,
+    "elevation": 8136,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

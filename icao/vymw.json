@@ -1,13 +1,13 @@
 {
     "_csv_row": "4151",
-    "airport_name": "Magwe",
+    "airport_name": "Magway Airport",
     "city": "Magwe",
     "country": "Burma",
     "iata": "MWQ",
     "icao": "VYMW",
-    "latitude": 20.165453,
-    "longitude": 94.941185,
-    "elevation": 275,
+    "latitude": 20.1656,
+    "longitude": 94.941399,
+    "elevation": 279,
     "utc_offset": 6.5,
     "_class": "U",
     "timezone": "Asia/Rangoon"

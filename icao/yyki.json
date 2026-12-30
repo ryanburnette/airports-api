@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "OKR",
     "icao": "YYKI",
-    "latitude": -9.75703,
-    "longitude": 143.411,
-    "elevation": 0,
+    "latitude": -9.752801,
+    "longitude": 143.405673,
+    "elevation": 10,
     "utc_offset": 10,
     "_class": "O",
     "timezone": ""

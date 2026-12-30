@@ -1,13 +1,13 @@
 {
     "_csv_row": "7611",
-    "airport_name": "Takaka Aerodrome",
+    "airport_name": "Takaka Airport",
     "city": "Takaka",
     "country": "New Zealand",
     "iata": "KTF",
     "icao": "NZTK",
-    "latitude": -40.85,
-    "longitude": 172.8,
-    "elevation": 500,
+    "latitude": -40.813301,
+    "longitude": 172.774994,
+    "elevation": 102,
     "utc_offset": 12,
     "_class": "U",
     "timezone": "Pacific/Auckland"

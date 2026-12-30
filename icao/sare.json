@@ -1,11 +1,11 @@
 {
     "_csv_row": "2469",
-    "airport_name": "Resistencia",
+    "airport_name": "Resistencia International Airport",
     "city": "Resistencia",
     "country": "Argentina",
     "iata": "RES",
     "icao": "SARE",
-    "latitude": -27.449986,
+    "latitude": -27.44991,
     "longitude": -59.056125,
     "elevation": 173,
     "utc_offset": -3,

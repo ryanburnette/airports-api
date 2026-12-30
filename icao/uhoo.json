@@ -5,9 +5,9 @@
     "country": "Russia",
     "iata": "OHO",
     "icao": "UHOO",
-    "latitude": 59.4101,
-    "longitude": 143.057,
-    "elevation": 0,
+    "latitude": 59.410065,
+    "longitude": 143.056503,
+    "elevation": 45,
     "utc_offset": 11,
     "_class": "N",
     "timezone": "Asia/Vladivostok"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4084",
-    "airport_name": "Telluride",
+    "airport_name": "Telluride Regional Airport",
     "city": "Telluride",
     "country": "United States",
     "iata": "TEX",
     "icao": "KTEX",
-    "latitude": 37.953759,
-    "longitude": -107.90848,
-    "elevation": 9078,
+    "latitude": 37.9538,
+    "longitude": -107.907997,
+    "elevation": 9070,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

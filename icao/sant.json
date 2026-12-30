@@ -1,13 +1,13 @@
 {
     "_csv_row": "2460",
-    "airport_name": "Teniente Benjamin Matienzo",
+    "airport_name": "Teniente Benjamín Matienzo International Airport",
     "city": "Tucuman",
     "country": "Argentina",
     "iata": "TUC",
     "icao": "SANT",
-    "latitude": -26.840861,
-    "longitude": -65.104944,
-    "elevation": 1495,
+    "latitude": -26.837397,
+    "longitude": -65.104195,
+    "elevation": 1493,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

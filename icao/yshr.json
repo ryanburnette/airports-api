@@ -1,13 +1,13 @@
 {
     "_csv_row": "8984",
-    "airport_name": "Shute Harbour",
+    "airport_name": "Shute Harbour/Whitsunday Airport",
     "city": "Shute Harbour",
     "country": "Australia",
-    "iata": "JHQ",
+    "iata": "WSY",
     "icao": "YSHR",
-    "latitude": -20.278299,
-    "longitude": 148.757004,
-    "elevation": 12,
+    "latitude": -20.276127,
+    "longitude": 148.754979,
+    "elevation": 40,
     "utc_offset": 10,
     "_class": "O",
     "timezone": "Australia/Brisbane"

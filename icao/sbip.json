@@ -1,13 +1,13 @@
 {
     "_csv_row": "2570",
-    "airport_name": "Usiminas",
+    "airport_name": "Usiminas Airport",
     "city": "Ipatinga",
     "country": "Brazil",
     "iata": "IPN",
     "icao": "SBIP",
-    "latitude": -19.470722,
-    "longitude": -42.487583,
-    "elevation": 784,
+    "latitude": -19.470699,
+    "longitude": -42.487598,
+    "elevation": 786,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

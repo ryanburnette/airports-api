@@ -1,13 +1,13 @@
 {
     "_csv_row": "8043",
-    "airport_name": "Zhongwei Xiangshan Airport",
+    "airport_name": "Zhongwei Shapotou Airport",
     "city": "Zhongwei",
     "country": "China",
     "iata": "ZHY",
     "icao": "ZLZW",
-    "latitude": 37.5728,
-    "longitude": 105.1544,
-    "elevation": 4305,
+    "latitude": 37.573125,
+    "longitude": 105.154454,
+    "elevation": 4088,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Chongqing"

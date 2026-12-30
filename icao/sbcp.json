@@ -1,13 +1,13 @@
 {
     "_csv_row": "2543",
-    "airport_name": "Bartolomeu Lisandro",
+    "airport_name": "Bartolomeu Lisandro Airport",
     "city": "Campos",
     "country": "Brazil",
     "iata": "CAW",
     "icao": "SBCP",
-    "latitude": -21.698333,
-    "longitude": -41.301669,
-    "elevation": 57,
+    "latitude": -21.698299,
+    "longitude": -41.301701,
+    "elevation": 59,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

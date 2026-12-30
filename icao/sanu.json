@@ -1,13 +1,13 @@
 {
     "_csv_row": "2461",
-    "airport_name": "San Juan",
+    "airport_name": "Domingo Faustino Sarmiento Airport",
     "city": "San Julian",
     "country": "Argentina",
     "iata": "UAQ",
     "icao": "SANU",
-    "latitude": -31.571472,
-    "longitude": -68.418194,
-    "elevation": 1959,
+    "latitude": -31.571501,
+    "longitude": -68.418198,
+    "elevation": 1958,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

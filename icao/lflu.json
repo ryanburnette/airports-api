@@ -1,11 +1,11 @@
 {
     "_csv_row": "1342",
-    "airport_name": "Chabeuil",
+    "airport_name": "Valence-Chabeuil Airport",
     "city": "Valence",
     "country": "France",
     "iata": "VAF",
     "icao": "LFLU",
-    "latitude": 44.921594,
+    "latitude": 44.9216,
     "longitude": 4.9699,
     "elevation": 525,
     "utc_offset": 1,

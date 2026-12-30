@@ -1,13 +1,13 @@
 {
     "_csv_row": "2494",
-    "airport_name": "Puerto Deseado",
+    "airport_name": "Puerto Deseado Airport",
     "city": "Puerto Deseado",
     "country": "Argentina",
     "iata": "PUD",
     "icao": "SAWD",
-    "latitude": -47.735292,
-    "longitude": -65.904097,
-    "elevation": 266,
+    "latitude": -47.7353,
+    "longitude": -65.9041,
+    "elevation": 268,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

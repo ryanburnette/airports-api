@@ -1,11 +1,11 @@
 {
     "_csv_row": "1715",
-    "airport_name": "Dalaman",
+    "airport_name": "Dalaman International Airport",
     "city": "Dalaman",
     "country": "Turkey",
     "iata": "DLM",
     "icao": "LTBS",
-    "latitude": 36.713056,
+    "latitude": 36.7131,
     "longitude": 28.7925,
     "elevation": 20,
     "utc_offset": 2,

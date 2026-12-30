@@ -1,13 +1,13 @@
 {
     "_csv_row": "6359",
-    "airport_name": "Nanyang Airport",
+    "airport_name": "Nanyang Jiangying Airport",
     "city": "Nanyang",
     "country": "China",
     "iata": "NNY",
     "icao": "ZHNY",
-    "latitude": 32.9808,
-    "longitude": 112.615,
-    "elevation": 0,
+    "latitude": 32.982696,
+    "longitude": 112.617467,
+    "elevation": 840,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

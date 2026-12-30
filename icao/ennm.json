@@ -1,11 +1,11 @@
 {
     "_csv_row": "5581",
-    "airport_name": "Namsos Høknesøra Airport",
+    "airport_name": "Namsos Airport",
     "city": "Namsos",
     "country": "Norway",
     "iata": "OSY",
     "icao": "ENNM",
-    "latitude": 64.4722,
+    "latitude": 64.472198,
     "longitude": 11.5786,
     "elevation": 7,
     "utc_offset": 1,

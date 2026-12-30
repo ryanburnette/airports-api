@@ -1,13 +1,13 @@
 {
     "_csv_row": "1483",
-    "airport_name": "Tanagra",
+    "airport_name": "Tanagra Air Base",
     "city": "Tanagra",
     "country": "Greece",
     "iata": "",
     "icao": "LGTG",
-    "latitude": 38.339847,
-    "longitude": 23.564958,
-    "elevation": 485,
+    "latitude": 38.339802,
+    "longitude": 23.565001,
+    "elevation": 495,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Athens"

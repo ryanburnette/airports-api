@@ -1,13 +1,13 @@
 {
     "_csv_row": "3617",
-    "airport_name": "St Petersburg Clearwater Intl",
+    "airport_name": "St. Petersburg Clearwater International Airport",
     "city": "St. Petersburg",
     "country": "United States",
     "iata": "PIE",
     "icao": "KPIE",
-    "latitude": 27.910167,
-    "longitude": -82.687389,
-    "elevation": 10,
+    "latitude": 27.9102,
+    "longitude": -82.687401,
+    "elevation": 11,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "794",
-    "airport_name": "Bloemfontein Intl",
+    "airport_name": "Bram Fischer International Airport",
     "city": "Bloemfontein",
     "country": "South Africa",
     "iata": "BFN",
     "icao": "FABL",
-    "latitude": -29.092722,
-    "longitude": 26.302444,
-    "elevation": 4458,
+    "latitude": -29.092699,
+    "longitude": 26.302401,
+    "elevation": 4457,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Johannesburg"

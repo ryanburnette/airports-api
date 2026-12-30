@@ -1,13 +1,13 @@
 {
     "_csv_row": "393",
-    "airport_name": "Zweibrucken",
+    "airport_name": "Zweibrücken Airport",
     "city": "Zweibruecken",
     "country": "Germany",
-    "iata": "",
+    "iata": "ZQW",
     "icao": "EDRZ",
-    "latitude": 49.209525,
-    "longitude": 7.400647,
-    "elevation": 1133,
+    "latitude": 49.2094,
+    "longitude": 7.40056,
+    "elevation": 1132,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

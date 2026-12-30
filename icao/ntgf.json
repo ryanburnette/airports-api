@@ -1,13 +1,13 @@
 {
     "_csv_row": "1977",
-    "airport_name": "Fakarava",
+    "airport_name": "Fakarava Airport",
     "city": "Fakarava",
     "country": "French Polynesia",
     "iata": "FAV",
     "icao": "NTGF",
-    "latitude": -16.05415,
-    "longitude": -145.656994,
-    "elevation": 13,
+    "latitude": -16.054697,
+    "longitude": -145.657934,
+    "elevation": 15,
     "utc_offset": -10,
     "_class": "U",
     "timezone": "Pacific/Tahiti"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4388",
-    "airport_name": "Dubuque Rgnl",
+    "airport_name": "Dubuque Regional Airport",
     "city": "Dubuque IA",
     "country": "United States",
     "iata": "DBQ",
     "icao": "KDBQ",
     "latitude": 42.402,
-    "longitude": -90.709472,
-    "elevation": 1076,
+    "longitude": -90.709503,
+    "elevation": 1077,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2475",
-    "airport_name": "Termal",
+    "airport_name": "Termal Airport",
     "city": "Presidencia R.s.pena",
     "country": "Argentina",
-    "iata": "",
+    "iata": "PRQ",
     "icao": "SARS",
-    "latitude": -26.756519,
-    "longitude": -60.493103,
-    "elevation": 307,
+    "latitude": -26.753611,
+    "longitude": -60.492222,
+    "elevation": 308,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

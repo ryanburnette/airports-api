@@ -1,13 +1,13 @@
 {
     "_csv_row": "8468",
-    "airport_name": "Khmeinitskiy",
+    "airport_name": "Khmelnytskyi Airport",
     "city": "Khmeinitskiy",
     "country": "Ukraine",
     "iata": "HMJ",
     "icao": "UKLH",
-    "latitude": 49.366,
-    "longitude": 26.933,
-    "elevation": 351,
+    "latitude": 49.359699,
+    "longitude": 26.933399,
+    "elevation": 1150,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Kiev"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3570",
-    "airport_name": "Pittsburgh Intl",
+    "airport_name": "Pittsburgh International Airport",
     "city": "Pittsburgh",
     "country": "United States",
     "iata": "PIT",
     "icao": "KPIT",
-    "latitude": 40.491467,
-    "longitude": -80.232872,
-    "elevation": 1204,
+    "latitude": 40.491501,
+    "longitude": -80.232903,
+    "elevation": 1203,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

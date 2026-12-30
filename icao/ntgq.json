@@ -1,13 +1,13 @@
 {
     "_csv_row": "9474",
-    "airport_name": "Pukarua Airport",
+    "airport_name": "Pukaruha Airport",
     "city": "Pukarua",
     "country": "French Polynesia",
     "iata": "PUK",
     "icao": "NTGQ",
-    "latitude": -18.3166666,
-    "longitude": -137.016666,
-    "elevation": 6,
+    "latitude": -18.295726,
+    "longitude": -137.016291,
+    "elevation": 5,
     "utc_offset": -10,
     "_class": "N",
     "timezone": ""

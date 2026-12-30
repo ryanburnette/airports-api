@@ -1,13 +1,13 @@
 {
     "_csv_row": "363",
-    "airport_name": "Kiel Holtenau",
+    "airport_name": "Kiel-Holtenau Airport",
     "city": "Kiel",
     "country": "Germany",
     "iata": "KEL",
     "icao": "EDHK",
-    "latitude": 54.3795,
-    "longitude": 10.145167,
-    "elevation": 101,
+    "latitude": 54.37957,
+    "longitude": 10.145266,
+    "elevation": 102,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

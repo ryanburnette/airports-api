@@ -1,13 +1,13 @@
 {
     "_csv_row": "4097",
-    "airport_name": "Lhasa-Gonggar",
+    "airport_name": "Lhasa Gonggar International Airport",
     "city": "Lhasa",
     "country": "China",
     "iata": "LXA",
     "icao": "ZULS",
-    "latitude": 29.297778,
-    "longitude": 90.911944,
-    "elevation": 13136,
+    "latitude": 29.298001,
+    "longitude": 90.911951,
+    "elevation": 11713,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

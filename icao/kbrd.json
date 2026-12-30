@@ -1,13 +1,13 @@
 {
     "_csv_row": "6957",
-    "airport_name": "Brainerd Lakes Rgnl",
+    "airport_name": "Brainerd Lakes Regional Airport",
     "city": "Brainerd",
     "country": "United States",
     "iata": "BRD",
     "icao": "KBRD",
-    "latitude": 46.398308,
-    "longitude": -94.138078,
-    "elevation": 1226,
+    "latitude": 46.402861,
+    "longitude": -94.129727,
+    "elevation": 1232,
     "utc_offset": -6,
     "_class": "U",
     "timezone": "America/Chicago"

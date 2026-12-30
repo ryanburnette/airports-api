@@ -1,13 +1,13 @@
 {
     "_csv_row": "1615",
-    "airport_name": "Zeltweg",
+    "airport_name": "Hinterstoisser Air Base",
     "city": "Zeltweg",
     "country": "Austria",
     "iata": "",
     "icao": "LOXZ",
-    "latitude": 47.202751,
-    "longitude": 14.744223,
-    "elevation": 2220,
+    "latitude": 47.202801,
+    "longitude": 14.7442,
+    "elevation": 2264,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

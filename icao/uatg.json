@@ -1,13 +1,13 @@
 {
     "_csv_row": "4357",
-    "airport_name": "Atyrau",
+    "airport_name": "Atyrau International Airport",
     "city": "Atyrau",
     "country": "Kazakhstan",
     "iata": "GUW",
     "icao": "UATG",
-    "latitude": 47.121944,
-    "longitude": 51.821389,
-    "elevation": 0,
+    "latitude": 47.121318,
+    "longitude": 51.820343,
+    "elevation": -72,
     "utc_offset": 5,
     "_class": "U",
     "timezone": "Asia/Oral"

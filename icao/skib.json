@@ -1,11 +1,11 @@
 {
     "_csv_row": "2724",
-    "airport_name": "Perales",
+    "airport_name": "Perales Airport",
     "city": "Ibague",
     "country": "Colombia",
     "iata": "IBE",
     "icao": "SKIB",
-    "latitude": 4.421608,
+    "latitude": 4.42161,
     "longitude": -75.1333,
     "elevation": 2999,
     "utc_offset": -5,

@@ -1,11 +1,11 @@
 {
     "_csv_row": "5783",
-    "airport_name": "Angers-Loire Airport",
+    "airport_name": "Angers Marcé airport",
     "city": "Angers/Marcé",
     "country": "France",
     "iata": "ANE",
     "icao": "LFJR",
-    "latitude": 47.5603,
+    "latitude": 47.560299,
     "longitude": -0.312222,
     "elevation": 194,
     "utc_offset": 1,

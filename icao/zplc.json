@@ -1,13 +1,13 @@
 {
     "_csv_row": "7527",
-    "airport_name": "Lincang Airport",
+    "airport_name": "Lincang Boshang Airport",
     "city": "Lincang",
     "country": "China",
     "iata": "LNJ",
     "icao": "ZPLC",
-    "latitude": 23.738333,
-    "longitude": 100.025,
-    "elevation": 1500,
+    "latitude": 23.7381,
+    "longitude": 100.025002,
+    "elevation": 6230,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

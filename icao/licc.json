@@ -1,11 +1,11 @@
 {
     "_csv_row": "1509",
-    "airport_name": "Catania Fontanarossa",
+    "airport_name": "Catania-Fontanarossa Airport",
     "city": "Catania",
     "country": "Italy",
     "iata": "CTA",
     "icao": "LICC",
-    "latitude": 37.466781,
+    "latitude": 37.466801,
     "longitude": 15.0664,
     "elevation": 39,
     "utc_offset": 1,

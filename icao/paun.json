@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "UNK",
     "icao": "PAUN",
-    "latitude": 63.888333,
-    "longitude": -160.798889,
-    "elevation": 21,
+    "latitude": 63.888401,
+    "longitude": -160.798996,
+    "elevation": 27,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

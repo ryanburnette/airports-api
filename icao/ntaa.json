@@ -1,13 +1,13 @@
 {
     "_csv_row": "4075",
-    "airport_name": "Faa\\\\'a International",
+    "airport_name": "Fa'a'ā International Airport",
     "city": "Papeete",
     "country": "French Polynesia",
     "iata": "PPT",
     "icao": "NTAA",
-    "latitude": -17.556667,
-    "longitude": -149.611389,
-    "elevation": 7,
+    "latitude": -17.553472,
+    "longitude": -149.606936,
+    "elevation": 5,
     "utc_offset": -10,
     "_class": "U",
     "timezone": "Pacific/Tahiti"

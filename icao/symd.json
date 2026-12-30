@@ -5,9 +5,9 @@
     "country": "Guyana",
     "iata": "MHA",
     "icao": "SYMD",
-    "latitude": 5.266667,
-    "longitude": -59.15,
-    "elevation": 10,
+    "latitude": 5.272845,
+    "longitude": -59.149296,
+    "elevation": 300,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/Guyana"

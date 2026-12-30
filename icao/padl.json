@@ -1,13 +1,13 @@
 {
     "_csv_row": "3460",
-    "airport_name": "Dillingham",
+    "airport_name": "Dillingham Airport",
     "city": "Dillingham",
     "country": "United States",
     "iata": "DLG",
     "icao": "PADL",
-    "latitude": 59.044667,
-    "longitude": -158.5055,
-    "elevation": 74,
+    "latitude": 59.04470062,
+    "longitude": -158.5050049,
+    "elevation": 81,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3693",
-    "airport_name": "Ralph Wien Mem",
+    "airport_name": "Ralph Wien Memorial Airport",
     "city": "Kotzebue",
     "country": "United States",
     "iata": "OTZ",
     "icao": "PAOT",
-    "latitude": 66.884678,
-    "longitude": -162.59855,
-    "elevation": 11,
+    "latitude": 66.88469696,
+    "longitude": -162.598999,
+    "elevation": 14,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

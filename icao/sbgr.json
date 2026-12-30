@@ -1,13 +1,13 @@
 {
     "_csv_row": "2564",
-    "airport_name": "Guarulhos Gov Andre Franco Montouro",
+    "airport_name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
     "city": "Sao Paulo",
     "country": "Brazil",
     "iata": "GRU",
     "icao": "SBGR",
-    "latitude": -23.432075,
-    "longitude": -46.469511,
-    "elevation": 2459,
+    "latitude": -23.431274,
+    "longitude": -46.469954,
+    "elevation": 2461,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "8361",
-    "airport_name": "Wawa",
+    "airport_name": "Wawa Airport",
     "city": "Wawa",
     "country": "Canada",
     "iata": "YXZ",
     "icao": "CYXZ",
-    "latitude": 47.966944,
-    "longitude": -84.786389,
-    "elevation": 944,
+    "latitude": 47.96670150756836,
+    "longitude": -84.78669738769531,
+    "elevation": 942,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/Toronto"

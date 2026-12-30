@@ -1,13 +1,13 @@
 {
     "_csv_row": "3625",
-    "airport_name": "Ellsworth Afb",
+    "airport_name": "Ellsworth Air Force Base",
     "city": "Rapid City",
     "country": "United States",
     "iata": "RCA",
     "icao": "KRCA",
-    "latitude": 44.145042,
-    "longitude": -103.103567,
-    "elevation": 3279,
+    "latitude": 44.14500046,
+    "longitude": -103.1039963,
+    "elevation": 3276,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

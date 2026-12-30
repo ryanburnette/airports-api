@@ -1,13 +1,13 @@
 {
     "_csv_row": "8122",
-    "airport_name": "Portland Hillsboro",
+    "airport_name": "Portland Hillsboro Airport",
     "city": "Hillsboro",
     "country": "United States",
     "iata": "HIO",
     "icao": "KHIO",
-    "latitude": 45.540394,
-    "longitude": -122.949825,
-    "elevation": 204,
+    "latitude": 45.540401,
+    "longitude": -122.949997,
+    "elevation": 208,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

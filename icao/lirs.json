@@ -1,13 +1,13 @@
 {
     "_csv_row": "1564",
-    "airport_name": "Grosseto",
+    "airport_name": "Grosseto Corrado Baccarini Air Base / Grosseto Airport",
     "city": "Grosseto",
     "country": "Italy",
     "iata": "GRS",
     "icao": "LIRS",
-    "latitude": 42.759747,
-    "longitude": 11.071897,
-    "elevation": 15,
+    "latitude": 42.759701,
+    "longitude": 11.0719,
+    "elevation": 17,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

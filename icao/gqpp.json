@@ -1,13 +1,13 @@
 {
     "_csv_row": "1097",
-    "airport_name": "Nouadhibou",
+    "airport_name": "Nouadhibou International Airport",
     "city": "Nouadhibou",
     "country": "Mauritania",
     "iata": "NDB",
     "icao": "GQPP",
-    "latitude": 20.933067,
-    "longitude": -17.029956,
-    "elevation": 16,
+    "latitude": 20.932404,
+    "longitude": -17.030199,
+    "elevation": 24,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Africa/Nouakchott"

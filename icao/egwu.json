@@ -1,11 +1,11 @@
 {
     "_csv_row": "564",
-    "airport_name": "Northolt",
+    "airport_name": "RAF Northolt",
     "city": "Northolt",
     "country": "United Kingdom",
     "iata": "NHT",
     "icao": "EGWU",
-    "latitude": 51.553,
+    "latitude": 51.553001,
     "longitude": -0.418167,
     "elevation": 124,
     "utc_offset": 0,

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2622",
-    "airport_name": "Trombetas",
+    "airport_name": "Trombetas Airport",
     "city": "Oriximina",
     "country": "Brazil",
     "iata": "TMT",
     "icao": "SBTB",
     "latitude": -1.4896,
-    "longitude": -56.396803,
-    "elevation": 287,
+    "longitude": -56.396801,
+    "elevation": 167,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

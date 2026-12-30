@@ -1,13 +1,13 @@
 {
     "_csv_row": "1113",
-    "airport_name": "Gambella",
+    "airport_name": "Gambela Airport",
     "city": "Gambella",
     "country": "Ethiopia",
     "iata": "GMB",
     "icao": "HAGM",
-    "latitude": 8.128764,
-    "longitude": 34.563131,
-    "elevation": 1771,
+    "latitude": 8.12876,
+    "longitude": 34.563099,
+    "elevation": 1614,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

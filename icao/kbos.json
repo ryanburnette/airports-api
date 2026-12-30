@@ -1,13 +1,13 @@
 {
     "_csv_row": "3448",
-    "airport_name": "General Edward Lawrence Logan Intl",
+    "airport_name": "Boston Logan International Airport",
     "city": "Boston",
     "country": "United States",
     "iata": "BOS",
     "icao": "KBOS",
-    "latitude": 42.364347,
-    "longitude": -71.005181,
-    "elevation": 19,
+    "latitude": 42.36197,
+    "longitude": -71.0079,
+    "elevation": 20,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

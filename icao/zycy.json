@@ -5,9 +5,9 @@
     "country": "China",
     "iata": "CHG",
     "icao": "ZYCY",
-    "latitude": 41.5381,
-    "longitude": 120.435,
-    "elevation": 0,
+    "latitude": 41.538101,
+    "longitude": 120.434998,
+    "elevation": 568,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

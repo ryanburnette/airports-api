@@ -1,13 +1,13 @@
 {
     "_csv_row": "3795",
-    "airport_name": "Muir Aaf",
+    "airport_name": "Muir Army Air Field (Fort Indiantown Gap) Airport",
     "city": "Muir",
     "country": "United States",
     "iata": "MUI",
     "icao": "KMUI",
-    "latitude": 40.434811,
-    "longitude": -76.569411,
-    "elevation": 489,
+    "latitude": 40.435214,
+    "longitude": -76.568661,
+    "elevation": 488,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

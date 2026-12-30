@@ -1,13 +1,13 @@
 {
     "_csv_row": "4309",
-    "airport_name": "Falconara",
+    "airport_name": "Marche Airport",
     "city": "Ancona",
     "country": "Italy",
     "iata": "AOI",
     "icao": "LIPY",
-    "latitude": 43.616389,
-    "longitude": 13.362222,
-    "elevation": 10,
+    "latitude": 43.616299,
+    "longitude": 13.3623,
+    "elevation": 49,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

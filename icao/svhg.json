@@ -1,13 +1,13 @@
 {
     "_csv_row": "2842",
-    "airport_name": "Higuerote",
+    "airport_name": "Higuerote Airport",
     "city": "Higuerote",
     "country": "Venezuela",
-    "iata": "",
+    "iata": "HGE",
     "icao": "SVHG",
-    "latitude": 10.462453,
-    "longitude": -66.092758,
-    "elevation": 10,
+    "latitude": 10.462474,
+    "longitude": -66.092779,
+    "elevation": 12,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4020",
-    "airport_name": "Gallatin Field",
+    "airport_name": "Bozeman Yellowstone International Airport",
     "city": "Bozeman",
     "country": "United States",
     "iata": "BZN",
     "icao": "KBZN",
-    "latitude": 45.777643,
-    "longitude": -111.160151,
-    "elevation": 4500,
+    "latitude": 45.778853,
+    "longitude": -111.153711,
+    "elevation": 4473,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

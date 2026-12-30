@@ -1,13 +1,13 @@
 {
     "_csv_row": "6386",
-    "airport_name": "Quanzhou Airport",
+    "airport_name": "Quanzhou Jinjiang International Airport",
     "city": "Quanzhou",
     "country": "China",
     "iata": "JJN",
     "icao": "ZSQZ",
-    "latitude": 24.7964,
-    "longitude": 118.59,
-    "elevation": 0,
+    "latitude": 24.795855,
+    "longitude": 118.588599,
+    "elevation": 39,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"
