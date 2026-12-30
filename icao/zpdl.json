@@ -1,13 +1,13 @@
 {
     "_csv_row": "4054",
-    "airport_name": "Dali",
+    "airport_name": "Dali Fengyi Airport",
     "city": "Dali",
     "country": "China",
     "iata": "DLU",
     "icao": "ZPDL",
-    "latitude": 25.649444,
-    "longitude": 100.319444,
-    "elevation": 6978,
+    "latitude": 25.649401,
+    "longitude": 100.319,
+    "elevation": 7050,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

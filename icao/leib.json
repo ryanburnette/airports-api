@@ -1,13 +1,13 @@
 {
     "_csv_row": "1225",
-    "airport_name": "Ibiza",
+    "airport_name": "Ibiza Airport",
     "city": "Ibiza",
     "country": "Spain",
     "iata": "IBZ",
     "icao": "LEIB",
-    "latitude": 38.872858,
-    "longitude": 1.373117,
-    "elevation": 20,
+    "latitude": 38.872898,
+    "longitude": 1.37312,
+    "elevation": 24,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

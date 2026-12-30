@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "YKM",
     "icao": "KYKM",
-    "latitude": 46.5682,
-    "longitude": -120.544,
-    "elevation": 1095,
+    "latitude": 46.56819916,
+    "longitude": -120.5439987,
+    "elevation": 1099,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "9492",
-    "airport_name": "Tuzla",
+    "airport_name": "Tuzla Airport",
     "city": "Tuzla",
     "country": "Romania",
     "iata": "",
     "icao": "LRTZ",
-    "latitude": 43.9841995,
-    "longitude": 28.6096992,
-    "elevation": 78,
+    "latitude": 43.984493,
+    "longitude": 28.606225,
+    "elevation": 161,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Europe/Bucharest"

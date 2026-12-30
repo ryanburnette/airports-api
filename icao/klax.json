@@ -1,13 +1,13 @@
 {
     "_csv_row": "3484",
-    "airport_name": "Los Angeles Intl",
+    "airport_name": "Los Angeles International Airport",
     "city": "Los Angeles",
     "country": "United States",
     "iata": "LAX",
     "icao": "KLAX",
-    "latitude": 33.942536,
-    "longitude": -118.408075,
-    "elevation": 126,
+    "latitude": 33.942501,
+    "longitude": -118.407997,
+    "elevation": 125,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

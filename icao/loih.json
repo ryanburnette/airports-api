@@ -1,13 +1,13 @@
 {
     "_csv_row": "6797",
-    "airport_name": "Hohenems",
+    "airport_name": "Hohenems-Dornbirn Airfield",
     "city": "Hohenems",
     "country": "Austria",
-    "iata": "HOJ",
+    "iata": "HOH",
     "icao": "LOIH",
-    "latitude": 47.385,
-    "longitude": 9.7,
-    "elevation": 412,
+    "latitude": 47.384477,
+    "longitude": 9.699776,
+    "elevation": 1352,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

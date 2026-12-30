@@ -1,13 +1,13 @@
 {
     "_csv_row": "7264",
-    "airport_name": "Cross Lake - Charlie Sinclair Memorial Airport",
+    "airport_name": "Cross Lake (Charlie Sinclair Memorial) Airport",
     "city": "Cross Lake",
     "country": "Canada",
     "iata": "YCR",
     "icao": "CYCR",
-    "latitude": 54.610833,
-    "longitude": -97.760278,
-    "elevation": 707,
+    "latitude": 54.609758,
+    "longitude": -97.762442,
+    "elevation": 709,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Winnipeg"

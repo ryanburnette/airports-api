@@ -1,13 +1,13 @@
 {
     "_csv_row": "1116",
-    "airport_name": "Jimma",
+    "airport_name": "Jimma Airport",
     "city": "Jimma",
     "country": "Ethiopia",
     "iata": "JIM",
     "icao": "HAJM",
-    "latitude": 7.666094,
-    "longitude": 36.816639,
-    "elevation": 5587,
+    "latitude": 7.66609001159668,
+    "longitude": 36.81660079956055,
+    "elevation": 5500,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

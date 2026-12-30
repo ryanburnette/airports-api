@@ -1,13 +1,13 @@
 {
     "_csv_row": "7804",
-    "airport_name": "Booker",
+    "airport_name": "Wycombe Air Park",
     "city": "Wycombe",
     "country": "United Kingdom",
-    "iata": "",
+    "iata": "HYC",
     "icao": "EGTB",
-    "latitude": 51.611667,
-    "longitude": -0.808056,
-    "elevation": 520,
+    "latitude": 51.61177,
+    "longitude": -0.808316,
+    "elevation": 515,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Europe/London"

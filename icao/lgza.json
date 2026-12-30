@@ -1,13 +1,13 @@
 {
     "_csv_row": "1488",
-    "airport_name": "Dionysios Solomos",
+    "airport_name": "Zakynthos International Airport \"Dionysios Solomos\"",
     "city": "Zakynthos",
     "country": "Greece",
     "iata": "ZTH",
     "icao": "LGZA",
-    "latitude": 37.750853,
-    "longitude": 20.88425,
-    "elevation": 15,
+    "latitude": 37.7509,
+    "longitude": 20.8843,
+    "elevation": 12,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Athens"

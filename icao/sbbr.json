@@ -1,13 +1,13 @@
 {
     "_csv_row": "2531",
-    "airport_name": "Presidente Juscelino Kubitschek",
+    "airport_name": "Presidente Juscelino Kubitschek International Airport",
     "city": "Brasilia",
     "country": "Brazil",
     "iata": "BSB",
     "icao": "SBBR",
-    "latitude": -15.8711,
-    "longitude": -47.918625,
-    "elevation": 3479,
+    "latitude": -15.869167,
+    "longitude": -47.920834,
+    "elevation": 3497,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

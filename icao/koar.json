@@ -1,13 +1,13 @@
 {
     "_csv_row": "3433",
-    "airport_name": "Marina Muni",
+    "airport_name": "Marina Municipal Airport",
     "city": "Fort Ord",
     "country": "United States",
     "iata": "OAR",
     "icao": "KOAR",
-    "latitude": 36.681878,
-    "longitude": -121.762347,
-    "elevation": 134,
+    "latitude": 36.68190002,
+    "longitude": -121.762001,
+    "elevation": 137,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

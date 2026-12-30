@@ -1,13 +1,13 @@
 {
     "_csv_row": "1611",
-    "airport_name": "Linz",
+    "airport_name": "Linz-Hörsching Airport",
     "city": "Linz",
     "country": "Austria",
     "iata": "LNZ",
     "icao": "LOWL",
-    "latitude": 48.233219,
-    "longitude": 14.187511,
-    "elevation": 978,
+    "latitude": 48.235362,
+    "longitude": 14.188128,
+    "elevation": 980,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

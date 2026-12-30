@@ -1,13 +1,13 @@
 {
     "_csv_row": "7017",
-    "airport_name": "Grand Rapids Itasca County",
+    "airport_name": "Grand Rapids Itasca Co-Gordon Newstrom field",
     "city": "Grand Rapids MN",
     "country": "United States",
     "iata": "GPZ",
     "icao": "KGPZ",
-    "latitude": 47.211111,
-    "longitude": -93.509722,
-    "elevation": 413,
+    "latitude": 47.21110153,
+    "longitude": -93.50980377,
+    "elevation": 1355,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

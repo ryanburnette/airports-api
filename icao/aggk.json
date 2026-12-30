@@ -5,9 +5,9 @@
     "country": "Solomon Islands",
     "iata": "IRA",
     "icao": "AGGK",
-    "latitude": -10.4497,
-    "longitude": 161.898,
-    "elevation": 0,
+    "latitude": -10.449700355500001,
+    "longitude": 161.897994995,
+    "elevation": 54,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Guadalcanal"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "9156",
-    "airport_name": "Ekibastuz airport",
+    "airport_name": "Ekibastuz Airport",
     "city": "Ekibastuz",
     "country": "Kazakhstan",
-    "iata": "",
+    "iata": "EKB",
     "icao": "UASB",
-    "latitude": 51.5723,
-    "longitude": 75.2613,
-    "elevation": 776,
+    "latitude": 51.590999603271484,
+    "longitude": 75.21499633789062,
+    "elevation": 621,
     "utc_offset": 6,
     "_class": "N",
     "timezone": "Asia/Qyzylorda"

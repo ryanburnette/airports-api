@@ -1,13 +1,13 @@
 {
     "_csv_row": "3953",
-    "airport_name": "Riga Intl",
+    "airport_name": "Riga International Airport",
     "city": "Riga",
     "country": "Latvia",
     "iata": "RIX",
     "icao": "EVRA",
-    "latitude": 56.923611,
-    "longitude": 23.971111,
-    "elevation": 34,
+    "latitude": 56.920752,
+    "longitude": 23.970711,
+    "elevation": 36,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Riga"

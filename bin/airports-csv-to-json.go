@@ -5,7 +5,10 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
+	"math"
 	"os"
+	"path/filepath"
+	"regexp"
 	"strconv"
 	"strings"
 )
@@ -76,116 +79,105 @@ func main() {
 		return
 	}
 
+	if err := generate(csvFile, "."); err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(1)
+	}
+}
+
+const header = "id,airport_name,city,country,iata,icao,latitude,longitude,elevation,utc_offset,_class,timezone"
+
+// The legacy dataset includes local identifiers such as 03N and CN-0.
+var identifier = regexp.MustCompile("^[A-Za-z0-9_-]{1,4}$")
+
+func parseAirport(row []string) (Airport, error) {
+	a := Airport{CSVRow: row[0], AirportName: row[1], City: row[2], Country: row[3],
+		IATA: row[4], ICAO: row[5], Class: row[10], Timezone: row[11]}
+	if !identifier.MatchString(a.ICAO) {
+		return a, fmt.Errorf("invalid identifier %q", a.ICAO)
+	}
+	var err error
+	a.Latitude, err = strconv.ParseFloat(row[6], 64)
+	if err != nil || math.IsNaN(a.Latitude) || math.Abs(a.Latitude) > 90 {
+		return a, fmt.Errorf("invalid latitude %q", row[6])
+	}
+	a.Longitude, err = strconv.ParseFloat(row[7], 64)
+	if err != nil || math.IsNaN(a.Longitude) || math.Abs(a.Longitude) > 180 {
+		return a, fmt.Errorf("invalid longitude %q", row[7])
+	}
+	a.Elevation, err = strconv.Atoi(row[8])
+	if err != nil {
+		return a, fmt.Errorf("invalid elevation %q", row[8])
+	}
+	a.UTCOffset, err = strconv.ParseFloat(row[9], 64)
+	if err != nil || math.IsNaN(a.UTCOffset) || math.Abs(a.UTCOffset) > 14 {
+		return a, fmt.Errorf("invalid UTC offset %q", row[9])
+	}
+	return a, nil
+}
+
+func generate(csvFile, dir string) error {
 	file, err := os.Open(csvFile)
 	if err != nil {
-		fmt.Println("Error:", err)
-		return
+		return err
 	}
 	defer file.Close()
-
 	reader := csv.NewReader(file)
-	records, err := reader.ReadAll()
+	reader.FieldsPerRecord = 12
+	rows, err := reader.ReadAll()
 	if err != nil {
-		fmt.Println("Error:", err)
-		return
+		return err
+	}
+	if len(rows) == 0 || strings.Join(rows[0], ",") != header {
+		return fmt.Errorf("expected CSV header %s", header)
 	}
 
-	errlog, err := os.OpenFile("errors.log", os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0o644)
-	if err != nil {
-		fmt.Println("Error:", err)
-		return
-	}
-	defer file.Close()
-
-	os.MkdirAll("icao", 0o750)
-
+	// Validate the entire input before replacing any published files.
 	var airports []Airport
-	recordsLen := len(records)
-	for i, record := range records {
-		icao := record[5]
-
-		latitude := 0.0
-		{
-			latitudeStr := record[6]
-			latitude, err = strconv.ParseFloat(latitudeStr, 64)
-			if err != nil {
-				fmt.Printf("parse error on line %d (%s): latitude: %s\n", i, icao, latitudeStr)
-			}
-		}
-
-		longitude := 0.0
-		{
-			longitudeStr := record[7]
-			longitude, err = strconv.ParseFloat(longitudeStr, 64)
-			if err != nil {
-				fmt.Printf("parse error on line %d (%s): longitude: %s\n", i, icao, longitudeStr)
-			}
-		}
-
-		elevation := 0
-		{
-			elevationStr := record[8]
-			elevation, err = strconv.Atoi(elevationStr)
-			if err != nil {
-				fmt.Printf("parse error on line %d (%s): elevation: %s\n", i, icao, elevationStr)
-			}
-		}
-
-		utcOffset := 0.0
-		{
-			utcOffsetStr := record[9]
-			utcOffset, err = strconv.ParseFloat(utcOffsetStr, 64)
-			if err != nil {
-				fmt.Printf("parse error on line %d (%s): utc_offset: %s\n", i, icao, utcOffsetStr)
-			}
-		}
-
-		airport := Airport{
-			CSVRow:      record[0],
-			AirportName: record[1],
-			City:        record[2],
-			Country:     record[3],
-			IATA:        record[4],
-			ICAO:        icao,
-			Latitude:    latitude,
-			Longitude:   longitude,
-			Elevation:   elevation,
-			UTCOffset:   utcOffset,
-			Class:       record[10],
-			Timezone:    record[11],
-		}
-		if len(icao) == 0 {
-			line := fmt.Sprintf("bad input for line %d: %#v\n", i, airport)
-			errlog.WriteString(line)
-			fmt.Fprintf(os.Stderr, line)
+	var skipped strings.Builder
+	seen := map[string]bool{}
+	for i, row := range rows[1:] {
+		if row[5] == "" {
+			fmt.Fprintf(&skipped, "record %d (id %s): missing identifier\n", i+2, row[0])
 			continue
 		}
-
-		jsonData, err := json.MarshalIndent(airport, "", "    ")
+		a, err := parseAirport(row)
 		if err != nil {
-			fmt.Println("Error:", err)
-			return
+			return fmt.Errorf("record %d: %w", i+2, err)
 		}
-		filename := fmt.Sprintf("icao/%s.json", airport.ICAO)
-		filename = strings.ToLower(filename)
-		if err := os.WriteFile(filename, jsonData, 0o640); err != nil {
-			panic(err)
+		code := strings.ToLower(a.ICAO)
+		if seen[code] {
+			return fmt.Errorf("record %d: duplicate identifier %s", i+2, code)
 		}
-		fmt.Printf("    wrote %d of %d: %s\n", i, recordsLen, filename)
-
-		airports = append(airports, airport)
+		seen[code] = true
+		airports = append(airports, a)
 	}
-
-	{
-		jsonData, err := json.MarshalIndent(airports, "", "    ")
-		if err != nil {
-			fmt.Println("Error:", err)
-			return
-		}
-		filename := "icao.json"
-		if err := os.WriteFile(filename, jsonData, 0o640); err != nil {
-			panic(err)
-		}
-		fmt.Printf("wrote %s\n", filename)
+	if len(airports) == 0 {
+		return fmt.Errorf("no airports with identifiers")
 	}
+	out := filepath.Join(dir, "icao")
+	if err := os.MkdirAll(out, 0755); err != nil {
+		return err
+	}
+	if err := os.WriteFile(filepath.Join(dir, "errors.log"), []byte(skipped.String()), 0644); err != nil {
+		return err
+	}
+	for _, a := range airports {
+		if err := writeJSON(filepath.Join(out, strings.ToLower(a.ICAO)+".json"), a); err != nil {
+			return err
+		}
+	}
+	if err := writeJSON(filepath.Join(dir, "icao.json"), airports); err != nil {
+		return err
+	}
+	fmt.Printf("Wrote %d airports. Skipped %d records without identifiers (see errors.log).\n", len(airports), len(rows)-1-len(airports))
+	return nil
+}
+
+func writeJSON(path string, value interface{}) error {
+	data, err := json.MarshalIndent(value, "", "    ")
+	if err != nil {
+		return err
+	}
+	return os.WriteFile(path, data, 0644)
 }

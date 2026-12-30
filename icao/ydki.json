@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "DKI",
     "icao": "YDKI",
-    "latitude": -17.939722,
-    "longitude": 146.141944,
-    "elevation": 38,
+    "latitude": -17.93913,
+    "longitude": 146.141447,
+    "elevation": 6,
     "utc_offset": 10,
     "_class": "U",
     "timezone": "Australia/Brisbane"

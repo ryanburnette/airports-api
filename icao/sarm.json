@@ -1,13 +1,13 @@
 {
     "_csv_row": "2473",
-    "airport_name": "Monte Caseros",
+    "airport_name": "Monte Caseros Airport",
     "city": "Monte Caseros",
     "country": "Argentina",
-    "iata": "",
+    "iata": "MCS",
     "icao": "SARM",
-    "latitude": -30.271922,
-    "longitude": -57.640231,
-    "elevation": 174,
+    "latitude": -30.2719,
+    "longitude": -57.6402,
+    "elevation": 170,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

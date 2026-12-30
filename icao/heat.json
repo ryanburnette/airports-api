@@ -5,9 +5,9 @@
     "country": "Egypt",
     "iata": "ATZ",
     "icao": "HEAT",
-    "latitude": 27.046508,
-    "longitude": 31.011983,
-    "elevation": 772,
+    "latitude": 27.045962,
+    "longitude": 31.01276,
+    "elevation": 748,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

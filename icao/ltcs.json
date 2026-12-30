@@ -1,13 +1,13 @@
 {
     "_csv_row": "9044",
-    "airport_name": "Sanliurfa GAP",
+    "airport_name": "Şanlıurfa GAP Airport",
     "city": "Sanliurfa",
     "country": "Turkey",
     "iata": "GNY",
     "icao": "LTCS",
-    "latitude": 37.45,
-    "longitude": 38.9,
-    "elevation": 2700,
+    "latitude": 37.445663,
+    "longitude": 38.895592,
+    "elevation": 2708,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

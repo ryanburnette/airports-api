@@ -1,13 +1,13 @@
 {
     "_csv_row": "8152",
-    "airport_name": "Aeroporto Blumenau",
+    "airport_name": "Blumenau Airport",
     "city": "BLUMENAU",
     "country": "Brazil",
     "iata": "BNU",
     "icao": "SSBL",
-    "latitude": -26.834239,
-    "longitude": -49.091696,
-    "elevation": 70,
+    "latitude": -26.831661,
+    "longitude": -49.093569,
+    "elevation": 60,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

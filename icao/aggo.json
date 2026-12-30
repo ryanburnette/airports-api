@@ -6,8 +6,8 @@
     "iata": "MNY",
     "icao": "AGGO",
     "latitude": -7.41694,
-    "longitude": 155.565,
-    "elevation": 0,
+    "longitude": 155.565002,
+    "elevation": 35,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Guadalcanal"

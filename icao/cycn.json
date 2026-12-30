@@ -1,13 +1,13 @@
 {
     "_csv_row": "9088",
-    "airport_name": "Cochrane",
+    "airport_name": "Cochrane Airport",
     "city": "Cochrane",
     "country": "Canada",
     "iata": "YCN",
     "icao": "CYCN",
-    "latitude": 49.106667,
-    "longitude": -81.015278,
-    "elevation": 852,
+    "latitude": 49.10559844970703,
+    "longitude": -81.01360321044922,
+    "elevation": 861,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/Toronto"

@@ -5,9 +5,9 @@
     "country": "Uganda",
     "iata": "PAF",
     "icao": "HUPA",
-    "latitude": 2.3275,
-    "longitude": 31.5,
-    "elevation": 2297,
+    "latitude": 2.326563,
+    "longitude": 31.497698,
+    "elevation": 2365,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Kampala"

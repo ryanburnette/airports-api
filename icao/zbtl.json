@@ -5,9 +5,9 @@
     "country": "China",
     "iata": "TGO",
     "icao": "ZBTL",
-    "latitude": 43.5567,
-    "longitude": 122.2,
-    "elevation": 0,
+    "latitude": 43.556702,
+    "longitude": 122.199997,
+    "elevation": 2395,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

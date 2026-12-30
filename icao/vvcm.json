@@ -1,13 +1,13 @@
 {
     "_csv_row": "4156",
-    "airport_name": "Ca Mau",
+    "airport_name": "Cà Mau Airport",
     "city": "Ca Mau",
     "country": "Vietnam",
     "iata": "CAH",
     "icao": "VVCM",
-    "latitude": 9.188049,
-    "longitude": 105.174721,
-    "elevation": 50,
+    "latitude": 9.177667,
+    "longitude": 105.177778,
+    "elevation": 6,
     "utc_offset": 7,
     "_class": "U",
     "timezone": "Asia/Saigon"

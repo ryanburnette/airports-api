@@ -5,9 +5,9 @@
     "country": "Iceland",
     "iata": "VPN",
     "icao": "BIVO",
-    "latitude": 65.7206,
+    "latitude": 65.720596,
     "longitude": -14.8506,
-    "elevation": 0,
+    "elevation": 16,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Atlantic/Reykjavik"

@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "CES",
     "icao": "YCNK",
-    "latitude": -32.7875,
-    "longitude": 151.342,
-    "elevation": 211,
+    "latitude": -32.787498,
+    "longitude": 151.341995,
+    "elevation": 210,
     "utc_offset": 10,
     "_class": "O",
     "timezone": "Australia/Sydney"

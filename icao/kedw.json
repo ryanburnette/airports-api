@@ -1,13 +1,13 @@
 {
     "_csv_row": "3512",
-    "airport_name": "Edwards Afb",
+    "airport_name": "Edwards Air Force Base",
     "city": "Edwards Afb",
     "country": "United States",
     "iata": "EDW",
     "icao": "KEDW",
-    "latitude": 34.905417,
-    "longitude": -117.883739,
-    "elevation": 2302,
+    "latitude": 34.910781,
+    "longitude": -117.886391,
+    "elevation": 2312,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

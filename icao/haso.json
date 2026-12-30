@@ -1,13 +1,13 @@
 {
     "_csv_row": "1119",
-    "airport_name": "Asosa",
+    "airport_name": "Asosa Airport",
     "city": "Asosa",
     "country": "Ethiopia",
     "iata": "ASO",
     "icao": "HASO",
-    "latitude": 10.01855,
-    "longitude": 34.586253,
-    "elevation": 5120,
+    "latitude": 10.018500328063965,
+    "longitude": 34.586299896240234,
+    "elevation": 5100,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "389",
-    "airport_name": "Hassfurt Schweinfurt",
+    "airport_name": "Haßfurt-Schweinfurt Airfield",
     "city": "Hassfurt",
     "country": "Germany",
     "iata": "",
     "icao": "EDQT",
-    "latitude": 50.018,
-    "longitude": 10.5295,
-    "elevation": 718,
+    "latitude": 50.0182,
+    "longitude": 10.529165,
+    "elevation": 719,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1095",
-    "airport_name": "Selibady",
+    "airport_name": "Sélibaby Airport",
     "city": "Selibabi",
     "country": "Mauritania",
     "iata": "SEY",
     "icao": "GQNS",
-    "latitude": 15.179692,
-    "longitude": -12.207272,
-    "elevation": 262,
+    "latitude": 15.179699897766113,
+    "longitude": -12.207300186157227,
+    "elevation": 219,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Africa/Nouakchott"

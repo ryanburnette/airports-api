@@ -1,13 +1,13 @@
 {
     "_csv_row": "416",
-    "airport_name": "Tartu",
+    "airport_name": "Tartu Airport",
     "city": "Tartu",
     "country": "Estonia",
     "iata": "TAY",
     "icao": "EETU",
-    "latitude": 58.307461,
-    "longitude": 26.690428,
-    "elevation": 219,
+    "latitude": 58.307438,
+    "longitude": 26.686473,
+    "elevation": 220,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Tallinn"

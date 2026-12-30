@@ -5,9 +5,9 @@
     "country": "Germany",
     "iata": "HDF",
     "icao": "EDAH",
-    "latitude": 53.878706,
-    "longitude": 14.152347,
-    "elevation": 93,
+    "latitude": 53.8787,
+    "longitude": 14.1523,
+    "elevation": 94,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

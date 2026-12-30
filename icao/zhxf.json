@@ -1,13 +1,13 @@
 {
     "_csv_row": "6360",
-    "airport_name": "Xiangfan Airport",
+    "airport_name": "Xiangyang Liuji Airport",
     "city": "Xiangfan",
     "country": "China",
     "iata": "XFN",
     "icao": "ZHXF",
-    "latitude": 32.1506,
-    "longitude": 112.291,
-    "elevation": 0,
+    "latitude": 32.152222,
+    "longitude": 112.291666,
+    "elevation": 234,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

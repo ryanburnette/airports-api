@@ -1,13 +1,13 @@
 {
     "_csv_row": "8943",
-    "airport_name": "Cuamba",
+    "airport_name": "Cuamba Airport",
     "city": "Cuamba",
     "country": "Mozambique",
     "iata": "FXO",
     "icao": "FQCB",
-    "latitude": -14.8175,
-    "longitude": 36.528333,
-    "elevation": 1931,
+    "latitude": -14.815,
+    "longitude": 36.529999,
+    "elevation": 1919,
     "utc_offset": 2,
     "_class": "N",
     "timezone": "Africa/Maputo"

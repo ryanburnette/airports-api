@@ -1,13 +1,13 @@
 {
     "_csv_row": "5774",
-    "airport_name": "Quincy Regional Baldwin Field",
+    "airport_name": "Quincy Regional Airport Baldwin Field",
     "city": "Quincy",
     "country": "United States",
     "iata": "UIN",
     "icao": "KUIN",
-    "latitude": 39.9427,
-    "longitude": -91.1946,
-    "elevation": 769,
+    "latitude": 39.942699,
+    "longitude": -91.194603,
+    "elevation": 768,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

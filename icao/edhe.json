@@ -1,13 +1,13 @@
 {
     "_csv_row": "6522",
-    "airport_name": "Uetersen",
+    "airport_name": "Uetersen-Heist Airfield",
     "city": "Uetersen",
     "country": "Germany",
     "iata": "",
     "icao": "EDHE",
-    "latitude": 53.646667,
-    "longitude": 9.704167,
-    "elevation": 7,
+    "latitude": 53.645477,
+    "longitude": 9.703503,
+    "elevation": 23,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

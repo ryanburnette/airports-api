@@ -1,13 +1,13 @@
 {
     "_csv_row": "932",
-    "airport_name": "Maroantsetra",
+    "airport_name": "Maroantsetra Airport",
     "city": "Maroantsetra",
     "country": "Madagascar",
     "iata": "WMN",
     "icao": "FMNR",
-    "latitude": -15.436666,
-    "longitude": 49.688332,
-    "elevation": 13,
+    "latitude": -15.437742,
+    "longitude": 49.689081,
+    "elevation": 9,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Indian/Antananarivo"

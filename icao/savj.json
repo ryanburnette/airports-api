@@ -1,13 +1,13 @@
 {
     "_csv_row": "7230",
-    "airport_name": "Ingeniero Jacobacci",
+    "airport_name": "Ingeniero Jacobacci - Captain H R Bordón Airport",
     "city": "Ingeniero Jacobacci",
     "country": "Argentina",
     "iata": "IGB",
     "icao": "SAVJ",
-    "latitude": -41.3,
-    "longitude": -69.5833,
-    "elevation": 2936,
+    "latitude": -41.3209,
+    "longitude": -69.574898,
+    "elevation": 2925,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1133",
-    "airport_name": "Mersa Matruh",
+    "airport_name": "Mersa Matruh International Airport",
     "city": "Mersa-matruh",
     "country": "Egypt",
     "iata": "MUH",
     "icao": "HEMM",
-    "latitude": 31.325356,
-    "longitude": 27.221689,
-    "elevation": 94,
+    "latitude": 31.324313,
+    "longitude": 27.22227,
+    "elevation": 75,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

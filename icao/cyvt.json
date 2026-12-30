@@ -1,13 +1,13 @@
 {
     "_csv_row": "157",
-    "airport_name": "Buffalo Narrows",
+    "airport_name": "Buffalo Narrows Airport",
     "city": "Buffalo Narrows",
     "country": "Canada",
     "iata": "YVT",
     "icao": "CYVT",
-    "latitude": 55.841944,
-    "longitude": -108.4175,
-    "elevation": 1444,
+    "latitude": 55.8418998718,
+    "longitude": -108.417999268,
+    "elevation": 1423,
     "utc_offset": -6,
     "_class": "N",
     "timezone": "America/Regina"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2508",
-    "airport_name": "Mar Del Plata",
+    "airport_name": "Ástor Piazzola International Airport",
     "city": "Mar Del Plata",
     "country": "Argentina",
     "iata": "MDQ",
     "icao": "SAZM",
-    "latitude": -37.934167,
-    "longitude": -57.573333,
-    "elevation": 71,
+    "latitude": -37.9342,
+    "longitude": -57.5733,
+    "elevation": 72,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

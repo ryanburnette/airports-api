@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "TRM",
     "icao": "KTRM",
-    "latitude": 33.626666,
-    "longitude": -116.1596667,
-    "elevation": 0,
+    "latitude": 33.62670135498,
+    "longitude": -116.16000366211,
+    "elevation": -115,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

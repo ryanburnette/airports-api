@@ -5,9 +5,9 @@
     "country": "Switzerland",
     "iata": "BXO",
     "icao": "LSZC",
-    "latitude": 46.9725,
-    "longitude": 8.398611,
-    "elevation": 1464,
+    "latitude": 46.974444,
+    "longitude": 8.396944,
+    "elevation": 1475,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Zurich"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2592",
-    "airport_name": "Dix Sept Rosado",
+    "airport_name": "Dix-Sept Rosado Airport",
     "city": "Mocord",
     "country": "Brazil",
-    "iata": "",
+    "iata": "MVF",
     "icao": "SBMS",
-    "latitude": -5.201919,
-    "longitude": -37.364347,
-    "elevation": 77,
+    "latitude": -5.20192,
+    "longitude": -37.3643,
+    "elevation": 76,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

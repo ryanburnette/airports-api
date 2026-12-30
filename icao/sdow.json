@@ -1,13 +1,13 @@
 {
     "_csv_row": "8239",
-    "airport_name": "Ourilandia do Norte Airport",
+    "airport_name": "Ourilândia do Norte Airport",
     "city": "Ourilandia do Norte",
     "country": "Brazil",
     "iata": "OIA",
     "icao": "SDOW",
-    "latitude": -6.763056,
-    "longitude": -51.05,
-    "elevation": 229,
+    "latitude": -6.762992,
+    "longitude": -51.04993,
+    "elevation": 751,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2820",
-    "airport_name": "San Fernando De Atabapo",
+    "airport_name": "San Fernando de Atabapo Airport",
     "city": "San Fernando Deatabapo",
     "country": "Venezuela",
     "iata": "",
     "icao": "SVAT",
-    "latitude": 4.051819,
-    "longitude": -67.701072,
-    "elevation": 298,
+    "latitude": 4.051683,
+    "longitude": -67.701133,
+    "elevation": 301,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

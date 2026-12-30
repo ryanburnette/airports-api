@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "LOT",
     "icao": "KLOT",
-    "latitude": 41.606326,
-    "longitude": -88.083003,
-    "elevation": 680,
+    "latitude": 41.6073,
+    "longitude": -88.096199,
+    "elevation": 679,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

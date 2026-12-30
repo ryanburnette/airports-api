@@ -1,13 +1,13 @@
 {
     "_csv_row": "6352",
-    "airport_name": "Changde Airport",
+    "airport_name": "Changde Taohuayuan Airport",
     "city": "Changde",
     "country": "China",
     "iata": "CGD",
     "icao": "ZGCD",
     "latitude": 28.9189,
-    "longitude": 111.64,
-    "elevation": 0,
+    "longitude": 111.639999,
+    "elevation": 128,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3654",
-    "airport_name": "Ardmore Muni",
+    "airport_name": "Ardmore Municipal Airport",
     "city": "Ardmore",
     "country": "United States",
     "iata": "ADM",
     "icao": "KADM",
-    "latitude": 34.300833,
-    "longitude": -97.008889,
-    "elevation": 762,
+    "latitude": 34.30301,
+    "longitude": -97.0196342,
+    "elevation": 777,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

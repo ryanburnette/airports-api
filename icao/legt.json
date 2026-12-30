@@ -1,13 +1,13 @@
 {
     "_csv_row": "1224",
-    "airport_name": "Getafe",
+    "airport_name": "Getafe Air Base",
     "city": "Madrid",
     "country": "Spain",
     "iata": "",
     "icao": "LEGT",
-    "latitude": 40.294139,
-    "longitude": -3.723833,
-    "elevation": 2029,
+    "latitude": 40.294102,
+    "longitude": -3.72383,
+    "elevation": 2034,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

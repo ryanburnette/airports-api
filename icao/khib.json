@@ -1,13 +1,13 @@
 {
     "_csv_row": "3650",
-    "airport_name": "Chisholm Hibbing",
+    "airport_name": "Range Regional Airport",
     "city": "Hibbing",
     "country": "United States",
     "iata": "HIB",
     "icao": "KHIB",
-    "latitude": 47.3866,
-    "longitude": -92.838994,
-    "elevation": 1353,
+    "latitude": 47.384831,
+    "longitude": -92.836905,
+    "elevation": 1354,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

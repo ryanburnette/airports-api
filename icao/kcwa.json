@@ -1,13 +1,13 @@
 {
     "_csv_row": "4045",
-    "airport_name": "Central Wisconsin",
+    "airport_name": "Central Wisconsin Airport",
     "city": "Wassau",
     "country": "United States",
     "iata": "CWA",
     "icao": "KCWA",
-    "latitude": 44.772726,
-    "longitude": -89.646635,
-    "elevation": 840,
+    "latitude": 44.777448,
+    "longitude": -89.670238,
+    "elevation": 1277,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

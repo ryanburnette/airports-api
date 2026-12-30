@@ -1,13 +1,13 @@
 {
     "_csv_row": "2600",
-    "airport_name": "Prefeito Doutor Joao Silva Filho",
+    "airport_name": "Parnaíba - Prefeito Doutor João Silva Filho International Airport",
     "city": "Parnaiba",
     "country": "Brazil",
-    "iata": "",
+    "iata": "PHB",
     "icao": "SBPB",
-    "latitude": -2.893747,
-    "longitude": -41.731961,
-    "elevation": 16,
+    "latitude": -2.89375,
+    "longitude": -41.731998,
+    "elevation": 23,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

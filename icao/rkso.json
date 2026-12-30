@@ -1,13 +1,13 @@
 {
     "_csv_row": "2377",
-    "airport_name": "Osan Ab",
+    "airport_name": "Osan Air Base",
     "city": "Osan",
     "country": "South Korea",
     "iata": "OSN",
     "icao": "RKSO",
-    "latitude": 37.090617,
-    "longitude": 127.029594,
-    "elevation": 40,
+    "latitude": 37.091457,
+    "longitude": 127.029448,
+    "elevation": 38,
     "utc_offset": 9,
     "_class": "U",
     "timezone": "Asia/Seoul"

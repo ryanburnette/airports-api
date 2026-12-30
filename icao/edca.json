@@ -1,13 +1,13 @@
 {
     "_csv_row": "334",
-    "airport_name": "Anklam",
+    "airport_name": "Anklam Otto Lilienthal Airfield",
     "city": "Anklam",
     "country": "Germany",
     "iata": "",
     "icao": "EDCA",
-    "latitude": 53.8327,
-    "longitude": 13.669131,
-    "elevation": 18,
+    "latitude": 53.832801,
+    "longitude": 13.668607,
+    "elevation": 16,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4196",
-    "airport_name": "Kastelorizo",
+    "airport_name": "Kastelorizo Airport",
     "city": "Kastelorizo",
     "country": "Greece",
     "iata": "KZS",
     "icao": "LGKJ",
-    "latitude": 36.127777,
-    "longitude": 29.566656,
-    "elevation": 474,
+    "latitude": 36.141701,
+    "longitude": 29.576401,
+    "elevation": 489,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Athens"

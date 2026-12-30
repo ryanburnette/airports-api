@@ -1,13 +1,13 @@
 {
     "_csv_row": "6961",
-    "airport_name": "Oxnard - Ventura County",
+    "airport_name": "Oxnard Airport",
     "city": "Oxnard",
     "country": "United States",
     "iata": "OXR",
     "icao": "KOXR",
-    "latitude": 34.200833,
-    "longitude": -119.207222,
-    "elevation": 15,
+    "latitude": 34.200801849365,
+    "longitude": -119.20700073242,
+    "elevation": 45,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

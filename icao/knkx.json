@@ -1,13 +1,13 @@
 {
     "_csv_row": "3505",
-    "airport_name": "Miramar Mcas",
+    "airport_name": "Miramar Marine Corps Air Station - Mitscher Field",
     "city": "Miramar",
     "country": "United States",
     "iata": "NKX",
     "icao": "KNKX",
-    "latitude": 32.867694,
-    "longitude": -117.14175,
-    "elevation": 478,
+    "latitude": 32.86840057,
+    "longitude": -117.1429977,
+    "elevation": 477,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

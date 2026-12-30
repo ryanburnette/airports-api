@@ -1,13 +1,13 @@
 {
     "_csv_row": "1230",
-    "airport_name": "Malaga",
+    "airport_name": "Málaga-Costa del Sol Airport",
     "city": "Malaga",
     "country": "Spain",
     "iata": "AGP",
     "icao": "LEMG",
-    "latitude": 36.6749,
-    "longitude": -4.499106,
-    "elevation": 52,
+    "latitude": 36.678234,
+    "longitude": -4.500208,
+    "elevation": 53,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

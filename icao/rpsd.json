@@ -1,13 +1,13 @@
 {
     "_csv_row": "8431",
-    "airport_name": "Taytay Sandoval",
+    "airport_name": "Cesar Lim Rodriguez (Taytay-Sandoval) Airport",
     "city": "Taytay",
     "country": "Philippines",
     "iata": "RZP",
     "icao": "RPSD",
-    "latitude": 11.05167,
-    "longitude": 119.5183,
-    "elevation": 75,
+    "latitude": 11.05065,
+    "longitude": 119.519266,
+    "elevation": 80,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Manila"

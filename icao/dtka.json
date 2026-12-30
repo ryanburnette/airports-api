@@ -1,13 +1,13 @@
 {
     "_csv_row": "4316",
-    "airport_name": "7 Novembre",
+    "airport_name": "Tabarka-Aïn Draham International Airport",
     "city": "Tabarka",
     "country": "Tunisia",
     "iata": "TBJ",
     "icao": "DTKA",
-    "latitude": 36.978333,
-    "longitude": 8.876389,
-    "elevation": 0,
+    "latitude": 36.98,
+    "longitude": 8.87694,
+    "elevation": 230,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Africa/Tunis"

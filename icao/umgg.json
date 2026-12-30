@@ -1,13 +1,13 @@
 {
     "_csv_row": "2950",
-    "airport_name": "Gomel",
+    "airport_name": "Gomel Airport",
     "city": "Gomel",
     "country": "Belarus",
     "iata": "GME",
     "icao": "UMGG",
-    "latitude": 52.527022,
-    "longitude": 31.016692,
-    "elevation": 471,
+    "latitude": 52.527000427246094,
+    "longitude": 31.016700744628906,
+    "elevation": 472,
     "utc_offset": 3,
     "_class": "E",
     "timezone": "Europe/Minsk"

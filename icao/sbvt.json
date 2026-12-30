@@ -1,13 +1,13 @@
 {
     "_csv_row": "2638",
-    "airport_name": "Goiabeiras",
+    "airport_name": "Eurico de Aguiar Salles International Airport",
     "city": "Vitoria",
     "country": "Brazil",
     "iata": "VIX",
     "icao": "SBVT",
-    "latitude": -20.258056,
-    "longitude": -40.286389,
-    "elevation": 11,
+    "latitude": -20.258,
+    "longitude": -40.285,
+    "elevation": 34,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2524",
-    "airport_name": "Alta Floresta",
+    "airport_name": "Piloto Osvaldo Marques Dias Airport",
     "city": "Alta Floresta",
     "country": "Brazil",
     "iata": "AFL",
     "icao": "SBAT",
-    "latitude": -9.866092,
-    "longitude": -56.106206,
-    "elevation": 947,
+    "latitude": -9.866389,
+    "longitude": -56.106298,
+    "elevation": 948,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Campo_Grande"

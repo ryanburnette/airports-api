@@ -1,13 +1,13 @@
 {
     "_csv_row": "302",
-    "airport_name": "Brussels Natl",
+    "airport_name": "Brussels Airport",
     "city": "Brussels",
     "country": "Belgium",
     "iata": "BRU",
     "icao": "EBBR",
-    "latitude": 50.901389,
-    "longitude": 4.484444,
-    "elevation": 184,
+    "latitude": 50.901402,
+    "longitude": 4.48444,
+    "elevation": 175,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Brussels"

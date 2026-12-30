@@ -1,13 +1,13 @@
 {
     "_csv_row": "52",
-    "airport_name": "Edson",
+    "airport_name": "Edson Airport",
     "city": "Edson",
     "country": "Canada",
     "iata": "YET",
     "icao": "CYET",
-    "latitude": 53.578888,
-    "longitude": -116.465,
-    "elevation": 3041,
+    "latitude": 53.578899383499994,
+    "longitude": -116.464996338,
+    "elevation": 3043,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Edmonton"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "8467",
-    "airport_name": "Punitz-Guessing",
+    "airport_name": "Punitz-Güssing Airfield",
     "city": "Punitz-Guessing",
     "country": "Austria",
     "iata": "",
     "icao": "LOGG",
-    "latitude": 47.14833,
-    "longitude": 16.31833,
-    "elevation": 950,
+    "latitude": 47.147222,
+    "longitude": 16.316667,
+    "elevation": 949,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

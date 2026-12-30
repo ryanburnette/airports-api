@@ -1,13 +1,13 @@
 {
     "_csv_row": "2166",
-    "airport_name": "Chah Bahar",
+    "airport_name": "Chabahar Konarak International Airport",
     "city": "Chah Bahar",
     "country": "Iran",
     "iata": "ZBR",
     "icao": "OIZC",
-    "latitude": 25.44335,
-    "longitude": 60.382114,
-    "elevation": 43,
+    "latitude": 25.44319,
+    "longitude": 60.382167,
+    "elevation": 13,
     "utc_offset": 3.5,
     "_class": "E",
     "timezone": "Asia/Tehran"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2602",
-    "airport_name": "Lauro Kurtz",
+    "airport_name": "Lauro Kurtz Airport",
     "city": "Passo Fundo",
     "country": "Brazil",
     "iata": "PFB",
     "icao": "SBPF",
-    "latitude": -28.243989,
-    "longitude": -52.326558,
-    "elevation": 2376,
+    "latitude": -28.243976,
+    "longitude": -52.32777,
+    "elevation": 2380,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "72",
-    "airport_name": "Hay River",
+    "airport_name": "Hay River / Merlyn Carter Airport",
     "city": "Hay River",
     "country": "Canada",
     "iata": "YHY",
     "icao": "CYHY",
-    "latitude": 60.839722,
-    "longitude": -115.782778,
-    "elevation": 543,
+    "latitude": 60.8396987915,
+    "longitude": -115.782997131,
+    "elevation": 541,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Edmonton"

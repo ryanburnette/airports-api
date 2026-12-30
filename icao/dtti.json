@@ -1,13 +1,13 @@
 {
     "_csv_row": "292",
-    "airport_name": "Borj El Amri",
+    "airport_name": "Borj El Amri Airport",
     "city": "Bordj El Amri",
     "country": "Tunisia",
     "iata": "",
     "icao": "DTTI",
-    "latitude": 36.721339,
-    "longitude": 9.943147,
-    "elevation": 108,
+    "latitude": 36.721298,
+    "longitude": 9.94315,
+    "elevation": 110,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Africa/Tunis"

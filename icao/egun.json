@@ -1,11 +1,11 @@
 {
     "_csv_row": "557",
-    "airport_name": "Mildenhall",
+    "airport_name": "RAF Mildenhall",
     "city": "Mildenhall",
     "country": "United Kingdom",
     "iata": "MHZ",
     "icao": "EGUN",
-    "latitude": 52.361933,
+    "latitude": 52.3619,
     "longitude": 0.486406,
     "elevation": 33,
     "utc_offset": 0,

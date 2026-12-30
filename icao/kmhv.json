@@ -1,13 +1,13 @@
 {
     "_csv_row": "7026",
-    "airport_name": "Mojave",
+    "airport_name": "Mojave Air \u0026  Space Port",
     "city": "Mojave",
     "country": "United States",
     "iata": "MHV",
     "icao": "KMHV",
-    "latitude": 35.059364,
-    "longitude": -118.151856,
-    "elevation": 2791,
+    "latitude": 35.056391,
+    "longitude": -118.145342,
+    "elevation": 2801,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

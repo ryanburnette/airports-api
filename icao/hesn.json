@@ -1,13 +1,13 @@
 {
     "_csv_row": "1136",
-    "airport_name": "Aswan Intl",
+    "airport_name": "Aswan International Airport",
     "city": "Aswan",
     "country": "Egypt",
     "iata": "ASW",
     "icao": "HESN",
-    "latitude": 23.964356,
-    "longitude": 32.819975,
-    "elevation": 662,
+    "latitude": 23.961075,
+    "longitude": 32.820382,
+    "elevation": 650,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

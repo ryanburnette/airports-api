@@ -1,13 +1,13 @@
 {
     "_csv_row": "1500",
-    "airport_name": "Crotone",
+    "airport_name": "Crotone Sant'Anna Pythagoras Airport",
     "city": "Crotone",
     "country": "Italy",
     "iata": "CRV",
     "icao": "LIBC",
-    "latitude": 38.997225,
-    "longitude": 17.080169,
-    "elevation": 521,
+    "latitude": 38.9972,
+    "longitude": 17.0802,
+    "elevation": 522,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

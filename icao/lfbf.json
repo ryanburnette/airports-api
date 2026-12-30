@@ -1,11 +1,11 @@
 {
     "_csv_row": "1266",
-    "airport_name": "Francazal",
+    "airport_name": "Toulouse-Francazal (BA 101) Air Base",
     "city": "Toulouse",
     "country": "France",
     "iata": "",
     "icao": "LFBF",
-    "latitude": 43.545555,
+    "latitude": 43.545601,
     "longitude": 1.3675,
     "elevation": 535,
     "utc_offset": 1,

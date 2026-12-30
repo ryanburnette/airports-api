@@ -1,13 +1,13 @@
 {
     "_csv_row": "6718",
-    "airport_name": "St Marys Airport",
+    "airport_name": "St Mary's Airport",
     "city": "St Mary's",
     "country": "United States",
     "iata": "KSM",
     "icao": "PASM",
-    "latitude": 62.0605,
-    "longitude": -163.302,
-    "elevation": 311,
+    "latitude": 62.060501,
+    "longitude": -163.302002,
+    "elevation": 312,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

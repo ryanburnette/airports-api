@@ -6,8 +6,8 @@
     "iata": "MGC",
     "icao": "KMGC",
     "latitude": 41.7033,
-    "longitude": -86.8211,
-    "elevation": 500,
+    "longitude": -86.821198,
+    "elevation": 655,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

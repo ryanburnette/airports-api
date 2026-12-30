@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "KUK",
     "icao": "PFKA",
-    "latitude": 60.873333,
-    "longitude": -162.524444,
-    "elevation": 40,
+    "latitude": 60.872747,
+    "longitude": -162.5247,
+    "elevation": 48,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

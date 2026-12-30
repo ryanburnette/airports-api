@@ -1,13 +1,13 @@
 {
     "_csv_row": "7522",
-    "airport_name": "Kinston Regional Jetport",
+    "airport_name": "Kinston Regional Jetport At Stallings Field",
     "city": "Kinston",
     "country": "United States",
     "iata": "ISO",
     "icao": "KISO",
-    "latitude": 35.331389,
-    "longitude": -77.608889,
-    "elevation": 94,
+    "latitude": 35.331401825,
+    "longitude": -77.60880279540001,
+    "elevation": 93,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

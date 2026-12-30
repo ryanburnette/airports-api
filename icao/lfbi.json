@@ -1,11 +1,11 @@
 {
     "_csv_row": "1268",
-    "airport_name": "Biard",
+    "airport_name": "Poitiers-Biard Airport",
     "city": "Poitiers",
     "country": "France",
     "iata": "PIS",
     "icao": "LFBI",
-    "latitude": 46.587745,
+    "latitude": 46.5877,
     "longitude": 0.306666,
     "elevation": 423,
     "utc_offset": 1,

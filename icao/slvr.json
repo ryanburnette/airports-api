@@ -1,13 +1,13 @@
 {
     "_csv_row": "2771",
-    "airport_name": "Viru Viru Intl",
+    "airport_name": "Viru Viru International Airport",
     "city": "Santa Cruz",
     "country": "Bolivia",
     "iata": "VVI",
     "icao": "SLVR",
-    "latitude": -17.644756,
-    "longitude": -63.135364,
-    "elevation": 1225,
+    "latitude": -17.6448,
+    "longitude": -63.135399,
+    "elevation": 1224,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/La_Paz"

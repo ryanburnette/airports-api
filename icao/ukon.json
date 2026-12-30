@@ -1,11 +1,11 @@
 {
     "_csv_row": "6990",
-    "airport_name": "Mykolaiv International Airport",
+    "airport_name": "Mykolaiv International Airport [CLOSED]",
     "city": "Nikolayev",
     "country": "Ukraine",
     "iata": "NLV",
     "icao": "UKON",
-    "latitude": 47.0579,
+    "latitude": 47.057899,
     "longitude": 31.9198,
     "elevation": 184,
     "utc_offset": 2,

@@ -1,13 +1,13 @@
 {
     "_csv_row": "379",
-    "airport_name": "Straubing",
+    "airport_name": "Straubing Airport",
     "city": "Straubing",
     "country": "Germany",
-    "iata": "",
+    "iata": "RBM",
     "icao": "EDMS",
-    "latitude": 48.90095,
-    "longitude": 12.518186,
-    "elevation": 1054,
+    "latitude": 48.900833,
+    "longitude": 12.516667,
+    "elevation": 1047,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

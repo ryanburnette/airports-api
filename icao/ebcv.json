@@ -1,13 +1,13 @@
 {
     "_csv_row": "305",
-    "airport_name": "Chievres Ab",
+    "airport_name": "Chièvres Air Base",
     "city": "Chievres",
     "country": "Belgium",
     "iata": "",
     "icao": "EBCV",
-    "latitude": 50.575833,
+    "latitude": 50.575802,
     "longitude": 3.831,
-    "elevation": 193,
+    "elevation": 194,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Brussels"

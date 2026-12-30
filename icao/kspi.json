@@ -1,13 +1,13 @@
 {
     "_csv_row": "4336",
-    "airport_name": "Abraham Lincoln Capital",
+    "airport_name": "Abraham Lincoln Capital Airport",
     "city": "Springfield",
     "country": "United States",
     "iata": "SPI",
     "icao": "KSPI",
-    "latitude": 39.8441,
-    "longitude": -89.677889,
-    "elevation": 597,
+    "latitude": 39.844101,
+    "longitude": -89.677902,
+    "elevation": 598,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

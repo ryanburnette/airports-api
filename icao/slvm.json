@@ -1,13 +1,13 @@
 {
     "_csv_row": "2770",
-    "airport_name": "Tcnl Rafael Pabon",
+    "airport_name": "Teniente Coronel Rafael Pabón Airport",
     "city": "Villa Montes",
     "country": "Bolivia",
-    "iata": "",
+    "iata": "VLM",
     "icao": "SLVM",
-    "latitude": -21.255231,
-    "longitude": -63.405611,
-    "elevation": 1306,
+    "latitude": -21.255199432399998,
+    "longitude": -63.4056015015,
+    "elevation": 1305,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/La_Paz"

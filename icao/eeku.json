@@ -5,9 +5,9 @@
     "country": "Estonia",
     "iata": "",
     "icao": "EEKU",
-    "latitude": 58.148,
-    "longitude": 24.003,
-    "elevation": 50,
+    "latitude": 58.148039,
+    "longitude": 23.998523,
+    "elevation": 10,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Europe/Tallinn"

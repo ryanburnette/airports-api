@@ -1,13 +1,13 @@
 {
     "_csv_row": "2851",
-    "airport_name": "Simon Bolivar Intl",
+    "airport_name": "Maiquetía Simón Bolívar International Airport",
     "city": "Caracas",
     "country": "Venezuela",
     "iata": "CCS",
     "icao": "SVMI",
-    "latitude": 10.603117,
-    "longitude": -66.990583,
-    "elevation": 235,
+    "latitude": 10.602214,
+    "longitude": -66.991174,
+    "elevation": 234,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

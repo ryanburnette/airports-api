@@ -1,13 +1,13 @@
 {
     "_csv_row": "7768",
-    "airport_name": "Cheremshanka",
+    "airport_name": "Krasnoyarsk Cheremshanka Airport",
     "city": "Krasnoyarsk",
     "country": "Russia",
-    "iata": "",
+    "iata": "KCY",
     "icao": "UNKM",
-    "latitude": 56.179,
-    "longitude": 92.54265,
-    "elevation": 1000,
+    "latitude": 56.177584,
+    "longitude": 92.545881,
+    "elevation": 833,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Krasnoyarsk"

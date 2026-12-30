@@ -1,13 +1,13 @@
 {
     "_csv_row": "23",
-    "airport_name": "Shearwater",
+    "airport_name": "CFB Shearwater Heliport",
     "city": "Halifax",
     "country": "Canada",
     "iata": "YAW",
     "icao": "CYAW",
-    "latitude": 44.639721,
-    "longitude": -63.499444,
-    "elevation": 167,
+    "latitude": 44.636782,
+    "longitude": -63.502107,
+    "elevation": 144,
     "utc_offset": -4,
     "_class": "A",
     "timezone": "America/Halifax"

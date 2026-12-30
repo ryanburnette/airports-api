@@ -1,13 +1,13 @@
 {
     "_csv_row": "7381",
-    "airport_name": "Labrea Airport",
+    "airport_name": "Lábrea Airport",
     "city": "Labrea",
     "country": "Brazil",
     "iata": "LBR",
     "icao": "SWLB",
-    "latitude": -7.258889,
-    "longitude": -64.797778,
-    "elevation": 225,
+    "latitude": -7.27897,
+    "longitude": -64.769501,
+    "elevation": 243,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

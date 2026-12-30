@@ -1,13 +1,13 @@
 {
     "_csv_row": "3649",
-    "airport_name": "Eielson Afb",
+    "airport_name": "Eielson Air Force Base",
     "city": "Fairbanks",
     "country": "United States",
     "iata": "EIL",
     "icao": "PAEI",
-    "latitude": 64.665667,
-    "longitude": -147.1015,
-    "elevation": 548,
+    "latitude": 64.66570282,
+    "longitude": -147.102005,
+    "elevation": 547,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

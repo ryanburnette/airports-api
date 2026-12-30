@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "RBD",
     "icao": "KRBD",
-    "latitude": 32.680833,
-    "longitude": -96.868333,
-    "elevation": 201,
+    "latitude": 32.6809005737,
+    "longitude": -96.8682022095,
+    "elevation": 660,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

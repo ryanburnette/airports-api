@@ -1,13 +1,13 @@
 {
     "_csv_row": "3534",
-    "airport_name": "Davis Fld",
+    "airport_name": "Muskogee-Davis Regional Airport",
     "city": "Muskogee",
     "country": "United States",
     "iata": "MKO",
     "icao": "KMKO",
-    "latitude": 35.656489,
-    "longitude": -95.366656,
-    "elevation": 612,
+    "latitude": 35.656502,
+    "longitude": -95.366699,
+    "elevation": 611,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

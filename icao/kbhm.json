@@ -1,13 +1,13 @@
 {
     "_csv_row": "3811",
-    "airport_name": "Birmingham Intl",
+    "airport_name": "Birmingham-Shuttlesworth International Airport",
     "city": "Birmingham",
     "country": "United States",
     "iata": "BHM",
     "icao": "KBHM",
-    "latitude": 33.562942,
-    "longitude": -86.75355,
-    "elevation": 644,
+    "latitude": 33.562877,
+    "longitude": -86.750712,
+    "elevation": 650,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

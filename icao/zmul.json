@@ -1,13 +1,13 @@
 {
     "_csv_row": "7470",
-    "airport_name": "Olgii Airport",
+    "airport_name": "Ölgii Mongolei International Airport",
     "city": "Olgii",
     "country": "Mongolia",
     "iata": "ULG",
     "icao": "ZMUL",
-    "latitude": 48.991667,
-    "longitude": 89.919722,
-    "elevation": 5610,
+    "latitude": 48.993301,
+    "longitude": 89.922501,
+    "elevation": 5732,
     "utc_offset": 7,
     "_class": "U",
     "timezone": "Asia/Hovd"

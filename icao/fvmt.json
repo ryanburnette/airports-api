@@ -1,11 +1,11 @@
 {
     "_csv_row": "1007",
-    "airport_name": "Mutoko",
+    "airport_name": "Mutoko Airport",
     "city": "Mutoko",
     "country": "Zimbabwe",
     "iata": "",
     "icao": "FVMT",
-    "latitude": -17.431917,
+    "latitude": -17.4319,
     "longitude": 32.184502,
     "elevation": 3950,
     "utc_offset": 2,

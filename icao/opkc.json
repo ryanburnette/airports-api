@@ -1,11 +1,11 @@
 {
     "_csv_row": "2206",
-    "airport_name": "Jinnah Intl",
+    "airport_name": "Jinnah International Airport",
     "city": "Karachi",
     "country": "Pakistan",
     "iata": "KHI",
     "icao": "OPKC",
-    "latitude": 24.906547,
+    "latitude": 24.9065,
     "longitude": 67.160797,
     "elevation": 100,
     "utc_offset": 5,

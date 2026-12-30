@@ -1,13 +1,13 @@
 {
     "_csv_row": "7053",
-    "airport_name": "Zamperini Field Airport",
+    "airport_name": "Zamperini Field",
     "city": "Torrance",
     "country": "United States",
     "iata": "TOA",
     "icao": "KTOA",
-    "latitude": 33.803392,
-    "longitude": -118.339611,
-    "elevation": 101,
+    "latitude": 33.803398132324,
+    "longitude": -118.33999633789,
+    "elevation": 103,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

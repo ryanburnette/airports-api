@@ -1,13 +1,13 @@
 {
     "_csv_row": "3850",
-    "airport_name": "Hobart Muni",
+    "airport_name": "Hobart Regional Airport",
     "city": "Hobart",
     "country": "United States",
     "iata": "HBR",
     "icao": "KHBR",
-    "latitude": 34.991308,
-    "longitude": -99.051353,
-    "elevation": 1564,
+    "latitude": 34.991317,
+    "longitude": -99.051313,
+    "elevation": 1563,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

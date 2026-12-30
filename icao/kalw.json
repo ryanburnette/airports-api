@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "ALW",
     "icao": "KALW",
-    "latitude": 46.0949,
-    "longitude": -118.288,
-    "elevation": 1191,
+    "latitude": 46.09489822,
+    "longitude": -118.288002,
+    "elevation": 1194,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

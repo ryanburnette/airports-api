@@ -1,13 +1,13 @@
 {
     "_csv_row": "9394",
-    "airport_name": "Nordfjordur Airport",
+    "airport_name": "Norðfjörður Airport",
     "city": "Nordfjordur",
     "country": "Iceland",
     "iata": "NOR",
     "icao": "BINF",
     "latitude": 65.131897,
-    "longitude": -13.7463999,
-    "elevation": 3648,
+    "longitude": -13.7464,
+    "elevation": 13,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Atlantic/Reykjavik"

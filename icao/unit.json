@@ -1,13 +1,13 @@
 {
     "_csv_row": "8427",
-    "airport_name": "Tura",
+    "airport_name": "Tura Mountain Airport",
     "city": "Tura",
     "country": "Russia",
-    "iata": "",
+    "iata": "GOY",
     "icao": "UNIT",
-    "latitude": 64.33,
-    "longitude": 100.43,
-    "elevation": 400,
+    "latitude": 64.333511,
+    "longitude": 100.432892,
+    "elevation": 2044,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Krasnoyarsk"

@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "FFT",
     "icao": "KFFT",
-    "latitude": 38.1819722,
-    "longitude": -84.9061389,
-    "elevation": 812,
+    "latitude": 38.181698,
+    "longitude": -84.906764,
+    "elevation": 806,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

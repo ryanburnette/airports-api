@@ -1,13 +1,13 @@
 {
     "_csv_row": "1864",
-    "airport_name": "Puerto Cabezas",
+    "airport_name": "Puerto Cabezas Airport",
     "city": "Puerto Cabezas",
     "country": "Nicaragua",
     "iata": "PUZ",
     "icao": "MNPC",
-    "latitude": 14.047194,
-    "longitude": -83.386722,
-    "elevation": 69,
+    "latitude": 14.047200202941895,
+    "longitude": -83.38670349121094,
+    "elevation": 52,
     "utc_offset": -6,
     "_class": "U",
     "timezone": "America/Managua"

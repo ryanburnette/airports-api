@@ -1,13 +1,13 @@
 {
     "_csv_row": "9378",
-    "airport_name": "Olekminsk Airport",
+    "airport_name": "Olyokminsk Airport",
     "city": "Olekminsk",
     "country": "Russia",
-    "iata": "",
+    "iata": "OLZ",
     "icao": "UEMO",
-    "latitude": 60.399167,
-    "longitude": 120.464167,
-    "elevation": 426,
+    "latitude": 60.401833,
+    "longitude": 120.476094,
+    "elevation": 656,
     "utc_offset": 10,
     "_class": "E",
     "timezone": "Asia/Yakutsk"

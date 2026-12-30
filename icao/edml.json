@@ -1,13 +1,13 @@
 {
     "_csv_row": "8006",
-    "airport_name": "Landshut Ellermuehle",
+    "airport_name": "Landshut Airfield",
     "city": "Landshut",
     "country": "Germany",
     "iata": "",
     "icao": "EDML",
-    "latitude": 48.5133333333333,
-    "longitude": 12.035,
-    "elevation": 1200,
+    "latitude": 48.512019,
+    "longitude": 12.034865,
+    "elevation": 1312,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1051",
-    "airport_name": "Fuerteventura",
+    "airport_name": "Fuerteventura Airport",
     "city": "Fuerteventura",
     "country": "Spain",
     "iata": "FUE",
     "icao": "GCFV",
-    "latitude": 28.452717,
-    "longitude": -13.863761,
-    "elevation": 83,
+    "latitude": 28.4527,
+    "longitude": -13.8638,
+    "elevation": 85,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Atlantic/Canary"

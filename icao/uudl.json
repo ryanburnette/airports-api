@@ -1,13 +1,13 @@
 {
     "_csv_row": "6940",
-    "airport_name": "Tunoshna",
+    "airport_name": "Golden Ring Yaroslavl International Airport",
     "city": "Yaroslavl",
     "country": "Russia",
     "iata": "IAR",
     "icao": "UUDL",
-    "latitude": 57.560666676667,
-    "longitude": 40.157369454444,
-    "elevation": 270,
+    "latitude": 57.560699,
+    "longitude": 40.157398,
+    "elevation": 287,
     "utc_offset": 4,
     "_class": "N",
     "timezone": "Europe/Moscow"

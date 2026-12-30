@@ -1,13 +1,13 @@
 {
     "_csv_row": "2513",
-    "airport_name": "San Carlos De Bariloche",
+    "airport_name": "Teniente Luis Candelaria International Airport",
     "city": "San Carlos De Bariloche",
     "country": "Argentina",
     "iata": "BRC",
     "icao": "SAZS",
-    "latitude": -41.151172,
-    "longitude": -71.157542,
-    "elevation": 2776,
+    "latitude": -41.151199,
+    "longitude": -71.157501,
+    "elevation": 2774,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

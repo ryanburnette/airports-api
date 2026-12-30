@@ -1,13 +1,13 @@
 {
     "_csv_row": "3640",
-    "airport_name": "Seymour Johnson Afb",
+    "airport_name": "Seymour Johnson Air Force Base",
     "city": "Goldsboro",
     "country": "United States",
     "iata": "GSB",
     "icao": "KGSB",
-    "latitude": 35.339383,
-    "longitude": -77.960589,
-    "elevation": 110,
+    "latitude": 35.339401,
+    "longitude": -77.960602,
+    "elevation": 109,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

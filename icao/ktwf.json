@@ -1,13 +1,13 @@
 {
     "_csv_row": "4263",
-    "airport_name": "Magic Valley Regional Airport",
+    "airport_name": "Joslin Field Magic Valley Regional Airport",
     "city": "Twin Falls",
     "country": "United States",
     "iata": "TWF",
     "icao": "KTWF",
-    "latitude": 42.481803,
-    "longitude": -114.487733,
-    "elevation": 4151,
+    "latitude": 42.4818,
+    "longitude": -114.487999,
+    "elevation": 4154,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

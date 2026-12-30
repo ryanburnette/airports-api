@@ -1,13 +1,13 @@
 {
     "_csv_row": "2870",
-    "airport_name": "Dr Antonio Nicolas Briceno",
+    "airport_name": "Dr. Antonio Nicolás Briceño Airport",
     "city": "Valera",
     "country": "Venezuela",
     "iata": "VLV",
     "icao": "SVVL",
-    "latitude": 9.340797,
-    "longitude": -70.584089,
-    "elevation": 1893,
+    "latitude": 9.340478,
+    "longitude": -70.584061,
+    "elevation": 2060,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

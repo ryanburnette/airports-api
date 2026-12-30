@@ -1,13 +1,13 @@
 {
     "_csv_row": "3604",
-    "airport_name": "Havre City Co",
+    "airport_name": "Havre City County Airport",
     "city": "Havre",
     "country": "United States",
     "iata": "HVR",
     "icao": "KHVR",
-    "latitude": 48.542983,
-    "longitude": -109.762342,
-    "elevation": 2590,
+    "latitude": 48.541387,
+    "longitude": -109.762859,
+    "elevation": 2591,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

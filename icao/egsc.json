@@ -1,11 +1,11 @@
 {
     "_csv_row": "545",
-    "airport_name": "Cambridge",
+    "airport_name": "Cambridge City Airport",
     "city": "Cambridge",
     "country": "United Kingdom",
     "iata": "CBG",
     "icao": "EGSC",
-    "latitude": 52.205,
+    "latitude": 52.205002,
     "longitude": 0.175,
     "elevation": 47,
     "utc_offset": 0,

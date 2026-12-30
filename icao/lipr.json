@@ -1,13 +1,13 @@
 {
     "_csv_row": "1546",
-    "airport_name": "Rimini",
+    "airport_name": "Federico Fellini International Airport",
     "city": "Rimini",
     "country": "Italy",
     "iata": "RMI",
     "icao": "LIPR",
-    "latitude": 44.020292,
-    "longitude": 12.611747,
-    "elevation": 41,
+    "latitude": 44.020024,
+    "longitude": 12.612198,
+    "elevation": 40,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Rome"

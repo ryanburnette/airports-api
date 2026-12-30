@@ -1,13 +1,13 @@
 {
     "_csv_row": "1457",
-    "airport_name": "Amigdhaleon",
+    "airport_name": "Kavala Amygdaleon Lydia Airfield",
     "city": "Kavala",
     "country": "Greece",
     "iata": "",
     "icao": "LGKM",
-    "latitude": 40.972775,
-    "longitude": 24.341417,
-    "elevation": 203,
+    "latitude": 40.972801,
+    "longitude": 24.3414,
+    "elevation": 199,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Athens"

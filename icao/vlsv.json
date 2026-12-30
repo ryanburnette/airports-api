@@ -1,13 +1,13 @@
 {
     "_csv_row": "8684",
-    "airport_name": "Saravane Airport",
+    "airport_name": "Salavan Airport",
     "city": "Saravane",
     "country": "Laos",
     "iata": "VNA",
     "icao": "VLSV",
-    "latitude": 15.709444,
-    "longitude": 106.411667,
-    "elevation": 612,
+    "latitude": 15.709026,
+    "longitude": 106.410937,
+    "elevation": 574,
     "utc_offset": 7,
     "_class": "U",
     "timezone": "Asia/Vientiane"

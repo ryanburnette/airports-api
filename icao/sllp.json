@@ -1,13 +1,13 @@
 {
     "_csv_row": "2762",
-    "airport_name": "El Alto Intl",
+    "airport_name": "El Alto International Airport",
     "city": "La Paz",
     "country": "Bolivia",
     "iata": "LPB",
     "icao": "SLLP",
-    "latitude": -16.513339,
-    "longitude": -68.192256,
-    "elevation": 13325,
+    "latitude": -16.510272,
+    "longitude": -68.189416,
+    "elevation": 13355,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/La_Paz"

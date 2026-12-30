@@ -1,13 +1,13 @@
 {
     "_csv_row": "3530",
-    "airport_name": "Gray Aaf",
+    "airport_name": "Gray Army Air Field",
     "city": "Fort Lewis",
     "country": "United States",
     "iata": "GRF",
     "icao": "KGRF",
-    "latitude": 47.079217,
-    "longitude": -122.580783,
-    "elevation": 302,
+    "latitude": 47.079201,
+    "longitude": -122.581001,
+    "elevation": 300,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

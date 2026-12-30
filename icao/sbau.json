@@ -1,13 +1,13 @@
 {
     "_csv_row": "2525",
-    "airport_name": "Aracatuba",
+    "airport_name": "Araçatuba Airport",
     "city": "Aracatuba",
     "country": "Brazil",
     "iata": "ARU",
     "icao": "SBAU",
-    "latitude": -21.141342,
-    "longitude": -50.424722,
-    "elevation": 1361,
+    "latitude": -21.141479,
+    "longitude": -50.424575,
+    "elevation": 1358,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

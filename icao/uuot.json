@@ -1,13 +1,13 @@
 {
     "_csv_row": "6466",
-    "airport_name": "Tambow",
+    "airport_name": "Donskoye Airport",
     "city": "Tambow",
     "country": "Russia",
     "iata": "TBW",
     "icao": "UUOT",
-    "latitude": 52.81,
-    "longitude": 41.48,
-    "elevation": 126,
+    "latitude": 52.806099,
+    "longitude": 41.4828,
+    "elevation": 413,
     "utc_offset": 4,
     "_class": "N",
     "timezone": "Europe/Moscow"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3881",
-    "airport_name": "Youngstown Warren Rgnl",
+    "airport_name": "Youngstown Warren Regional Airport",
     "city": "Youngstown",
     "country": "United States",
     "iata": "YNG",
     "icao": "KYNG",
-    "latitude": 41.260736,
-    "longitude": -80.679097,
-    "elevation": 1196,
+    "latitude": 41.26070023,
+    "longitude": -80.67910004,
+    "elevation": 1192,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

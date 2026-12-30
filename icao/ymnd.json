@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "MTL",
     "icao": "YMND",
-    "latitude": -32.7033,
-    "longitude": 151.488,
-    "elevation": 75,
+    "latitude": -32.701265,
+    "longitude": 151.492912,
+    "elevation": 85,
     "utc_offset": 10,
     "_class": "O",
     "timezone": "Australia/Sydney"

@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "APN",
     "icao": "KAPN",
-    "latitude": 45.0781,
-    "longitude": -83.5603,
-    "elevation": 689,
+    "latitude": 45.0780983,
+    "longitude": -83.56030273,
+    "elevation": 690,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

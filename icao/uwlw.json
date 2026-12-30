@@ -1,11 +1,11 @@
 {
     "_csv_row": "6163",
-    "airport_name": "Ulyanovsk East Airport",
+    "airport_name": "Ulyanovsk Vostochny Airport",
     "city": "Ulyanovsk",
     "country": "Russia",
     "iata": "ULY",
     "icao": "UWLW",
-    "latitude": 54.401,
+    "latitude": 54.401001,
     "longitude": 48.8027,
     "elevation": 252,
     "utc_offset": 4,

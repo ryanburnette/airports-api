@@ -1,13 +1,13 @@
 {
     "_csv_row": "6390",
-    "airport_name": "Wuxi Airport",
+    "airport_name": "Sunan Shuofang International Airport",
     "city": "Wuxi",
     "country": "China",
     "iata": "WUX",
     "icao": "ZSWX",
-    "latitude": 31.4944,
-    "longitude": 120.429,
-    "elevation": 0,
+    "latitude": 31.496952,
+    "longitude": 120.43038,
+    "elevation": 24,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

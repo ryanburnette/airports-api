@@ -5,9 +5,9 @@
     "country": "Canada",
     "iata": "YTF",
     "icao": "CYTF",
-    "latitude": 48.508611,
-    "longitude": -71.641389,
-    "elevation": 449,
+    "latitude": 48.5089,
+    "longitude": -71.641899,
+    "elevation": 445,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/Toronto"

@@ -1,11 +1,11 @@
 {
     "_csv_row": "492",
-    "airport_name": "Luton",
+    "airport_name": "London Luton Airport",
     "city": "London",
     "country": "United Kingdom",
     "iata": "LTN",
     "icao": "EGGW",
-    "latitude": 51.874722,
+    "latitude": 51.874699,
     "longitude": -0.368333,
     "elevation": 526,
     "utc_offset": 0,

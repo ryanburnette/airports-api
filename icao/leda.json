@@ -5,9 +5,9 @@
     "country": "Spain",
     "iata": "ILD",
     "icao": "LEDA",
-    "latitude": 41.727778,
-    "longitude": 0.535833,
-    "elevation": 1148,
+    "latitude": 41.728185,
+    "longitude": 0.535023,
+    "elevation": 1152,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

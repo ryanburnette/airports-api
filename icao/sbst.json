@@ -1,13 +1,13 @@
 {
     "_csv_row": "2620",
-    "airport_name": "Base Aerea De Santos",
+    "airport_name": "Santos Nero Moura Air Base / Guarujá Airport",
     "city": "Santos",
     "country": "Brazil",
     "iata": "SSZ",
     "icao": "SBST",
-    "latitude": -23.925206,
-    "longitude": -46.2875,
-    "elevation": 10,
+    "latitude": -23.928192,
+    "longitude": -46.300195,
+    "elevation": 13,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1057",
-    "airport_name": "Tenerife Norte",
+    "airport_name": "Tenerife Norte-Ciudad de La Laguna Airport",
     "city": "Tenerife",
     "country": "Spain",
     "iata": "TFN",
     "icao": "GCXO",
-    "latitude": 28.482653,
-    "longitude": -16.341536,
-    "elevation": 2073,
+    "latitude": 28.482752,
+    "longitude": -16.341707,
+    "elevation": 2076,
     "utc_offset": 0,
     "_class": "E",
     "timezone": "Atlantic/Canary"

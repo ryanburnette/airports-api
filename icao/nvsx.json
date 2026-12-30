@@ -5,9 +5,9 @@
     "country": "Vanuatu",
     "iata": "SWJ",
     "icao": "NVSX",
-    "latitude": -16.495,
-    "longitude": 167.438,
-    "elevation": 0,
+    "latitude": -16.4864,
+    "longitude": 167.4472,
+    "elevation": 68,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Efate"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3833",
-    "airport_name": "Quantico Mcaf",
+    "airport_name": "Quantico Marine Corps Airfield / Turner Field",
     "city": "Quantico",
     "country": "United States",
     "iata": "NYG",
     "icao": "KNYG",
-    "latitude": 38.501683,
-    "longitude": -77.305333,
-    "elevation": 11,
+    "latitude": 38.501701,
+    "longitude": -77.305298,
+    "elevation": 10,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

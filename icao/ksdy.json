@@ -1,13 +1,13 @@
 {
     "_csv_row": "7065",
-    "airport_name": "Sidney-Richland Municipal Airport",
+    "airport_name": "Sidney - Richland Regional Airport",
     "city": "Sidney",
     "country": "United States",
     "iata": "SDY",
     "icao": "KSDY",
-    "latitude": 47.706944,
-    "longitude": -104.1925,
-    "elevation": 1984,
+    "latitude": 47.705141,
+    "longitude": -104.194422,
+    "elevation": 1985,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

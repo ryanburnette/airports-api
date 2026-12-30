@@ -1,13 +1,13 @@
 {
     "_csv_row": "7494",
-    "airport_name": "Rock Hill York Co Bryant Airport",
+    "airport_name": "Rock Hill - York County Airport",
     "city": "Rock Hill",
     "country": "United States",
     "iata": "RKH",
     "icao": "KUZA",
-    "latitude": 34.9878,
-    "longitude": -81.0572,
-    "elevation": 667,
+    "latitude": 34.9878006,
+    "longitude": -81.05719757,
+    "elevation": 666,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

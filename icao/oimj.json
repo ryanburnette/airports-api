@@ -1,13 +1,13 @@
 {
     "_csv_row": "2144",
-    "airport_name": "Shahroud",
+    "airport_name": "Shahrud International Airport",
     "city": "Emam Shahr",
     "country": "Iran",
-    "iata": "",
+    "iata": "RUD",
     "icao": "OIMJ",
-    "latitude": 36.425094,
-    "longitude": 55.104833,
-    "elevation": 4197,
+    "latitude": 36.424889,
+    "longitude": 55.104289,
+    "elevation": 4215,
     "utc_offset": 3.5,
     "_class": "E",
     "timezone": "Asia/Tehran"

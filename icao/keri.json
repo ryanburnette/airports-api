@@ -1,13 +1,13 @@
 {
     "_csv_row": "4276",
-    "airport_name": "Erie Intl Tom Ridge Fld",
+    "airport_name": "Erie International Tom Ridge Field",
     "city": "Erie",
     "country": "United States",
     "iata": "ERI",
     "icao": "KERI",
-    "latitude": 42.082022,
-    "longitude": -80.176217,
-    "elevation": 733,
+    "latitude": 42.083127,
+    "longitude": -80.173867,
+    "elevation": 732,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

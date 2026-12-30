@@ -1,13 +1,13 @@
 {
     "_csv_row": "6351",
-    "airport_name": "Beihai Airport",
+    "airport_name": "Beihai Fucheng Airport",
     "city": "Beihai",
     "country": "China",
     "iata": "BHY",
     "icao": "ZGBH",
-    "latitude": 21.5394,
-    "longitude": 109.294,
-    "elevation": 0,
+    "latitude": 21.538659,
+    "longitude": 109.293683,
+    "elevation": 75,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3599",
-    "airport_name": "Bethel",
+    "airport_name": "Bethel Airport",
     "city": "Bethel",
     "country": "United States",
     "iata": "BET",
     "icao": "PABE",
-    "latitude": 60.779778,
-    "longitude": -161.838,
-    "elevation": 121,
+    "latitude": 60.77980042,
+    "longitude": -161.8379974,
+    "elevation": 126,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

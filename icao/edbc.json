@@ -1,13 +1,13 @@
 {
     "_csv_row": "7933",
-    "airport_name": "Magdeburg-Cochstedt",
+    "airport_name": "Cochstedt Airport",
     "city": "Cochstedt",
     "country": "Germany",
     "iata": "CSO",
     "icao": "EDBC",
-    "latitude": 51.855833,
-    "longitude": 11.418333,
-    "elevation": 596,
+    "latitude": 51.8564,
+    "longitude": 11.4203,
+    "elevation": 599,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

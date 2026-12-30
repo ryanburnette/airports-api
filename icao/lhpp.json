@@ -1,13 +1,13 @@
 {
     "_csv_row": "5788",
-    "airport_name": "Pécs-Pogány Airport",
+    "airport_name": "Pécs-Pogány International Airport",
     "city": "Pécs-Pogány",
     "country": "Hungary",
     "iata": "PEV",
     "icao": "LHPP",
-    "latitude": 45.990928,
-    "longitude": 18.240983,
-    "elevation": 1000,
+    "latitude": 45.988891,
+    "longitude": 18.242044,
+    "elevation": 651,
     "utc_offset": 1,
     "_class": "N",
     "timezone": "Europe/Budapest"

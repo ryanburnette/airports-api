@@ -1,13 +1,13 @@
 {
     "_csv_row": "8721",
-    "airport_name": "Antsirabe",
+    "airport_name": "Antsirabe Airport",
     "city": "Antsirabe",
     "country": "Madagascar",
     "iata": "ATJ",
     "icao": "FMME",
-    "latitude": -19.836944,
-    "longitude": 47.065278,
-    "elevation": 4913,
+    "latitude": -19.839221,
+    "longitude": 47.063713,
+    "elevation": 4997,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Indian/Antananarivo"

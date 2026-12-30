@@ -1,11 +1,11 @@
 {
     "_csv_row": "242",
-    "airport_name": "Timimoun",
+    "airport_name": "Timimoun Airport",
     "city": "Timimoun",
     "country": "Algeria",
     "iata": "TMX",
     "icao": "DAUT",
-    "latitude": 29.237119,
+    "latitude": 29.237101,
     "longitude": 0.276033,
     "elevation": 1027,
     "utc_offset": 1,

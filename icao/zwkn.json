@@ -1,13 +1,13 @@
 {
     "_csv_row": "8233",
-    "airport_name": "Kanas Airport",
+    "airport_name": "Burqin Kanas Airport",
     "city": "Burqin",
     "country": "China",
     "iata": "KJI",
     "icao": "ZWKN",
-    "latitude": 48.221111,
-    "longitude": 86.998056,
-    "elevation": 3900,
+    "latitude": 48.2223,
+    "longitude": 86.9959,
+    "elevation": 3921,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

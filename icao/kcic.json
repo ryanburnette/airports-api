@@ -1,13 +1,13 @@
 {
     "_csv_row": "3710",
-    "airport_name": "Chico Muni",
+    "airport_name": "Chico Regional Airport",
     "city": "Chico",
     "country": "United States",
     "iata": "CIC",
     "icao": "KCIC",
-    "latitude": 39.795383,
-    "longitude": -121.858422,
-    "elevation": 238,
+    "latitude": 39.795595,
+    "longitude": -121.857716,
+    "elevation": 240,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "405",
-    "airport_name": "Wilhelmshaven Mariensiel",
+    "airport_name": "JadeWeser Airport",
     "city": "Wilhelmshaven",
     "country": "Germany",
     "iata": "WVN",
     "icao": "EDWI",
-    "latitude": 53.504833,
-    "longitude": 8.053333,
-    "elevation": 16,
+    "latitude": 53.50222,
+    "longitude": 8.052222,
+    "elevation": 19,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

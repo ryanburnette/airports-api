@@ -1,13 +1,13 @@
 {
     "_csv_row": "8832",
-    "airport_name": "Lublin",
+    "airport_name": "Lublin Airport",
     "city": "Lublin",
     "country": "Poland",
     "iata": "LUZ",
     "icao": "EPLB",
-    "latitude": 51.239333,
-    "longitude": 22.714083,
-    "elevation": 203,
+    "latitude": 51.240157,
+    "longitude": 22.713461,
+    "elevation": 633,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Warsaw"

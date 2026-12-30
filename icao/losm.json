@@ -1,13 +1,13 @@
 {
     "_csv_row": "8618",
-    "airport_name": "Mauterndorf Airport",
+    "airport_name": "Mauterndorf Airfield",
     "city": "Mauterndorf",
     "country": "Austria",
     "iata": "",
     "icao": "LOSM",
-    "latitude": 47.131667,
-    "longitude": 13.695278,
-    "elevation": 3629,
+    "latitude": 47.131995,
+    "longitude": 13.695867,
+    "elevation": 3642,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Vienna"

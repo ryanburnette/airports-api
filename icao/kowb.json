@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "OWB",
     "icao": "KOWB",
-    "latitude": 37.7401,
-    "longitude": -87.1668,
-    "elevation": 406,
+    "latitude": 37.74010086,
+    "longitude": -87.16680145,
+    "elevation": 407,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

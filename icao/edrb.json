@@ -1,13 +1,13 @@
 {
     "_csv_row": "8862",
-    "airport_name": "Bitburg AB closed",
+    "airport_name": "Bitburg Airport",
     "city": "Birburg",
     "country": "Germany",
-    "iata": "",
+    "iata": "BBJ",
     "icao": "EDRB",
     "latitude": 49.945278,
     "longitude": 6.565,
-    "elevation": 1200,
+    "elevation": 1220,
     "utc_offset": 1,
     "_class": "U",
     "timezone": "Europe/Berlin"

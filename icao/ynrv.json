@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "RVT",
     "icao": "YNRV",
-    "latitude": -33.797222,
-    "longitude": 120.208056,
-    "elevation": 209,
+    "latitude": -33.7971992493,
+    "longitude": 120.208000183,
+    "elevation": 197,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Australia/Perth"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3995",
-    "airport_name": "Ilulissat",
+    "airport_name": "Ilulissat Airport",
     "city": "Ilulissat",
     "country": "Greenland",
     "iata": "JAV",
     "icao": "BGJN",
-    "latitude": 69.23444,
-    "longitude": -51.05111,
-    "elevation": 2,
+    "latitude": 69.245641,
+    "longitude": -51.052243,
+    "elevation": 95,
     "utc_offset": -3,
     "_class": "E",
     "timezone": "America/Godthab"

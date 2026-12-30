@@ -1,11 +1,11 @@
 {
     "_csv_row": "1060",
-    "airport_name": "Cufar",
+    "airport_name": "Cufar Airport",
     "city": "Cufar",
     "country": "Guinea-Bissau",
     "iata": "",
     "icao": "GGCF",
-    "latitude": 11.287917,
+    "latitude": 11.2879,
     "longitude": -15.1805,
     "elevation": 65,
     "utc_offset": 0,

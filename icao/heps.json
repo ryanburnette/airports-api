@@ -1,13 +1,13 @@
 {
     "_csv_row": "1134",
-    "airport_name": "Port Said",
+    "airport_name": "Port Said International Airport",
     "city": "Port Said",
     "country": "Egypt",
     "iata": "PSD",
     "icao": "HEPS",
-    "latitude": 31.279444,
-    "longitude": 32.24,
-    "elevation": 8,
+    "latitude": 31.279285,
+    "longitude": 32.240582,
+    "elevation": 10,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

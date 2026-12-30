@@ -1,13 +1,13 @@
 {
     "_csv_row": "327",
-    "airport_name": "Strausberg",
+    "airport_name": "Strausberg Airfield",
     "city": "Strausberg",
     "country": "Germany",
     "iata": "",
     "icao": "EDAY",
-    "latitude": 52.579978,
-    "longitude": 13.915683,
-    "elevation": 263,
+    "latitude": 52.580555,
+    "longitude": 13.916667,
+    "elevation": 262,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3136",
-    "airport_name": "Cochin",
+    "airport_name": "Cochin International Airport",
     "city": "Kochi",
     "country": "India",
     "iata": "COK",
     "icao": "VOCI",
-    "latitude": 10.155556,
-    "longitude": 76.391389,
-    "elevation": 8,
+    "latitude": 10.151047,
+    "longitude": 76.400838,
+    "elevation": 30,
     "utc_offset": 5.5,
     "_class": "N",
     "timezone": "Asia/Calcutta"

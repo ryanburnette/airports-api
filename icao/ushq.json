@@ -1,13 +1,13 @@
 {
     "_csv_row": "8428",
-    "airport_name": "Beloyarsky",
+    "airport_name": "Beloyarskiy Airport",
     "city": "Beloyarsky",
     "country": "Russia",
     "iata": "EYK",
     "icao": "USHQ",
-    "latitude": 63.683056,
-    "longitude": 66.683056,
-    "elevation": 25,
+    "latitude": 63.686901,
+    "longitude": 66.698601,
+    "elevation": 82,
     "utc_offset": 6,
     "_class": "E",
     "timezone": "Asia/Yekaterinburg"

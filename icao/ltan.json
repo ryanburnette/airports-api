@@ -1,13 +1,13 @@
 {
     "_csv_row": "1691",
-    "airport_name": "Konya",
+    "airport_name": "Konya Airport",
     "city": "Konya",
     "country": "Turkey",
     "iata": "KYA",
     "icao": "LTAN",
     "latitude": 37.979,
-    "longitude": 32.561861,
-    "elevation": 3381,
+    "longitude": 32.561901,
+    "elevation": 3392,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

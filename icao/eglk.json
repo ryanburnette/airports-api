@@ -1,11 +1,11 @@
 {
     "_csv_row": "506",
-    "airport_name": "Blackbushe",
+    "airport_name": "Blackbushe Airport",
     "city": "Blackbushe",
     "country": "United Kingdom",
     "iata": "BBS",
     "icao": "EGLK",
-    "latitude": 51.323889,
+    "latitude": 51.323898,
     "longitude": -0.8475,
     "elevation": 325,
     "utc_offset": 0,

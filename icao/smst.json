@@ -1,13 +1,13 @@
 {
     "_csv_row": "7339",
-    "airport_name": "Stoelmans Eiland Airstrip",
+    "airport_name": "Stoelmanseiland Airport",
     "city": "Stoelmans Eiland",
     "country": "Suriname",
     "iata": "SMZ",
     "icao": "SMST",
-    "latitude": 4.35,
-    "longitude": -54.41667,
-    "elevation": 10,
+    "latitude": 4.351389,
+    "longitude": -54.418056,
+    "elevation": 187,
     "utc_offset": -3,
     "_class": "U",
     "timezone": "America/Paramaribo"

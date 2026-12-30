@@ -1,13 +1,13 @@
 {
     "_csv_row": "7489",
-    "airport_name": "Ciudad Real Central Airport",
+    "airport_name": "Ciudad Real International Airport",
     "city": "Ciudad Real",
     "country": "Spain",
     "iata": "CQM",
     "icao": "LERL",
-    "latitude": 38.856389,
-    "longitude": -3.97,
-    "elevation": 636,
+    "latitude": 38.856479,
+    "longitude": -3.969944,
+    "elevation": 2120,
     "utc_offset": 1,
     "_class": "U",
     "timezone": "Europe/Madrid"

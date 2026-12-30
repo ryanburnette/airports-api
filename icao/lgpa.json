@@ -1,13 +1,13 @@
 {
     "_csv_row": "4195",
-    "airport_name": "Paros",
+    "airport_name": "Paros National Airport",
     "city": "Paros",
     "country": "Greece",
     "iata": "PAS",
     "icao": "LGPA",
-    "latitude": 37.010278,
-    "longitude": 25.127778,
-    "elevation": 121,
+    "latitude": 37.020495,
+    "longitude": 25.113195,
+    "elevation": 131,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Athens"

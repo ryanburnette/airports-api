@@ -1,11 +1,11 @@
 {
     "_csv_row": "1274",
-    "airport_name": "Pau Pyrenees",
+    "airport_name": "Pau Pyrénées Airport",
     "city": "Pau",
     "country": "France",
     "iata": "PUF",
     "icao": "LFBP",
-    "latitude": 43.38,
+    "latitude": 43.380001,
     "longitude": -0.418611,
     "elevation": 616,
     "utc_offset": 1,

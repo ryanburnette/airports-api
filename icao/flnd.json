@@ -1,13 +1,13 @@
 {
     "_csv_row": "910",
-    "airport_name": "Ndola",
+    "airport_name": "Peter Zuze Air Force Base",
     "city": "Ndola",
     "country": "Zambia",
     "iata": "NLA",
     "icao": "FLND",
-    "latitude": -12.998139,
-    "longitude": 28.664944,
-    "elevation": 4167,
+    "latitude": -12.997222,
+    "longitude": 28.663889,
+    "elevation": 4170,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Lusaka"

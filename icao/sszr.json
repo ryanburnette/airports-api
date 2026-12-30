@@ -1,13 +1,13 @@
 {
     "_csv_row": "6069",
-    "airport_name": "Santa Rosa Airport",
+    "airport_name": "Luis Alberto Lehr Airport",
     "city": "Santa Rosa",
     "country": "Brazil",
     "iata": "SRA",
     "icao": "SSZR",
-    "latitude": -27.9067,
-    "longitude": -54.5204,
-    "elevation": 984,
+    "latitude": -27.90658,
+    "longitude": -54.520628,
+    "elevation": 1014,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2598",
-    "airport_name": "Oiapoque",
+    "airport_name": "Oiapoque Airport",
     "city": "Oioiapoque",
     "country": "Brazil",
-    "iata": "",
+    "iata": "OYK",
     "icao": "SBOI",
-    "latitude": 3.855486,
-    "longitude": -51.796867,
-    "elevation": 63,
+    "latitude": 3.85412,
+    "longitude": -51.797056,
+    "elevation": 53,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

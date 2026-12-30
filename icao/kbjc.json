@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "BJC",
     "icao": "KBJC",
-    "latitude": 39.90888888,
-    "longitude": -105.11722222,
-    "elevation": 5670,
+    "latitude": 39.908798,
+    "longitude": -105.116997,
+    "elevation": 5673,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

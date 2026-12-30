@@ -1,13 +1,13 @@
 {
     "_csv_row": "403",
-    "airport_name": "Emden",
+    "airport_name": "Emden Airport",
     "city": "Emden",
     "country": "Germany",
     "iata": "EME",
     "icao": "EDWE",
-    "latitude": 53.391186,
-    "longitude": 7.227408,
-    "elevation": 2,
+    "latitude": 53.391109,
+    "longitude": 7.2275,
+    "elevation": 3,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

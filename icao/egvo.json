@@ -1,11 +1,11 @@
 {
     "_csv_row": "562",
-    "airport_name": "Odiham",
+    "airport_name": "RAF Odiham",
     "city": "Odiham",
     "country": "United Kingdom",
     "iata": "ODH",
     "icao": "EGVO",
-    "latitude": 51.234139,
+    "latitude": 51.2341,
     "longitude": -0.942825,
     "elevation": 405,
     "utc_offset": 0,

@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "PLN",
     "icao": "KPLN",
-    "latitude": 45.5709,
-    "longitude": -84.7967,
-    "elevation": 720,
+    "latitude": 45.57089996,
+    "longitude": -84.79669952,
+    "elevation": 721,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

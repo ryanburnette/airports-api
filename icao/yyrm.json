@@ -1,13 +1,13 @@
 {
     "_csv_row": "8406",
-    "airport_name": "Yarram",
+    "airport_name": "Yarram Airport",
     "city": "Yarram",
     "country": "Australia",
     "iata": "",
     "icao": "YYRM",
-    "latitude": -38.56,
-    "longitude": 146.75,
-    "elevation": 200,
+    "latitude": -38.566654,
+    "longitude": 146.752854,
+    "elevation": 15,
     "utc_offset": 10,
     "_class": "O",
     "timezone": "Australia/Hobart"

@@ -5,9 +5,9 @@
     "country": "Malaysia",
     "iata": "MKM",
     "icao": "WBGK",
-    "latitude": 2.90639,
-    "longitude": 112.08,
-    "elevation": 13,
+    "latitude": 2.881944,
+    "longitude": 112.043333,
+    "elevation": 20,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Kuala_Lumpur"

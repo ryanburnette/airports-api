@@ -1,13 +1,13 @@
 {
     "_csv_row": "6992",
-    "airport_name": "Charles M Schulz Sonoma Co",
+    "airport_name": "Charles M. Schulz Sonoma County Airport",
     "city": "Santa Rosa",
     "country": "United States",
     "iata": "STS",
     "icao": "KSTS",
-    "latitude": 38.508978,
-    "longitude": -122.81288,
-    "elevation": 125,
+    "latitude": 38.50899887,
+    "longitude": -122.8130035,
+    "elevation": 128,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3694",
-    "airport_name": "Altoona Blair Co",
+    "airport_name": "Altoona Blair County Airport",
     "city": "Altoona",
     "country": "United States",
     "iata": "AOO",
     "icao": "KAOO",
-    "latitude": 40.296372,
-    "longitude": -78.320022,
-    "elevation": 1504,
+    "latitude": 40.296398,
+    "longitude": -78.32,
+    "elevation": 1503,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

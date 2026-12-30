@@ -1,13 +1,13 @@
 {
     "_csv_row": "4170",
-    "airport_name": "Lukla",
+    "airport_name": "Tenzing-Hillary Airport",
     "city": "Lukla",
     "country": "Nepal",
     "iata": "LUA",
     "icao": "VNLK",
-    "latitude": 27.687778,
-    "longitude": 86.731389,
-    "elevation": 9100,
+    "latitude": 27.686768,
+    "longitude": 86.729479,
+    "elevation": 9380,
     "utc_offset": 5.75,
     "_class": "N",
     "timezone": "Asia/Katmandu"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "5417",
-    "airport_name": "Kagau Island Airport",
+    "airport_name": "Kaghau Airport",
     "city": "Kagau Island",
     "country": "Solomon Islands",
     "iata": "KGE",
     "icao": "AGKG",
-    "latitude": -7.333,
-    "longitude": 157.583,
-    "elevation": 0,
+    "latitude": -7.3305,
+    "longitude": 157.585,
+    "elevation": 30,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Guadalcanal"

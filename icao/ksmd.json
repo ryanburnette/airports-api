@@ -1,13 +1,13 @@
 {
     "_csv_row": "4383",
-    "airport_name": "Smith Fld",
+    "airport_name": "Smith Field",
     "city": "Fort Wayne IN",
     "country": "United States",
     "iata": "SMD",
     "icao": "KSMD",
-    "latitude": 41.143353,
-    "longitude": -85.152778,
-    "elevation": 834,
+    "latitude": 41.14339828,
+    "longitude": -85.15280151,
+    "elevation": 835,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

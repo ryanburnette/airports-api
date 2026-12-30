@@ -1,13 +1,13 @@
 {
     "_csv_row": "7074",
-    "airport_name": "Canyonlands Field",
+    "airport_name": "Canyonlands Regional Airport",
     "city": "Moab",
     "country": "United States",
     "iata": "CNY",
     "icao": "KCNY",
-    "latitude": 38.755,
-    "longitude": -109.754722,
-    "elevation": 4555,
+    "latitude": 38.755001,
+    "longitude": -109.754997,
+    "elevation": 4557,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

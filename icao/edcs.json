@@ -1,13 +1,13 @@
 {
     "_csv_row": "8603",
-    "airport_name": "Saarmund Airport",
+    "airport_name": "Saarmund Airfield",
     "city": "Saarmund",
     "country": "Germany",
     "iata": "",
     "icao": "EDCS",
-    "latitude": 52.3089943,
-    "longitude": 13.1006727,
-    "elevation": 160,
+    "latitude": 52.308334,
+    "longitude": 13.100556,
+    "elevation": 174,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

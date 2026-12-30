@@ -1,13 +1,13 @@
 {
     "_csv_row": "1247",
-    "airport_name": "Valladolid",
+    "airport_name": "Valladolid Airport",
     "city": "Valladolid",
     "country": "Spain",
     "iata": "VLL",
     "icao": "LEVD",
-    "latitude": 41.706111,
-    "longitude": -4.851944,
-    "elevation": 2775,
+    "latitude": 41.7061,
+    "longitude": -4.85194,
+    "elevation": 2776,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

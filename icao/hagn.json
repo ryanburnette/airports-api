@@ -1,13 +1,13 @@
 {
     "_csv_row": "1114",
-    "airport_name": "Gondar",
+    "airport_name": "Gondar Airport",
     "city": "Gondar",
     "country": "Ethiopia",
     "iata": "GDQ",
     "icao": "HAGN",
     "latitude": 12.5199,
-    "longitude": 37.434047,
-    "elevation": 6541,
+    "longitude": 37.433998,
+    "elevation": 6449,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

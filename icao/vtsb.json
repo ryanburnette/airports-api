@@ -1,13 +1,13 @@
 {
     "_csv_row": "4000",
-    "airport_name": "Surat Thani",
+    "airport_name": "Surat Thani Airport",
     "city": "Surat Thani",
     "country": "Thailand",
     "iata": "URT",
     "icao": "VTSB",
-    "latitude": 9.1325,
-    "longitude": 99.135556,
-    "elevation": 286,
+    "latitude": 9.13259983063,
+    "longitude": 99.135597229,
+    "elevation": 20,
     "utc_offset": 7,
     "_class": "U",
     "timezone": "Asia/Bangkok"

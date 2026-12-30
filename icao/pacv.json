@@ -1,13 +1,13 @@
 {
     "_csv_row": "3610",
-    "airport_name": "Merle K Mudhole Smith",
+    "airport_name": "Merle K (Mudhole) Smith Airport",
     "city": "Cordova",
     "country": "United States",
     "iata": "CDV",
     "icao": "PACV",
-    "latitude": 60.491778,
-    "longitude": -145.477556,
-    "elevation": 48,
+    "latitude": 60.491798,
+    "longitude": -145.477997,
+    "elevation": 54,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

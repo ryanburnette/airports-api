@@ -1,13 +1,13 @@
 {
     "_csv_row": "3841",
-    "airport_name": "Fort Dodge Rgnl",
+    "airport_name": "Fort Dodge Regional Airport",
     "city": "Fort Dodge",
     "country": "United States",
     "iata": "FOD",
     "icao": "KFOD",
-    "latitude": 42.5512,
-    "longitude": -94.191842,
-    "elevation": 1157,
+    "latitude": 42.552624,
+    "longitude": -94.191237,
+    "elevation": 1156,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

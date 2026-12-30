@@ -1,13 +1,13 @@
 {
     "_csv_row": "6465",
-    "airport_name": "Sukhumi Dranda",
+    "airport_name": "Vladislav Ardzinba Sukhum International Airport",
     "city": "Sukhumi",
     "country": "Georgia",
     "iata": "SUI",
     "icao": "UGSS",
-    "latitude": 42.87,
-    "longitude": 41.12,
-    "elevation": 0,
+    "latitude": 42.8582,
+    "longitude": 41.128101,
+    "elevation": 53,
     "utc_offset": 4,
     "_class": "N",
     "timezone": "Asia/Tbilisi"

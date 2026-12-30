@@ -1,13 +1,13 @@
 {
     "_csv_row": "7932",
-    "airport_name": "Gunsa",
+    "airport_name": "Ngari Gunsa Airport",
     "city": "Shiquanhe",
     "country": "China",
     "iata": "NGQ",
     "icao": "ZUAL",
-    "latitude": 32.10027,
-    "longitude": 80.052778,
-    "elevation": 13780,
+    "latitude": 32.09794,
+    "longitude": 80.053971,
+    "elevation": 14022,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Chongqing"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "7898",
-    "airport_name": "Huai An Lianshui Airport",
+    "airport_name": "Huai'an Lianshui Airport",
     "city": "Huai An",
     "country": "China",
     "iata": "HIA",
     "icao": "ZSSH",
-    "latitude": 33.7772,
-    "longitude": 119.1478,
-    "elevation": 23,
+    "latitude": 33.792712,
+    "longitude": 119.126657,
+    "elevation": 28,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Chongqing"

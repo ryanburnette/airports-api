@@ -1,13 +1,13 @@
 {
     "_csv_row": "8971",
-    "airport_name": "Guyuan",
+    "airport_name": "Guyuan Liupanshan Airport",
     "city": "Guyuan",
     "country": "China",
     "iata": "GYU",
     "icao": "ZLGY",
-    "latitude": 36.078611,
-    "longitude": 106.216667,
-    "elevation": 5577,
+    "latitude": 36.078889,
+    "longitude": 106.216944,
+    "elevation": 5727,
     "utc_offset": 8,
     "_class": "U",
     "timezone": "Asia/Chongqing"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1598",
-    "airport_name": "Mahanaim I Ben Yaakov",
+    "airport_name": "Rosh Pina Airport",
     "city": "Rosh Pina",
     "country": "Israel",
     "iata": "RPN",
     "icao": "LLIB",
-    "latitude": 32.981047,
-    "longitude": 35.571908,
-    "elevation": 922,
+    "latitude": 32.980999,
+    "longitude": 35.571899,
+    "elevation": 884,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Asia/Jerusalem"

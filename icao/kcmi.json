@@ -1,13 +1,13 @@
 {
     "_csv_row": "4049",
-    "airport_name": "Champaign",
+    "airport_name": "University of Illinois Willard Airport",
     "city": "Champaign",
     "country": "United States",
     "iata": "CMI",
     "icao": "KCMI",
-    "latitude": 40.03925,
-    "longitude": -88.278056,
-    "elevation": 754,
+    "latitude": 40.039819,
+    "longitude": -88.276249,
+    "elevation": 755,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

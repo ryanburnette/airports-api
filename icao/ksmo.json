@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "SMO",
     "icao": "KSMO",
-    "latitude": 34.0158333,
-    "longitude": -118.4513056,
-    "elevation": 177,
+    "latitude": 34.0158,
+    "longitude": -118.450996,
+    "elevation": 170,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

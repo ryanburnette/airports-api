@@ -1,11 +1,11 @@
 {
     "_csv_row": "1326",
-    "airport_name": "Solenzara",
+    "airport_name": "Solenzara (BA 126) Air Base",
     "city": "Solenzara",
     "country": "France",
     "iata": "SOZ",
     "icao": "LFKS",
-    "latitude": 41.924416,
+    "latitude": 41.9244,
     "longitude": 9.406,
     "elevation": 28,
     "utc_offset": 1,

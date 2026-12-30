@@ -1,13 +1,13 @@
 {
     "_csv_row": "7902",
-    "airport_name": "Oshawa Airport",
+    "airport_name": "Oshawa Executive Airport",
     "city": "Oshawa",
     "country": "Canada",
     "iata": "YOO",
     "icao": "CYOO",
-    "latitude": 43.9228,
-    "longitude": -78.895,
-    "elevation": 459,
+    "latitude": 43.922798,
+    "longitude": -78.894997,
+    "elevation": 460,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/Toronto"

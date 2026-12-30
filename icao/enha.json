@@ -1,13 +1,13 @@
 {
     "_csv_row": "7871",
-    "airport_name": "Stafsberg Airport",
+    "airport_name": "Hamar Lufthavn, Stavsberg",
     "city": "Hamar",
     "country": "Norway",
     "iata": "HMR",
     "icao": "ENHA",
     "latitude": 60.8181,
     "longitude": 11.068,
-    "elevation": 713,
+    "elevation": 729,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Oslo"

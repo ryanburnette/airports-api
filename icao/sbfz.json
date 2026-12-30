@@ -1,13 +1,13 @@
 {
     "_csv_row": "2559",
-    "airport_name": "Pinto Martins Intl",
+    "airport_name": "Pinto Martins International Airport",
     "city": "Fortaleza",
     "country": "Brazil",
     "iata": "FOR",
     "icao": "SBFZ",
-    "latitude": -3.776283,
-    "longitude": -38.532556,
-    "elevation": 82,
+    "latitude": -3.776177,
+    "longitude": -38.533197,
+    "elevation": 83,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

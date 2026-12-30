@@ -1,13 +1,13 @@
 {
     "_csv_row": "3065",
-    "airport_name": "Utkela",
+    "airport_name": "Utkela Airport",
     "city": "Utkela",
     "country": "India",
-    "iata": "",
+    "iata": "UKE",
     "icao": "VEUK",
-    "latitude": 20.097411,
-    "longitude": 83.183797,
-    "elevation": 680,
+    "latitude": 20.097778,
+    "longitude": 83.183333,
+    "elevation": 685,
     "utc_offset": 5.5,
     "_class": "N",
     "timezone": "Asia/Calcutta"

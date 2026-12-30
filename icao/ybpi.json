@@ -1,13 +1,13 @@
 {
     "_csv_row": "9068",
-    "airport_name": "Brampton Island",
+    "airport_name": "Brampton Island Airport",
     "city": "Brampton Island",
     "country": "Australia",
     "iata": "BMP",
     "icao": "YBPI",
-    "latitude": -20.804444402073734,
-    "longitude": 149.2794443842832,
-    "elevation": 5,
+    "latitude": -20.804633,
+    "longitude": 149.279931,
+    "elevation": 11,
     "utc_offset": 10,
     "_class": "O",
     "timezone": "Australia/Brisbane"

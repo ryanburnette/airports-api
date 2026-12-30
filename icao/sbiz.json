@@ -1,13 +1,13 @@
 {
     "_csv_row": "2572",
-    "airport_name": "Prefeito Renato Moreira",
+    "airport_name": "Prefeito Renato Moreira Airport",
     "city": "Imperatriz",
     "country": "Brazil",
     "iata": "IMP",
     "icao": "SBIZ",
-    "latitude": -5.531292,
-    "longitude": -47.46005,
-    "elevation": 431,
+    "latitude": -5.53129,
+    "longitude": -47.459999,
+    "elevation": 430,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

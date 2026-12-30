@@ -1,11 +1,11 @@
 {
     "_csv_row": "3724",
-    "airport_name": "Ogdensburg Intl",
+    "airport_name": "Ogdensburg International Airport",
     "city": "Ogdensburg",
     "country": "United States",
     "iata": "OGS",
     "icao": "KOGS",
-    "latitude": 44.681854,
+    "latitude": 44.6819,
     "longitude": -75.4655,
     "elevation": 297,
     "utc_offset": -5,

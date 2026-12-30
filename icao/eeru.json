@@ -5,9 +5,9 @@
     "country": "Estonia",
     "iata": "",
     "icao": "EERU",
-    "latitude": 57.784,
-    "longitude": 23.266,
-    "elevation": 50,
+    "latitude": 57.78559,
+    "longitude": 23.262377,
+    "elevation": 10,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Europe/Tallinn"

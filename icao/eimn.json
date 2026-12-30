@@ -5,9 +5,9 @@
     "country": "Ireland",
     "iata": "IIA",
     "icao": "EIMN",
-    "latitude": 53.091944,
-    "longitude": -9.57,
-    "elevation": 13,
+    "latitude": 53.092999,
+    "longitude": -9.56806,
+    "elevation": 15,
     "utc_offset": 0,
     "_class": "U",
     "timezone": "Europe/Dublin"

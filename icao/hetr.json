@@ -1,13 +1,13 @@
 {
     "_csv_row": "1137",
-    "airport_name": "El Tor",
+    "airport_name": "At Tur Airport",
     "city": "El-tor",
     "country": "Egypt",
     "iata": "ELT",
     "icao": "HETR",
-    "latitude": 28.209028,
-    "longitude": 33.645517,
-    "elevation": 115,
+    "latitude": 28.208964,
+    "longitude": 33.645483,
+    "elevation": 52,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

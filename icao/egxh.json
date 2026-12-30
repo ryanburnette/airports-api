@@ -1,11 +1,11 @@
 {
     "_csv_row": "569",
-    "airport_name": "Honington",
+    "airport_name": "RAF Honington",
     "city": "Honington",
     "country": "United Kingdom",
     "iata": "BEQ",
     "icao": "EGXH",
-    "latitude": 52.342611,
+    "latitude": 52.342602,
     "longitude": 0.772939,
     "elevation": 174,
     "utc_offset": 0,

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2044",
-    "airport_name": "Whenuapai",
+    "airport_name": "RNZAF Base Auckland-Whenuapai",
     "city": "Whenuapai",
     "country": "New Zealand",
     "iata": "",
     "icao": "NZWP",
-    "latitude": -36.787777,
-    "longitude": 174.630278,
-    "elevation": 100,
+    "latitude": -36.7878,
+    "longitude": 174.630005,
+    "elevation": 103,
     "utc_offset": 12,
     "_class": "Z",
     "timezone": "Pacific/Auckland"

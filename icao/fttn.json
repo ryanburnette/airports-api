@@ -5,9 +5,9 @@
     "country": "Chad",
     "iata": "AMC",
     "icao": "FTTN",
-    "latitude": 11.034,
-    "longitude": 20.274,
-    "elevation": 1421,
+    "latitude": 11.0340003967,
+    "longitude": 20.274000167799997,
+    "elevation": 1420,
     "utc_offset": 1,
     "_class": "U",
     "timezone": "Africa/Ndjamena"

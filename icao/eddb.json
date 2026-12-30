@@ -1,13 +1,13 @@
 {
     "_csv_row": "8420",
-    "airport_name": "Berlin Brandenburg Willy Brandt",
+    "airport_name": "Berlin Brandenburg Airport",
     "city": "Berlin",
     "country": "Germany",
     "iata": "BER",
     "icao": "EDDB",
-    "latitude": 52.366667,
-    "longitude": 13.503333,
-    "elevation": 154,
+    "latitude": 52.361738,
+    "longitude": 13.502341,
+    "elevation": 157,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

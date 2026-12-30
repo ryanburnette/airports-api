@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "CLW",
     "icao": "KCLW",
-    "latitude": 27.9764722,
-    "longitude": -82.7586667,
-    "elevation": 70,
+    "latitude": 27.9766998291,
+    "longitude": -82.7586975098,
+    "elevation": 71,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

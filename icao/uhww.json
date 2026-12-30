@@ -1,13 +1,13 @@
 {
     "_csv_row": "2934",
-    "airport_name": "Knevichi",
+    "airport_name": "Vladivostok International Airport",
     "city": "Vladivostok",
     "country": "Russia",
     "iata": "VVO",
     "icao": "UHWW",
-    "latitude": 43.398953,
-    "longitude": 132.148017,
-    "elevation": 46,
+    "latitude": 43.396256,
+    "longitude": 132.148155,
+    "elevation": 59,
     "utc_offset": 11,
     "_class": "N",
     "timezone": "Asia/Vladivostok"

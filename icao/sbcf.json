@@ -1,13 +1,13 @@
 {
     "_csv_row": "2537",
-    "airport_name": "Tancredo Neves Intl",
+    "airport_name": "Tancredo Neves International Airport",
     "city": "Belo Horizonte",
     "country": "Brazil",
     "iata": "CNF",
     "icao": "SBCF",
-    "latitude": -19.63375,
-    "longitude": -43.968856,
-    "elevation": 2715,
+    "latitude": -19.63571,
+    "longitude": -43.966928,
+    "elevation": 2721,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

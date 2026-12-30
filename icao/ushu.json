@@ -1,13 +1,13 @@
 {
     "_csv_row": "4377",
-    "airport_name": "Uraj",
+    "airport_name": "Uray Airport",
     "city": "Uraj",
     "country": "Russia",
     "iata": "URJ",
     "icao": "USHU",
-    "latitude": 60.1,
-    "longitude": 64.83,
-    "elevation": 186,
+    "latitude": 60.103298,
+    "longitude": 64.826698,
+    "elevation": 190,
     "utc_offset": 6,
     "_class": "N",
     "timezone": "Asia/Yekaterinburg"

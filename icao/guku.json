@@ -1,13 +1,13 @@
 {
     "_csv_row": "8880",
-    "airport_name": "Kissidougou",
+    "airport_name": "Kissidougou Airport",
     "city": "Kissidougou",
     "country": "Guinea",
     "iata": "KSI",
     "icao": "GUKU",
-    "latitude": 9.160556,
-    "longitude": -10.124443,
-    "elevation": 550,
+    "latitude": 9.1605596542358,
+    "longitude": -10.124400138855,
+    "elevation": 1808,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Africa/Conakry"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4361",
-    "airport_name": "Chintheche",
+    "airport_name": "Chintheche Aerodrome",
     "city": "Chintheche",
     "country": "Malawi",
     "iata": "",
     "icao": "FWCC",
-    "latitude": -11.8333,
-    "longitude": 34.1667,
-    "elevation": 0,
+    "latitude": -11.8353,
+    "longitude": 34.16446,
+    "elevation": 1650,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Blantyre"

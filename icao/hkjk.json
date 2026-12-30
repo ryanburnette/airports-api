@@ -1,13 +1,13 @@
 {
     "_csv_row": "4059",
-    "airport_name": "Jomo Kenyatta International",
+    "airport_name": "Jomo Kenyatta International Airport",
     "city": "Nairobi",
     "country": "Kenya",
     "iata": "NBO",
     "icao": "HKJK",
-    "latitude": -1.319167,
-    "longitude": 36.9275,
-    "elevation": 5327,
+    "latitude": -1.318886,
+    "longitude": 36.928233,
+    "elevation": 5330,
     "utc_offset": 3,
     "_class": "N",
     "timezone": "Africa/Nairobi"

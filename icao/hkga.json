@@ -1,13 +1,13 @@
 {
     "_csv_row": "8712",
-    "airport_name": "Garissa",
+    "airport_name": "Garissa Airport",
     "city": "Garissa",
     "country": "Kenya",
     "iata": "GAS",
     "icao": "HKGA",
-    "latitude": -0.468611,
-    "longitude": 39.649444,
-    "elevation": 469,
+    "latitude": -0.463508,
+    "longitude": 39.6483,
+    "elevation": 475,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

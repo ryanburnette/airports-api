@@ -1,13 +1,13 @@
 {
     "_csv_row": "1676",
-    "airport_name": "Bern Belp",
+    "airport_name": "Bern Airport",
     "city": "Bern",
     "country": "Switzerland",
     "iata": "BRN",
     "icao": "LSZB",
-    "latitude": 46.9141,
-    "longitude": 7.497153,
-    "elevation": 1674,
+    "latitude": 46.912736,
+    "longitude": 7.498819,
+    "elevation": 1671,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Zurich"

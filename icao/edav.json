@@ -1,13 +1,13 @@
 {
     "_csv_row": "8501",
-    "airport_name": "Flugplatz Finow",
+    "airport_name": "Eberswalde-Finow Airfield",
     "city": "Eberswalde",
     "country": "Germany",
     "iata": "",
     "icao": "EDAV",
-    "latitude": 52.827222,
-    "longitude": 13.693611,
-    "elevation": 121,
+    "latitude": 52.826313,
+    "longitude": 13.701324,
+    "elevation": 116,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

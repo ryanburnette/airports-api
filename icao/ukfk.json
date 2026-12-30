@@ -1,13 +1,13 @@
 {
     "_csv_row": "7963",
-    "airport_name": "Kerch Intl",
+    "airport_name": "Kerch Airport",
     "city": "Kerch",
     "country": "Ukraine",
     "iata": "KHC",
     "icao": "UKFK",
-    "latitude": 45.372869,
-    "longitude": 36.402761,
-    "elevation": 152,
+    "latitude": 45.372501,
+    "longitude": 36.401402,
+    "elevation": 171,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Kiev"

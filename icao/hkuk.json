@@ -1,13 +1,13 @@
 {
     "_csv_row": "7976",
-    "airport_name": "Ukunda Airport",
+    "airport_name": "Ukunda Airstrip",
     "city": "Ukunda",
     "country": "Kenya",
     "iata": "UKA",
     "icao": "HKUK",
-    "latitude": -4.29694,
-    "longitude": 39.5714,
-    "elevation": 0,
+    "latitude": -4.29333,
+    "longitude": 39.571098,
+    "elevation": 98,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

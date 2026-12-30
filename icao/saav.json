@@ -1,13 +1,13 @@
 {
     "_csv_row": "2441",
-    "airport_name": "Sauce Viejo",
+    "airport_name": "Sauce Viejo Airport",
     "city": "Santa Fe",
     "country": "Argentina",
     "iata": "SFN",
     "icao": "SAAV",
-    "latitude": -31.711666,
-    "longitude": -60.811668,
-    "elevation": 56,
+    "latitude": -31.7117,
+    "longitude": -60.8117,
+    "elevation": 55,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

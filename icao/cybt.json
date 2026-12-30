@@ -5,9 +5,9 @@
     "country": "Canada",
     "iata": "YBT",
     "icao": "CYBT",
-    "latitude": 57.889444,
-    "longitude": -101.679167,
-    "elevation": 1131,
+    "latitude": 57.8894,
+    "longitude": -101.679001,
+    "elevation": 1136,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Winnipeg"

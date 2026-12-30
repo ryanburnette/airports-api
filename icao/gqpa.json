@@ -1,13 +1,13 @@
 {
     "_csv_row": "1096",
-    "airport_name": "Atar",
+    "airport_name": "Atar International Airport",
     "city": "Atar",
     "country": "Mauritania",
     "iata": "ATR",
     "icao": "GQPA",
-    "latitude": 20.506828,
-    "longitude": -13.043194,
-    "elevation": 758,
+    "latitude": 20.505823,
+    "longitude": -13.043744,
+    "elevation": 734,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Africa/Nouakchott"

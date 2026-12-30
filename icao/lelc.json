@@ -1,11 +1,11 @@
 {
     "_csv_row": "1227",
-    "airport_name": "Murcia San Javier",
+    "airport_name": "San Javier Airport",
     "city": "Murcia",
     "country": "Spain",
     "iata": "MJV",
     "icao": "LELC",
-    "latitude": 37.774972,
+    "latitude": 37.775002,
     "longitude": -0.812389,
     "elevation": 11,
     "utc_offset": 1,

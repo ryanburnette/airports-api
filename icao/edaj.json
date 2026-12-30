@@ -1,13 +1,13 @@
 {
     "_csv_row": "8432",
-    "airport_name": "Gera Leumnitz",
+    "airport_name": "Gera-Leumnitz Airfield",
     "city": "Gera",
     "country": "Germany",
     "iata": "",
     "icao": "EDAJ",
-    "latitude": 50.8814,
-    "longitude": 12.1322,
-    "elevation": 100,
+    "latitude": 50.881668,
+    "longitude": 12.135833,
+    "elevation": 1015,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

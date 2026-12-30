@@ -1,13 +1,13 @@
 {
     "_csv_row": "1130",
-    "airport_name": "Hurghada Intl",
+    "airport_name": "Hurghada International Airport",
     "city": "Hurghada",
     "country": "Egypt",
     "iata": "HRG",
     "icao": "HEGN",
-    "latitude": 27.178317,
-    "longitude": 33.799436,
-    "elevation": 52,
+    "latitude": 27.176776,
+    "longitude": 33.796692,
+    "elevation": 32,
     "utc_offset": 2,
     "_class": "U",
     "timezone": "Africa/Cairo"

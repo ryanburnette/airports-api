@@ -1,13 +1,13 @@
 {
     "_csv_row": "3813",
-    "airport_name": "Eareckson As",
+    "airport_name": "Eareckson Air Station",
     "city": "Shemya",
     "country": "United States",
     "iata": "SYA",
     "icao": "PASY",
-    "latitude": 52.712275,
-    "longitude": 174.11362,
-    "elevation": 98,
+    "latitude": 52.71229935,
+    "longitude": 174.1139984,
+    "elevation": 95,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

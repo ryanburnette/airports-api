@@ -1,13 +1,13 @@
 {
     "_csv_row": "2601",
-    "airport_name": "Pocos De Caldas",
+    "airport_name": "Poços de Caldas - Embaixador Walther Moreira Salles Airport",
     "city": "Pocos De Caldas",
     "country": "Brazil",
     "iata": "POO",
     "icao": "SBPC",
-    "latitude": -21.843014,
-    "longitude": -46.567917,
-    "elevation": 4135,
+    "latitude": -21.842529,
+    "longitude": -46.569768,
+    "elevation": 4138,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

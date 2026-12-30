@@ -1,13 +1,13 @@
 {
     "_csv_row": "8247",
-    "airport_name": "Amaury Feitosa Tomaz Airport",
+    "airport_name": "Eirunepé Airport",
     "city": "Eirunepe",
     "country": "Brazil",
     "iata": "ERN",
     "icao": "SWEI",
-    "latitude": -6.639444,
-    "longitude": -69.879722,
-    "elevation": 412,
+    "latitude": -6.639533,
+    "longitude": -69.879709,
+    "elevation": 416,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"

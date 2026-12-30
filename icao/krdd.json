@@ -1,13 +1,13 @@
 {
     "_csv_row": "4098",
-    "airport_name": "Redding Muni",
+    "airport_name": "Redding Municipal Airport",
     "city": "Redding",
     "country": "United States",
     "iata": "RDD",
     "icao": "KRDD",
-    "latitude": 40.509,
-    "longitude": -122.293389,
-    "elevation": 504,
+    "latitude": 40.50899887,
+    "longitude": -122.2929993,
+    "elevation": 505,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

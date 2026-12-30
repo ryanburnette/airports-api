@@ -1,13 +1,13 @@
 {
     "_csv_row": "2951",
-    "airport_name": "Vitebsk",
+    "airport_name": "Vitebsk Vostochny Airport",
     "city": "Vitebsk",
     "country": "Belarus",
     "iata": "VTB",
     "icao": "UMII",
-    "latitude": 55.1265,
-    "longitude": 30.349639,
-    "elevation": 683,
+    "latitude": 55.126499176025,
+    "longitude": 30.349599838257,
+    "elevation": 682,
     "utc_offset": 3,
     "_class": "E",
     "timezone": "Europe/Minsk"

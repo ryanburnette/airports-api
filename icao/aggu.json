@@ -6,8 +6,8 @@
     "iata": "RUS",
     "icao": "AGGU",
     "latitude": -9.86167,
-    "longitude": 160.825,
-    "elevation": 0,
+    "longitude": 160.824997,
+    "elevation": 3,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Guadalcanal"

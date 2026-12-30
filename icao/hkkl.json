@@ -1,13 +1,13 @@
 {
     "_csv_row": "8718",
-    "airport_name": "Kilaguni",
+    "airport_name": "Kilaguni Airport",
     "city": "Kilaguni",
     "country": "Kenya",
     "iata": "ILU",
     "icao": "HKKL",
-    "latitude": -2.9,
-    "longitude": 38.073889,
-    "elevation": 2832,
+    "latitude": -2.906848,
+    "longitude": 38.071738,
+    "elevation": 2750,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Nairobi"

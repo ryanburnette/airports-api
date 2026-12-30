@@ -1,13 +1,13 @@
 {
     "_csv_row": "4367",
-    "airport_name": "Aktau",
+    "airport_name": "Aktau International Airport",
     "city": "Aktau",
     "country": "Kazakhstan",
     "iata": "SCO",
     "icao": "UATE",
-    "latitude": 43.86005,
-    "longitude": 51.091978,
-    "elevation": 21,
+    "latitude": 43.860093,
+    "longitude": 51.09086,
+    "elevation": 73,
     "utc_offset": 5,
     "_class": "U",
     "timezone": "Asia/Oral"

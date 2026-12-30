@@ -1,13 +1,13 @@
 {
     "_csv_row": "2956",
-    "airport_name": "Barnaul",
+    "airport_name": "Barnaul Gherman Titov International Airport",
     "city": "Barnaul",
     "country": "Russia",
     "iata": "BAX",
     "icao": "UNBB",
-    "latitude": 53.363775,
-    "longitude": 83.538533,
-    "elevation": 838,
+    "latitude": 53.361285,
+    "longitude": 83.539701,
+    "elevation": 837,
     "utc_offset": 7,
     "_class": "N",
     "timezone": "Asia/Omsk"

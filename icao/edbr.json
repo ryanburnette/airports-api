@@ -1,13 +1,13 @@
 {
     "_csv_row": "333",
-    "airport_name": "Rothenburg Gorlitz",
+    "airport_name": "Rothenburg/Görlitz Airfield",
     "city": "Rothenburg/ol",
     "country": "Germany",
     "iata": "",
     "icao": "EDBR",
-    "latitude": 51.363167,
+    "latitude": 51.363335,
     "longitude": 14.95,
-    "elevation": 517,
+    "elevation": 515,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

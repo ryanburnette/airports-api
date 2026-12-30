@@ -1,13 +1,13 @@
 {
     "_csv_row": "1809",
-    "airport_name": "Isla Mujeres",
+    "airport_name": "Isla Mujeres National Airport",
     "city": "Isla Mujeres",
     "country": "Mexico",
     "iata": "ISJ",
     "icao": "MMIM",
-    "latitude": 21.245033,
-    "longitude": -86.739967,
-    "elevation": 7,
+    "latitude": 21.245962,
+    "longitude": -86.740365,
+    "elevation": 16,
     "utc_offset": -6,
     "_class": "S",
     "timezone": "America/Mexico_City"

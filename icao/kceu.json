@@ -1,13 +1,13 @@
 {
     "_csv_row": "8802",
-    "airport_name": "Clemson",
+    "airport_name": "Oconee County Regional Airport",
     "city": "Clemson",
     "country": "United States",
     "iata": "CEU",
     "icao": "KCEU",
-    "latitude": 34.6722222,
-    "longitude": -82.8858889,
-    "elevation": 891,
+    "latitude": 34.6719017,
+    "longitude": -82.8864975,
+    "elevation": 892,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

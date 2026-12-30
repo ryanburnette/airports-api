@@ -1,13 +1,13 @@
 {
     "_csv_row": "1118",
-    "airport_name": "Makale",
+    "airport_name": "Mekele Alula Aba Nega Airport",
     "city": "Makale",
     "country": "Ethiopia",
     "iata": "MQX",
     "icao": "HAMK",
-    "latitude": 13.467367,
-    "longitude": 39.533464,
-    "elevation": 7406,
+    "latitude": 13.4674,
+    "longitude": 39.533501,
+    "elevation": 7396,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

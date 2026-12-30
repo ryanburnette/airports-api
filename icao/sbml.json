@@ -1,13 +1,13 @@
 {
     "_csv_row": "6038",
-    "airport_name": "Marília Airport",
+    "airport_name": "Frank Miloye Milenkowichi–Marília State Airport",
     "city": "Marília",
     "country": "Brazil",
     "iata": "MII",
     "icao": "SBML",
-    "latitude": -22.196892,
-    "longitude": -49.9264,
-    "elevation": 2122,
+    "latitude": -22.196899,
+    "longitude": -49.926485,
+    "elevation": 2134,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

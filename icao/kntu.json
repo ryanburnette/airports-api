@@ -1,13 +1,13 @@
 {
     "_csv_row": "3870",
-    "airport_name": "Oceana Nas",
+    "airport_name": "Oceana Naval Air Station",
     "city": "Oceana",
     "country": "United States",
     "iata": "NTU",
     "icao": "KNTU",
-    "latitude": 36.820703,
-    "longitude": -76.033542,
-    "elevation": 22,
+    "latitude": 36.820702,
+    "longitude": -76.033501,
+    "elevation": 23,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

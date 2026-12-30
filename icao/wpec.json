@@ -1,13 +1,13 @@
 {
     "_csv_row": "3311",
-    "airport_name": "Cakung",
+    "airport_name": "Baucau Airport",
     "city": "Baucau",
     "country": "East Timor",
-    "iata": "",
+    "iata": "BCH",
     "icao": "WPEC",
-    "latitude": -8.485547,
-    "longitude": 126.399389,
-    "elevation": 1777,
+    "latitude": -8.486479,
+    "longitude": 126.399981,
+    "elevation": 1771,
     "utc_offset": 9,
     "_class": "U",
     "timezone": "Asia/Dili"

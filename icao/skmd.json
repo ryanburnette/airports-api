@@ -1,13 +1,13 @@
 {
     "_csv_row": "2729",
-    "airport_name": "Olaya Herrera",
+    "airport_name": "Enrique Olaya Herrera Airport",
     "city": "Medellin",
     "country": "Colombia",
     "iata": "EOH",
     "icao": "SKMD",
-    "latitude": 6.219958,
-    "longitude": -75.590519,
-    "elevation": 4940,
+    "latitude": 6.219686,
+    "longitude": -75.590597,
+    "elevation": 4949,
     "utc_offset": -5,
     "_class": "U",
     "timezone": "America/Bogota"

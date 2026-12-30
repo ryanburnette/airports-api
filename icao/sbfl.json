@@ -1,13 +1,13 @@
 {
     "_csv_row": "2555",
-    "airport_name": "Hercilio Luz",
+    "airport_name": "Hercílio Luz International Airport",
     "city": "Florianopolis",
     "country": "Brazil",
     "iata": "FLN",
     "icao": "SBFL",
-    "latitude": -27.670489,
-    "longitude": -48.547181,
-    "elevation": 20,
+    "latitude": -27.670279,
+    "longitude": -48.552502,
+    "elevation": 16,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Sao_Paulo"

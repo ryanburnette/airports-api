@@ -5,9 +5,9 @@
     "country": "Australia",
     "iata": "OLP",
     "icao": "YOLD",
-    "latitude": -30.485,
-    "longitude": 136.877,
-    "elevation": 343,
+    "latitude": -30.483861,
+    "longitude": 136.876699,
+    "elevation": 344,
     "utc_offset": 9.5,
     "_class": "O",
     "timezone": "Australia/Adelaide"

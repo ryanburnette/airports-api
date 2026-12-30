@@ -1,13 +1,13 @@
 {
     "_csv_row": "1371",
-    "airport_name": "Octeville",
+    "airport_name": "Le Havre-Octeville Airport",
     "city": "Le Havre",
     "country": "France",
     "iata": "LEH",
     "icao": "LFOH",
-    "latitude": 49.533889,
-    "longitude": 0.088056,
-    "elevation": 312,
+    "latitude": 49.534038,
+    "longitude": 0.088406,
+    "elevation": 313,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Paris"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "9215",
-    "airport_name": "Bouarfa International",
+    "airport_name": "Bouarfa Airport",
     "city": "Bouarfa",
     "country": "Morocco",
-    "iata": "",
+    "iata": "UAR",
     "icao": "GMFB",
-    "latitude": 32.518889,
-    "longitude": -1.9775,
-    "elevation": 3564,
+    "latitude": 32.514306,
+    "longitude": -1.983056,
+    "elevation": 3630,
     "utc_offset": 0,
     "_class": "N",
     "timezone": "Africa/Casablanca"

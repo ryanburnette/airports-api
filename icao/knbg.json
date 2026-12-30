@@ -1,13 +1,13 @@
 {
     "_csv_row": "3768",
-    "airport_name": "New Orleans Nas Jrb",
+    "airport_name": "New Orleans NAS JRB/Alvin Callender Field",
     "city": "New Orleans",
     "country": "United States",
     "iata": "NBG",
     "icao": "KNBG",
-    "latitude": 29.825333,
-    "longitude": -90.035,
-    "elevation": 3,
+    "latitude": 29.82530022,
+    "longitude": -90.03500366,
+    "elevation": 2,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "1698",
-    "airport_name": "Tokat",
+    "airport_name": "Tokat Airport",
     "city": "Tokat",
     "country": "Turkey",
-    "iata": "",
+    "iata": "TJK",
     "icao": "LTAW",
-    "latitude": 40.306281,
-    "longitude": 36.371089,
-    "elevation": 1831,
+    "latitude": 40.32472,
+    "longitude": 36.39056,
+    "elevation": 1859,
     "utc_offset": 2,
     "_class": "E",
     "timezone": "Europe/Istanbul"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3424",
-    "airport_name": "Cape Romanzof Lrrs",
+    "airport_name": "Cape Romanzof LRRS Airport",
     "city": "Cape Romanzof",
     "country": "United States",
     "iata": "CZF",
     "icao": "PACZ",
-    "latitude": 61.780297,
-    "longitude": -166.038747,
-    "elevation": 457,
+    "latitude": 61.78030014,
+    "longitude": -166.0390015,
+    "elevation": 464,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

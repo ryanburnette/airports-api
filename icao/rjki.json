@@ -5,9 +5,9 @@
     "country": "Japan",
     "iata": "KKX",
     "icao": "RJKI",
-    "latitude": 28.321389,
-    "longitude": 129.928056,
-    "elevation": 15,
+    "latitude": 28.321300506599997,
+    "longitude": 129.927993774,
+    "elevation": 21,
     "utc_offset": 9,
     "_class": "U",
     "timezone": "Asia/Tokyo"

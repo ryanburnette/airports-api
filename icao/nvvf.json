@@ -5,9 +5,9 @@
     "country": "Vanuatu",
     "iata": "FTA",
     "icao": "NVVF",
-    "latitude": -19.5164,
-    "longitude": 170.232,
-    "elevation": 0,
+    "latitude": -19.516399383499998,
+    "longitude": 170.231994629,
+    "elevation": 95,
     "utc_offset": 11,
     "_class": "U",
     "timezone": "Pacific/Efate"

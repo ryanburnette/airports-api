@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "HYS",
     "icao": "KHYS",
-    "latitude": 38.8422,
-    "longitude": -99.2732,
-    "elevation": 1998,
+    "latitude": 38.844521,
+    "longitude": -99.273148,
+    "elevation": 1999,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

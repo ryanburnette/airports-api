@@ -1,13 +1,13 @@
 {
     "_csv_row": "3764",
-    "airport_name": "Edward G Pitka Sr",
+    "airport_name": "Edward G. Pitka Sr Airport",
     "city": "Galena",
     "country": "United States",
     "iata": "GAL",
     "icao": "PAGA",
-    "latitude": 64.736178,
-    "longitude": -156.937417,
-    "elevation": 152,
+    "latitude": 64.736198,
+    "longitude": -156.936997,
+    "elevation": 153,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

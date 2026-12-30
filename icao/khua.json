@@ -1,13 +1,13 @@
 {
     "_csv_row": "3480",
-    "airport_name": "Redstone Aaf",
+    "airport_name": "Redstone Army Air Field",
     "city": "Redstone",
     "country": "United States",
     "iata": "HUA",
     "icao": "KHUA",
-    "latitude": 34.678653,
-    "longitude": -86.684781,
-    "elevation": 685,
+    "latitude": 34.67869949,
+    "longitude": -86.68479919,
+    "elevation": 684,
     "utc_offset": -6,
     "_class": "A",
     "timezone": "America/Chicago"

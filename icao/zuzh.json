@@ -1,13 +1,13 @@
 {
     "_csv_row": "6435",
-    "airport_name": "Panzhihua",
+    "airport_name": "Panzhihua Bao'anying Airport",
     "city": "Panzhihua",
     "country": "China",
     "iata": "PZI",
     "icao": "ZUZH",
     "latitude": 26.54,
-    "longitude": 101.799,
-    "elevation": 9186,
+    "longitude": 101.79852,
+    "elevation": 1620,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Chongqing"

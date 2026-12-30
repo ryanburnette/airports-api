@@ -1,13 +1,13 @@
 {
     "_csv_row": "1236",
-    "airport_name": "Reus",
+    "airport_name": "Reus Airport",
     "city": "Reus",
     "country": "Spain",
     "iata": "REU",
     "icao": "LERS",
-    "latitude": 41.147392,
-    "longitude": 1.167172,
-    "elevation": 234,
+    "latitude": 41.147509,
+    "longitude": 1.168354,
+    "elevation": 233,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "356",
-    "airport_name": "Mannheim City",
+    "airport_name": "Mannheim-City Airport",
     "city": "Mannheim",
     "country": "Germany",
     "iata": "MHG",
     "icao": "EDFM",
-    "latitude": 49.472706,
-    "longitude": 8.514264,
-    "elevation": 309,
+    "latitude": 49.473057,
+    "longitude": 8.514167,
+    "elevation": 308,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

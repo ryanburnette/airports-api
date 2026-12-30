@@ -1,13 +1,13 @@
 {
     "_csv_row": "1678",
-    "airport_name": "Zurich",
+    "airport_name": "Zürich Airport",
     "city": "Zurich",
     "country": "Switzerland",
     "iata": "ZRH",
     "icao": "LSZH",
-    "latitude": 47.464722,
-    "longitude": 8.549167,
-    "elevation": 1416,
+    "latitude": 47.458056,
+    "longitude": 8.548056,
+    "elevation": 1417,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Zurich"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "2761",
-    "airport_name": "Heroes Del Acre",
+    "airport_name": "Capitán Aníbal Arab Airport",
     "city": "Cobija",
     "country": "Bolivia",
     "iata": "CIJ",
     "icao": "SLCO",
-    "latitude": -11.040436,
-    "longitude": -68.782972,
-    "elevation": 892,
+    "latitude": -11.039109,
+    "longitude": -68.782774,
+    "elevation": 889,
     "utc_offset": -4,
     "_class": "U",
     "timezone": "America/La_Paz"

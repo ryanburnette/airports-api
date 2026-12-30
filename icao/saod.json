@@ -1,13 +1,13 @@
 {
     "_csv_row": "2463",
-    "airport_name": "Villa Dolores",
+    "airport_name": "Villa Dolores Airport",
     "city": "Villa Dolores",
     "country": "Argentina",
     "iata": "VDR",
     "icao": "SAOD",
-    "latitude": -31.945183,
-    "longitude": -65.146283,
-    "elevation": 1915,
+    "latitude": -31.9452,
+    "longitude": -65.146301,
+    "elevation": 1847,
     "utc_offset": -3,
     "_class": "N",
     "timezone": "America/Cordoba"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "3605",
-    "airport_name": "Grant Co Intl",
+    "airport_name": "Grant County International Airport",
     "city": "Grant County Airport",
     "country": "United States",
     "iata": "MWH",
     "icao": "KMWH",
-    "latitude": 47.207708,
-    "longitude": -119.32019,
-    "elevation": 1185,
+    "latitude": 47.20769882,
+    "longitude": -119.3199997,
+    "elevation": 1189,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

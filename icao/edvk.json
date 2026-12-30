@@ -1,13 +1,13 @@
 {
     "_csv_row": "400",
-    "airport_name": "Kassel Calden",
+    "airport_name": "Kassel Airport",
     "city": "Kassel",
     "country": "Germany",
     "iata": "KSF",
     "icao": "EDVK",
-    "latitude": 51.408394,
-    "longitude": 9.377631,
-    "elevation": 908,
+    "latitude": 51.418395,
+    "longitude": 9.391638,
+    "elevation": 820,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

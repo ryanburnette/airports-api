@@ -1,13 +1,13 @@
 {
     "_csv_row": "7912",
-    "airport_name": "Cooinda",
+    "airport_name": "Cooinda Airport",
     "city": "Cooinda",
     "country": "Australia",
     "iata": "CDA",
     "icao": "YCOO",
-    "latitude": -12.9033,
-    "longitude": 132.532,
-    "elevation": 43,
+    "latitude": -12.903300285339355,
+    "longitude": 132.53199768066406,
+    "elevation": 13,
     "utc_offset": 9.5,
     "_class": "U",
     "timezone": "Australia/Darwin"

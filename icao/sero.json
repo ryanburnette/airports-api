@@ -1,13 +1,13 @@
 {
     "_csv_row": "2690",
-    "airport_name": "Coronel Artilleria Victor Larrea",
+    "airport_name": "Santa Rosa - Artillery Colonel Victor Larrea International Airport",
     "city": "Santa Rosa",
     "country": "Ecuador",
-    "iata": "",
+    "iata": "ETR",
     "icao": "SERO",
-    "latitude": -3.435161,
-    "longitude": -79.977817,
-    "elevation": 170,
+    "latitude": -3.441986,
+    "longitude": -79.996957,
+    "elevation": 20,
     "utc_offset": -5,
     "_class": "U",
     "timezone": "America/Guayaquil"

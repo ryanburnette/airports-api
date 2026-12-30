@@ -1,13 +1,13 @@
 {
     "_csv_row": "1110",
-    "airport_name": "Axum",
+    "airport_name": "Axum Airport",
     "city": "Axum",
     "country": "Ethiopia",
     "iata": "AXU",
     "icao": "HAAX",
-    "latitude": 14.14675,
-    "longitude": 38.772833,
-    "elevation": 6915,
+    "latitude": 14.1468,
+    "longitude": 38.7728,
+    "elevation": 6959,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

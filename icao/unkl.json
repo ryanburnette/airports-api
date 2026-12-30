@@ -1,13 +1,13 @@
 {
     "_csv_row": "4374",
-    "airport_name": "Emelyanovo",
+    "airport_name": "Krasnoyarsk International Airport",
     "city": "Krasnoyarsk",
     "country": "Russia",
     "iata": "KJA",
     "icao": "UNKL",
-    "latitude": 56.18,
-    "longitude": 92.475,
-    "elevation": 940,
+    "latitude": 56.175743,
+    "longitude": 92.485788,
+    "elevation": 942,
     "utc_offset": 8,
     "_class": "N",
     "timezone": "Asia/Krasnoyarsk"

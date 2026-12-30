@@ -1,13 +1,13 @@
 {
     "_csv_row": "7499",
-    "airport_name": "Tarin Kowt Airport",
+    "airport_name": "Tarinkot Airport",
     "city": "Tarin Kowt",
     "country": "Afghanistan",
     "iata": "TII",
     "icao": "OATN",
-    "latitude": 32.605278,
-    "longitude": 65.864167,
-    "elevation": 3500,
+    "latitude": 32.604198,
+    "longitude": 65.865799,
+    "elevation": 4429,
     "utc_offset": 4.5,
     "_class": "U",
     "timezone": "Asia/Kabul"

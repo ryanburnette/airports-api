@@ -1,11 +1,11 @@
 {
     "_csv_row": "1040",
-    "airport_name": "Kalemie",
+    "airport_name": "Kalemie Airport",
     "city": "Kalemie",
     "country": "Congo (Kinshasa)",
     "iata": "FMI",
     "icao": "FZRF",
-    "latitude": -5.875556,
+    "latitude": -5.87556,
     "longitude": 29.25,
     "elevation": 2569,
     "utc_offset": 2,

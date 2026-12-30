@@ -1,13 +1,13 @@
 {
     "_csv_row": "8963",
-    "airport_name": "Bromont Airport",
+    "airport_name": "Bromont (Roland Désourdy) Airport",
     "city": "Bromont",
     "country": "Canada",
     "iata": "ZBM",
     "icao": "CZBM",
-    "latitude": 45.290833,
-    "longitude": -72.741944,
-    "elevation": 374,
+    "latitude": 45.290798,
+    "longitude": -72.741402,
+    "elevation": 375,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/Toronto"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "4290",
-    "airport_name": "Fagali\\\\'i",
+    "airport_name": "Fagali'i Airport",
     "city": "Apia",
     "country": "Samoa",
     "iata": "FGI",
     "icao": "NSFI",
-    "latitude": -13.84861111,
-    "longitude": -171.74083333,
-    "elevation": 25,
+    "latitude": -13.849167,
+    "longitude": -171.739866,
+    "elevation": 131,
     "utc_offset": 13,
     "_class": "U",
     "timezone": "Pacific/Apia"

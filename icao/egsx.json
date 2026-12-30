@@ -1,11 +1,11 @@
 {
     "_csv_row": "549",
-    "airport_name": "North Weald",
+    "airport_name": "North Weald Airfield",
     "city": "North Weald",
     "country": "United Kingdom",
     "iata": "",
     "icao": "EGSX",
-    "latitude": 51.721667,
+    "latitude": 51.721699,
     "longitude": 0.154167,
     "elevation": 321,
     "utc_offset": 0,

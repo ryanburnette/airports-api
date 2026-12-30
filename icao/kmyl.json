@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "MYL",
     "icao": "KMYL",
-    "latitude": 44.889722,
-    "longitude": -116.101389,
-    "elevation": 5021,
+    "latitude": 44.888837,
+    "longitude": -116.101112,
+    "elevation": 5024,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Denver"

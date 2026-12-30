@@ -1,13 +1,13 @@
 {
     "_csv_row": "2835",
-    "airport_name": "Antonio Jose De Sucre",
+    "airport_name": "Antonio José de Sucre Airport",
     "city": "Cumana",
     "country": "Venezuela",
     "iata": "CUM",
     "icao": "SVCU",
     "latitude": 10.450333,
-    "longitude": -64.130472,
-    "elevation": 25,
+    "longitude": -64.13047,
+    "elevation": 14,
     "utc_offset": -4.5,
     "_class": "U",
     "timezone": "America/Caracas"

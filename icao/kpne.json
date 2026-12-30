@@ -1,13 +1,13 @@
 {
     "_csv_row": "3750",
-    "airport_name": "Northeast Philadelphia",
+    "airport_name": "Northeast Philadelphia Airport",
     "city": "Philadelphia",
     "country": "United States",
     "iata": "PNE",
     "icao": "KPNE",
-    "latitude": 40.081944,
-    "longitude": -75.010586,
-    "elevation": 121,
+    "latitude": 40.082406,
+    "longitude": -75.010614,
+    "elevation": 120,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "116",
-    "airport_name": "Lethbridge",
+    "airport_name": "Lethbridge County Airport",
     "city": "Lethbridge",
     "country": "Canada",
     "iata": "YQL",
     "icao": "CYQL",
-    "latitude": 49.630278,
-    "longitude": -112.799722,
-    "elevation": 3047,
+    "latitude": 49.6302986145,
+    "longitude": -112.800003052,
+    "elevation": 3048,
     "utc_offset": -7,
     "_class": "A",
     "timezone": "America/Edmonton"

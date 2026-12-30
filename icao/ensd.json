@@ -1,11 +1,11 @@
 {
     "_csv_row": "5585",
-    "airport_name": "Anda Airport",
+    "airport_name": "Sandane Airport, Anda",
     "city": "Sandane",
     "country": "Norway",
     "iata": "SDN",
     "icao": "ENSD",
-    "latitude": 61.83,
+    "latitude": 61.830002,
     "longitude": 6.10583,
     "elevation": 196,
     "utc_offset": 1,

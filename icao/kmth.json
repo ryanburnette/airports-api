@@ -1,13 +1,13 @@
 {
     "_csv_row": "7069",
-    "airport_name": "Florida Keys Marathon Airport",
+    "airport_name": "Florida Keys Marathon International Airport",
     "city": "Marathon",
     "country": "United States",
     "iata": "MTH",
     "icao": "KMTH",
-    "latitude": 24.726111,
-    "longitude": -81.051389,
-    "elevation": 7,
+    "latitude": 24.726006,
+    "longitude": -81.05138,
+    "elevation": 5,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

@@ -1,13 +1,13 @@
 {
     "_csv_row": "6459",
-    "airport_name": "Magas",
+    "airport_name": "Magas Airport",
     "city": "Nazran",
     "country": "Russia",
     "iata": "IGT",
     "icao": "URMS",
-    "latitude": 43.323815,
-    "longitude": 45.017761,
-    "elevation": 1060,
+    "latitude": 43.323268,
+    "longitude": 45.012568,
+    "elevation": 1165,
     "utc_offset": 4,
     "_class": "N",
     "timezone": "Europe/Moscow"

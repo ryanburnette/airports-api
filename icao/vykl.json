@@ -5,9 +5,9 @@
     "country": "Myanmar",
     "iata": "KMV",
     "icao": "VYKL",
-    "latitude": 23.188811,
-    "longitude": 94.051094,
-    "elevation": 499,
+    "latitude": 23.188801,
+    "longitude": 94.051102,
+    "elevation": 439,
     "utc_offset": 6.5,
     "_class": "U",
     "timezone": "Asia/Rangoon"

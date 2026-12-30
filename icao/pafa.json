@@ -1,13 +1,13 @@
 {
     "_csv_row": "3832",
-    "airport_name": "Fairbanks Intl",
+    "airport_name": "Fairbanks International Airport",
     "city": "Fairbanks",
     "country": "United States",
     "iata": "FAI",
     "icao": "PAFA",
-    "latitude": 64.815114,
-    "longitude": -147.856267,
-    "elevation": 434,
+    "latitude": 64.815102,
+    "longitude": -147.856003,
+    "elevation": 439,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

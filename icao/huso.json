@@ -1,13 +1,13 @@
 {
     "_csv_row": "1189",
-    "airport_name": "Soroti",
+    "airport_name": "Soroti Airport",
     "city": "Soroti",
     "country": "Uganda",
     "iata": "SRT",
     "icao": "HUSO",
-    "latitude": 1.727578,
-    "longitude": 33.622861,
-    "elevation": 3641,
+    "latitude": 1.7276899814605713,
+    "longitude": 33.622798919677734,
+    "elevation": 3697,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Kampala"

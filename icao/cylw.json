@@ -1,13 +1,13 @@
 {
     "_csv_row": "87",
-    "airport_name": "Kelowna",
+    "airport_name": "Kelowna International Airport",
     "city": "Kelowna",
     "country": "Canada",
     "iata": "YLW",
     "icao": "CYLW",
-    "latitude": 49.956112,
-    "longitude": -119.377778,
-    "elevation": 1409,
+    "latitude": 49.9561,
+    "longitude": -119.377998,
+    "elevation": 1421,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Vancouver"

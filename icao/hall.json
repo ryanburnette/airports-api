@@ -1,13 +1,13 @@
 {
     "_csv_row": "1117",
-    "airport_name": "Lalibella",
+    "airport_name": "Lalibela Airport",
     "city": "Lalibella",
     "country": "Ethiopia",
     "iata": "LLI",
     "icao": "HALL",
-    "latitude": 11.975014,
-    "longitude": 38.979969,
-    "elevation": 6423,
+    "latitude": 11.975225,
+    "longitude": 38.980198,
+    "elevation": 6506,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Addis_Ababa"

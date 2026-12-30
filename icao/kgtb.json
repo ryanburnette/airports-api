@@ -1,13 +1,13 @@
 {
     "_csv_row": "3556",
-    "airport_name": "Wheeler Sack Aaf",
+    "airport_name": "Wheeler Sack Army Air Field",
     "city": "Fort Drum",
     "country": "United States",
     "iata": "GTB",
     "icao": "KGTB",
-    "latitude": 44.055619,
-    "longitude": -75.719458,
-    "elevation": 690,
+    "latitude": 44.055599,
+    "longitude": -75.719498,
+    "elevation": 688,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

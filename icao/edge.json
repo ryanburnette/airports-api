@@ -1,13 +1,13 @@
 {
     "_csv_row": "360",
-    "airport_name": "Eisenach Kindel",
+    "airport_name": "Eisenach-Kindel Airport",
     "city": "Eisenach",
     "country": "Germany",
-    "iata": "",
+    "iata": "EIB",
     "icao": "EDGE",
-    "latitude": 50.992797,
-    "longitude": 10.472711,
-    "elevation": 1101,
+    "latitude": 50.991604,
+    "longitude": 10.47973,
+    "elevation": 1112,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

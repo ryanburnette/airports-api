@@ -1,13 +1,13 @@
 {
     "_csv_row": "9532",
-    "airport_name": "Prominent Hill",
+    "airport_name": "Prominent Hill Airport",
     "city": "Prominent Hill",
     "country": "Australia",
     "iata": "PXH",
     "icao": "YPMH",
-    "latitude": -29.716667,
-    "longitude": 135.521667,
-    "elevation": 734,
+    "latitude": -29.716,
+    "longitude": 135.5244,
+    "elevation": 745,
     "utc_offset": 9.5,
     "_class": "O",
     "timezone": "Australia/Adelaide"

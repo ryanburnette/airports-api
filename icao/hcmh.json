@@ -1,13 +1,13 @@
 {
     "_csv_row": "1121",
-    "airport_name": "Egal Intl",
+    "airport_name": "Egal International Airport",
     "city": "Hargeisa",
     "country": "Somalia",
     "iata": "HGA",
     "icao": "HCMH",
-    "latitude": 9.518167,
-    "longitude": 44.088758,
-    "elevation": 4423,
+    "latitude": 9.514082,
+    "longitude": 44.083469,
+    "elevation": 4471,
     "utc_offset": 3,
     "_class": "U",
     "timezone": "Africa/Mogadishu"

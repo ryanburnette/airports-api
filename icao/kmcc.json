@@ -1,13 +1,13 @@
 {
     "_csv_row": "3684",
-    "airport_name": "Mc Clellan Afld",
+    "airport_name": "McClellan Airfield",
     "city": "Sacramento",
     "country": "United States",
     "iata": "MCC",
     "icao": "KMCC",
-    "latitude": 38.667639,
-    "longitude": -121.400611,
-    "elevation": 75,
+    "latitude": 38.667599,
+    "longitude": -121.401001,
+    "elevation": 77,
     "utc_offset": -8,
     "_class": "A",
     "timezone": "America/Los_Angeles"

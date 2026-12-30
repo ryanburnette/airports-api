@@ -1,13 +1,13 @@
 {
     "_csv_row": "4166",
-    "airport_name": "Baden Airpark",
+    "airport_name": "Karlsruhe Baden-Baden Airport",
     "city": "Karlsruhe/Baden-Baden",
     "country": "Germany",
     "iata": "FKB",
     "icao": "EDSB",
-    "latitude": 48.7793,
-    "longitude": 8.08048,
-    "elevation": 407,
+    "latitude": 48.7794,
+    "longitude": 8.0805,
+    "elevation": 408,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Berlin"

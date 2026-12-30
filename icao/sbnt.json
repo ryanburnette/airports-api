@@ -1,13 +1,13 @@
 {
     "_csv_row": "2597",
-    "airport_name": "Augusto Severo",
+    "airport_name": "Natal Air Force Base",
     "city": "Natal",
     "country": "Brazil",
     "iata": "NAT",
     "icao": "SBNT",
-    "latitude": -5.911417,
-    "longitude": -35.247717,
-    "elevation": 169,
+    "latitude": -5.91142,
+    "longitude": -35.2477,
+    "elevation": 171,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

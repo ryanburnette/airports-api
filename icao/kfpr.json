@@ -1,13 +1,13 @@
 {
     "_csv_row": "8274",
-    "airport_name": "St Lucie County International Airport",
+    "airport_name": "Treasure Coast International Airport",
     "city": "Fort Pierce",
     "country": "United States",
-    "iata": "FRP",
+    "iata": "FPR",
     "icao": "KFPR",
-    "latitude": 27.497472,
-    "longitude": -80.372638,
-    "elevation": 23,
+    "latitude": 27.4951,
+    "longitude": -80.368301,
+    "elevation": 24,
     "utc_offset": -5,
     "_class": "A",
     "timezone": "America/New_York"

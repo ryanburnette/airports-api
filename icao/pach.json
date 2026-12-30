@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "CHU",
     "icao": "PACH",
-    "latitude": 61.579167,
-    "longitude": -159.215556,
-    "elevation": 243,
+    "latitude": 61.579102,
+    "longitude": -159.216003,
+    "elevation": 244,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

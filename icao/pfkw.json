@@ -5,9 +5,9 @@
     "country": "United States",
     "iata": "KWT",
     "icao": "PFKW",
-    "latitude": 60.790278,
-    "longitude": -161.443611,
-    "elevation": 30,
+    "latitude": 60.790298,
+    "longitude": -161.444,
+    "elevation": 25,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

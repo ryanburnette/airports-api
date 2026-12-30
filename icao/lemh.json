@@ -1,13 +1,13 @@
 {
     "_csv_row": "1231",
-    "airport_name": "Menorca",
+    "airport_name": "Menorca Airport",
     "city": "Menorca",
     "country": "Spain",
     "iata": "MAH",
     "icao": "LEMH",
-    "latitude": 39.862597,
-    "longitude": 4.218647,
-    "elevation": 298,
+    "latitude": 39.862598,
+    "longitude": 4.21865,
+    "elevation": 302,
     "utc_offset": 1,
     "_class": "E",
     "timezone": "Europe/Madrid"

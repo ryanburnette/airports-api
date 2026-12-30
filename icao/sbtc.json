@@ -5,9 +5,9 @@
     "country": "Brazil",
     "iata": "UNA",
     "icao": "SBTC",
-    "latitude": -15.355278,
-    "longitude": -38.998889,
-    "elevation": 20,
+    "latitude": -15.354358,
+    "longitude": -38.998729,
+    "elevation": 23,
     "utc_offset": -3,
     "_class": "S",
     "timezone": "America/Fortaleza"

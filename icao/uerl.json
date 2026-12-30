@@ -1,13 +1,13 @@
 {
     "_csv_row": "9026",
-    "airport_name": "Lensk",
+    "airport_name": "Lensk Airport",
     "city": "Lensk",
     "country": "Russia",
     "iata": "ULK",
     "icao": "UERL",
-    "latitude": 60.723,
-    "longitude": 114.825,
-    "elevation": 843,
+    "latitude": 60.723594,
+    "longitude": 114.825319,
+    "elevation": 801,
     "utc_offset": 10,
     "_class": "U",
     "timezone": "Asia/Yakutsk"

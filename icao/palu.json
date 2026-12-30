@@ -1,13 +1,13 @@
 {
     "_csv_row": "3413",
-    "airport_name": "Cape Lisburne Lrrs",
+    "airport_name": "Cape Lisburne LRRS Airport",
     "city": "Cape Lisburne",
     "country": "United States",
     "iata": "LUR",
     "icao": "PALU",
-    "latitude": 68.875133,
-    "longitude": -166.110022,
-    "elevation": 12,
+    "latitude": 68.875099,
+    "longitude": -166.110001,
+    "elevation": 16,
     "utc_offset": -9,
     "_class": "A",
     "timezone": "America/Anchorage"

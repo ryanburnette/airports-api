@@ -1,13 +1,13 @@
 {
     "_csv_row": "7396",
-    "airport_name": "Maues Airport",
+    "airport_name": "Maués Airport",
     "city": "Maues",
     "country": "Brazil",
     "iata": "MBZ",
     "icao": "SWMW",
-    "latitude": -3.383611,
-    "longitude": -57.718611,
-    "elevation": 500,
+    "latitude": -3.37217,
+    "longitude": -57.7248,
+    "elevation": 69,
     "utc_offset": -4,
     "_class": "S",
     "timezone": "America/Boa_Vista"
