@@ -119,10 +119,9 @@ node --experimental-default-type=module test/search.mjs
 
 ## Publish to GitHub Pages
 
-Before merging the first homepage release, switch the Pages source from
-`master` to the root of `gh-pages` while both branches point to the live commit.
-For each approved release, fast-forward `gh-pages` to the reviewed commit on
-`master`. Verify the homepage, index and an individual airport URL after publishing.
+GitHub Pages serves the root of `gh-pages`. To publish an approved release,
+fast-forward `gh-pages` to the reviewed commit on `main`. Verify the homepage,
+the index and an individual airport URL after publishing.
 
 ## License
 
