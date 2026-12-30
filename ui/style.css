@@ -327,6 +327,7 @@ dd {
     margin: 12px 0 16px;
 }
 .charts {
+    container-type: inline-size;
     border-top: 1px solid #e3e9f1;
     padding: 20px 0 24px;
 }
@@ -336,7 +337,7 @@ dd {
 }
 .chart-groups {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
     gap: 20px;
     overflow-wrap: anywhere;
     line-height: 1.8;
@@ -368,6 +369,12 @@ footer button {
 }
 button:hover {
     color: #2563eb;
+}
+/* Keep four groups in balanced rows when only three columns would fit. */
+@container (590px <= width < 820px) {
+    .chart-groups:has(> :nth-child(4)) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 @media (max-width: 740px) {
     .runways {
