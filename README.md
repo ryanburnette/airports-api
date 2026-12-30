@@ -49,13 +49,18 @@ response until the next release.
 }
 ```
 
-The index contains 6,783 unique identifiers, including some legacy local codes.
+The index contains 6,784 unique identifiers, including some legacy local codes.
 Rows without an identifier stay in the CSV. The `_csv_row` string is the source
 ID. Coordinates are in decimal degrees and elevation is in feet.
 
 The stored `utc_offset` is in hours and can be fractional. It does not track
 daylight saving time. For a specific date, use `timezone` with a time zone
 database.
+
+New Smyrna Beach uses FAA code `EVB` and is listed under `KEVB`. West Palm Beach
+uses [`DJT` and `KDJT`](https://flydjt.org/about/name-change-faqs/). Searches for
+`PBI` and `KPBI` still work. The old `icao/kpbi.json` URL returns the current
+`KDJT` record without duplicating it in the index.
 
 ## Preview locally
 

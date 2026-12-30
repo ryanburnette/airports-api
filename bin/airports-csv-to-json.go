@@ -116,6 +116,9 @@ func parseAirport(row []string) (Airport, error) {
 	return a, nil
 }
 
+// Keep old endpoint names available after an airport changes its identifier.
+var legacyPaths = map[string]string{"kdjt": "kpbi"}
+
 func generate(csvFile, dir string) error {
 	file, err := os.Open(csvFile)
 	if err != nil {
@@ -163,8 +166,14 @@ func generate(csvFile, dir string) error {
 		return err
 	}
 	for _, a := range airports {
-		if err := writeJSON(filepath.Join(out, strings.ToLower(a.ICAO)+".json"), a); err != nil {
+		code := strings.ToLower(a.ICAO)
+		if err := writeJSON(filepath.Join(out, code+".json"), a); err != nil {
 			return err
+		}
+		if old := legacyPaths[code]; old != "" && !seen[old] {
+			if err := writeJSON(filepath.Join(out, old+".json"), a); err != nil {
+				return err
+			}
 		}
 	}
 	if err := writeJSON(filepath.Join(dir, "icao.json"), airports); err != nil {

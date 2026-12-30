@@ -1,0 +1,14 @@
+{
+    "_csv_row": "3722",
+    "airport_name": "President Donald J. Trump International Airport",
+    "city": "West Palm Beach",
+    "country": "United States",
+    "iata": "DJT",
+    "icao": "KDJT",
+    "latitude": 26.683201,
+    "longitude": -80.095596,
+    "elevation": 19,
+    "utc_offset": -5,
+    "_class": "A",
+    "timezone": "America/New_York"
+}

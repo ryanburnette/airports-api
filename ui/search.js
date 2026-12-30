@@ -27,6 +27,9 @@ export function createSearch(data, hints = {}) {
         const place = [city, state, airport.country].filter(Boolean).join(", ");
         const item = { ...airport, place };
         const codes = [airport.icao, airport.iata].map(normalize);
+        if (airport.icao === "KEVB") codes.push("evb");
+        if (airport.icao === "KDJT")
+            codes.push("kpbi", "pbi", "palm beach international airport");
         const name = normalize(airport.airport_name);
         const fields = [
             ...codes,

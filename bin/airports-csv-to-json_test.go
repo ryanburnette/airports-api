@@ -18,7 +18,7 @@ func TestPublishedAirports(t *testing.T) {
 		t.Fatal(err)
 	}
 	files, err := filepath.Glob("../icao/*.json")
-	if err != nil || len(files) != len(airports) || len(files) == 0 {
+	if err != nil || len(files) != len(airports)+1 || len(files) == 0 {
 		t.Fatalf("%d files for %d records: %v", len(files), len(airports), err)
 	}
 	seen := map[string]bool{}
@@ -36,6 +36,17 @@ func TestPublishedAirports(t *testing.T) {
 		if err := json.Unmarshal(raw, &single); err != nil || single != a {
 			t.Fatalf("%s differs from index: %v", code, err)
 		}
+	}
+	if !seen["kdjt"] || !seen["kevb"] || seen["kpbi"] {
+		t.Fatal("expected KDJT and KEVB in the index with KPBI only as an alias")
+	}
+	current, err := os.ReadFile("../icao/kdjt.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	old, err := os.ReadFile("../icao/kpbi.json")
+	if err != nil || string(current) != string(old) {
+		t.Fatal("legacy KPBI URL must return the KDJT record")
 	}
 }
 

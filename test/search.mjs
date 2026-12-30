@@ -28,3 +28,10 @@ assert.ok(search("New York").some((item) => item.icao === "KJFK"));
 assert.deepEqual(search("Sao Paulo"), search("São Paulo"));
 assert.deepEqual(search("zzzzzzzz"), []);
 assert.equal(createSearch(airports)("LHR")[0].icao, "EGLL");
+
+for (const query of ["EVB", "kevb", "New Smyrna Beach, FL"]) {
+    assert.equal(search(query)[0].icao, "KEVB", query);
+}
+for (const query of ["PBI", "KPBI", "DJT", "KDJT", "West Palm Beach, FL"]) {
+    assert.equal(search(query)[0].icao, "KDJT", query);
+}
