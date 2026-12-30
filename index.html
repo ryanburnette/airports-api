@@ -189,6 +189,61 @@
                             >View on OpenStreetMap ↗</a
                         >
                     </div>
+                    <details
+                        class="runways"
+                        @toggle="$event.target.open && loadRunways()"
+                    >
+                        <summary>Runways</summary>
+                        <p v-if="runwayError" role="alert">
+                            Could not load runways.
+                            <button @click="loadRunways">Retry</button>
+                        </p>
+                        <p v-else-if="!inventory" role="status">
+                            Loading runways…
+                        </p>
+                        <p v-else-if="!runways.length">
+                            No runway data for {{ airport.icao }} in this
+                            snapshot.
+                        </p>
+                        <template v-else>
+                            <table :aria-label="airport.icao + ' runways'">
+                                <thead>
+                                    <tr>
+                                        <th>Ends</th>
+                                        <th>Length (ft)</th>
+                                        <th>Width (ft)</th>
+                                        <th>Surface</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr v-for="runway in runways">
+                                        <th scope="row">
+                                            {{ runway.le_ident }} / {{
+                                            runway.he_ident }}
+                                        </th>
+                                        <td>
+                                            {{
+                                            runway.length_ft?.toLocaleString('en-US')
+                                            ?? '—' }}
+                                        </td>
+                                        <td>
+                                            {{
+                                            runway.width_ft?.toLocaleString('en-US')
+                                            ?? '—' }}
+                                        </td>
+                                        <td>{{ surface(runway.surface) }}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p>
+                                <a href="./ui/runways.json"
+                                    >OurAirports snapshot</a
+                                >
+                                · Dec 29, 2026. Full dimensions only. Check
+                                current charts and NOTAMs before flight.
+                            </p>
+                        </template>
+                    </details>
                     <footer>
                         <span class="method">GET</span
                         ><a :href="endpoint">{{ endpoint.slice(2) }}</a>

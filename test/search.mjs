@@ -35,3 +35,21 @@ for (const query of ["EVB", "kevb", "New Smyrna Beach, FL"]) {
 for (const query of ["PBI", "KPBI", "DJT", "KDJT", "West Palm Beach, FL"]) {
     assert.equal(search(query)[0].icao, "KDJT", query);
 }
+
+const inventory = load("../ui/runways.json");
+const indexed = new Set(airports.map((airport) => airport.icao));
+for (const [code, runways] of Object.entries(inventory)) {
+    assert.ok(indexed.has(code), code);
+    for (const runway of runways) {
+        assert.ok(runway.le_ident && runway.he_ident, code);
+        for (const size of [runway.length_ft, runway.width_ft]) {
+            assert.ok(
+                size === null || (Number.isInteger(size) && size > 0),
+                code,
+            );
+        }
+    }
+}
+assert.equal(inventory.KEVB.length, 3);
+assert.equal(inventory.KDJT.length, 3);
+assert.equal(inventory.KDJT.find((r) => r.le_ident === "10L").he_ident, "28R");

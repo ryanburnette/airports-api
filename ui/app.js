@@ -15,9 +15,15 @@ Vue.createApp({
             error: "",
             copyLabel: "Copy URL",
             mapError: false,
+            inventory: null,
+            runwayError: false,
+            loadingRunways: false,
         };
     },
     computed: {
+        runways() {
+            return this.inventory?.[this.airport.icao] || [];
+        },
         matches() {
             if (!this.airport) return [];
             return search(this.query);
@@ -71,6 +77,29 @@ Vue.createApp({
         }
     },
     methods: {
+        async loadRunways() {
+            if (this.inventory || this.loadingRunways) return;
+            this.loadingRunways = true;
+            this.runwayError = false;
+            try {
+                const response = await fetch("./ui/runways.json");
+                if (!response.ok) throw new Error(response.status);
+                this.inventory = await response.json();
+            } catch {
+                this.runwayError = true;
+            } finally {
+                this.loadingRunways = false;
+            }
+        },
+        surface(value) {
+            const code = value.toUpperCase().split("-")[0];
+            if (["ASP", "ASPH", "ASPHALT"].includes(code)) return "Asphalt";
+            if (["CON", "CONC", "CONCRETE"].includes(code)) return "Concrete";
+            if (["GRS", "GRASS"].includes(code)) return "Grass";
+            if (["GRVL", "GVL", "GRE"].includes(code)) return "Gravel";
+            if (!value || code === "UNK") return "Unknown";
+            return value;
+        },
         shortcut(event) {
             if (
                 event.key === "/" &&

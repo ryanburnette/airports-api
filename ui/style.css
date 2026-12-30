@@ -291,6 +291,41 @@ dd {
     background: url("./plane.svg") center / 48px 48px no-repeat;
     filter: drop-shadow(0 2px 3px #12244c45);
 }
+.runways {
+    grid-column: 1/-1;
+    border-top: 1px solid #e3e9f1;
+    padding: 0 32px;
+    font-size: 14px;
+}
+.runways summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 16px 0;
+}
+.runways summary::marker {
+    color: #2563eb;
+}
+.runways table {
+    width: 100%;
+    text-align: left;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+.runways th,
+.runways td {
+    width: 25%;
+    padding: 8px 4px 8px 0;
+    border-bottom: 1px solid #e3e9f1;
+}
+.runways thead,
+.runways p {
+    font-size: 13px;
+    color: #5b6b82;
+}
+.runways p {
+    margin: 12px 0 16px;
+}
 footer {
     grid-column: 1/-1;
     border-top: 1px solid #e3e9f1;
@@ -320,6 +355,10 @@ button:hover {
     color: #2563eb;
 }
 @media (max-width: 740px) {
+    .runways {
+        padding: 0 16px;
+        font-size: 13px;
+    }
     main {
         --stack-gap: 20px;
         padding: 40px 0;

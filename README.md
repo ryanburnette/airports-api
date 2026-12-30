@@ -62,6 +62,18 @@ uses [`DJT` and `KDJT`](https://flydjt.org/about/name-change-faqs/). Searches fo
 `PBI` and `KPBI` still work. The old `icao/kpbi.json` URL returns the current
 `KDJT` record without duplicating it in the index.
 
+### Runways
+
+Expand **Runways** on the airport card or fetch [`ui/runways.json`](ui/runways.json)
+and look up the uppercase identifier, such as `KEVB` or `KDJT`. Each entry lists
+both runway ends, full length and width in feet, and the source surface code.
+Unknown dimensions are `null`.
+
+The December 29, 2026 snapshot includes 7,498 runways at 5,284 airports. It
+excludes rows marked closed or missing either end identifier. Missing data
+does not mean an airport has no runways. Full length can include displaced
+thresholds and overruns. Use current charts and NOTAMs for flight planning.
+
 ## Preview locally
 
 Run this command from the repository root with Caddy installed.
@@ -109,16 +121,18 @@ malformed CSV fail validation before any files are written. If you remove an
 identifier, remove its old JSON file too. The tests check the directory against
 the index.
 
-### Search data
+### Search and runway data
 
 The homepage uses `ui/search-data.json` for US states and scheduled service.
-These fields stay separate from the public API. To regenerate the file, download
-`airports.csv` and `regions.csv` from the pinned snapshot above into `tmp/`.
+These fields and the runway inventory stay separate from the airport records.
+To regenerate both files, download `airports.csv`, `regions.csv` and
+`runways.csv` from the same pinned snapshot above into `tmp/`.
 Keep the project CSV in `airport-data/`. Run the generator with Go and the
 search tests with Node.js 22.
 
 ```sh
 go run bin/search-data/main.go tmp/airports.csv tmp/regions.csv > ui/search-data.json
+go run bin/search-data/main.go -runways tmp/airports.csv tmp/runways.csv > ui/runways.json
 node --experimental-default-type=module test/search.mjs
 ```
 
